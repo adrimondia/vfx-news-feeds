@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-29T13:30:23+00:00</updated>
+<updated>2026-11-29T15:30:23+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.33378</id><title>DreamTour: Layout Steering for Training-Free World Exploration</title>
@@ -2232,48 +2232,5 @@
 <category term="consistency"/>
 <summary>I'm making a hard sci-fi series alone in Budapest, and I wanted to find out how far one home GPU actually goes. Every shot in the pilot is MiniMax H3 running locally in ComfyUI on a single RTX 5090, hybrid fl2va + ref2va in int8. No cloud, no credits, no meter running per generation. What made it wo</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 7 · render, comfyui, minimax, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I'm making a hard sci-fi series alone in Budapest, and I wanted to find out how far one home GPU actually goes. Every shot in the pilot is MiniMax H3 running locally in ComfyUI on a single RTX 5090, hybrid fl2va + ref2va in int8. No cloud, no credits, no meter running per generation. What made it workable is splitting every shot into two stages. First a 4-step preview with the DMAD LoRA at 672x384, about a minute per take, usually three seeds per idea. I watch those, throw most of them away, and only the take I'd actually cut in goes to the native render at 1344x768, 20 steps, same seed and same refs. That one then goes through a tiled 2x H3 upscale and down to 1080p. Most of the GPU time go&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xwycw5/is_one_5090_enough_to_make_a_whole_ai_series_at/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xwy92j/a_quick_minimax_h3_news_roundup_15th_november_2026/</id><title>A quick Minimax H3 news round-up - 15th November 2026</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xwy92j/a_quick_minimax_h3_news_roundup_15th_november_2026/"/>
-<published>2026-11-15T15:27:36+00:00</published><updated>2026-11-15T15:27:36+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="relight"/>
-<category term="tracking"/>
-<category term="upscaler"/>
-<category term="lip-sync"/>
-<category term="comfyui"/>
-<category term="minimax"/>
-<category term="lora"/>
-<category term="cinematic"/>
-<summary>Another quick Minimax H3 news and goodies round-up, for those who may have missed some items. -&gt; Styleloom. Input a reference video clip and... "it cuts the footage into shots, has a vision model annotate every shot frame by frame, distills that into a structured 'style bible' (identity, wardrobe, a</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 9 · relight, tracking, upscaler, lip-sync, comfyui, minimax, lora, cinematic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Another quick Minimax H3 news and goodies round-up, for those who may have missed some items. -&amp;gt; Styleloom. Input a reference video clip and... "it cuts the footage into shots, has a vision model annotate every shot frame by frame, distills that into a structured 'style bible' (identity, wardrobe, art direction, camera grammar, rhythm, lighting, sound), and then drives MiniMax H3 to generate new shots from those constraints." The output prompts stay... "readable by humans, so you can correct them." https://github.com/zhuhong/styleloom -&amp;gt; H3 Motion. "Lift a subject out of a photo and drag it into motion, or mask part of a video and change what happens inside it." https://github.com/PxTicks/h3&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xwy92j/a_quick_minimax_h3_news_roundup_15th_november_2026/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xwy7do/minimax_h3_image_edit/</id><title>MiniMax h3 Image Edit?</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xwy7do/minimax_h3_image_edit/"/>
-<published>2026-11-15T15:25:36+00:00</published><updated>2026-11-15T15:25:36+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="minimax"/>
-<summary>If a model can do this, does that mean she's an editing model?)) All generations from 1 attempt, even one fail in terms of pose. submitted by /u/VasaFromParadise [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;If a model can do this, does that mean she's an editing model?)) All generations from 1 attempt, even one fail in terms of pose. submitted by /u/VasaFromParadise [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xwy7do/minimax_h3_image_edit/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xwvtjv/is_adding_to_the_comfyui_registry_supposed_to/</id><title>Is adding to the ComfyUI Registry supposed to replace the custom-node-list.json method?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xwvtjv/is_adding_to_the_comfyui_registry_supposed_to/"/>
-<published>2026-11-15T13:43:24+00:00</published><updated>2026-11-15T13:43:24+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<summary>I think I'm just stupid. I was under the impression that publishing a repo to the ComfyUI Registry was supposed to be a replacement for doing a pull request with custom-node-list.json. I have published a couple of things without the pull request and it works fine, showing up in the ComfyUI manager. </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I think I'm just stupid. I was under the impression that publishing a repo to the ComfyUI Registry was supposed to be a replacement for doing a pull request with custom-node-list.json. I have published a couple of things without the pull request and it works fine, showing up in the ComfyUI manager. It installs fine. The only thing missing is that the Manager never shows when i publish and update. It is still accessible, so if a user randomly looks at the list of versions, it shows up, but it never gets flagged as needing to update so the user never gets the blue "Update" box. (I have avoided the pull request method because I hate github since embarrassingly, it's confusing to me and I don't &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xwvtjv/is_adding_to_the_comfyui_registry_supposed_to/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xwvszr/rx_9070_xt_rocm_721_torchcudais_available_crashes/</id><title>RX 9070 XT + ROCm 7.2.1: torch.cuda.is_available() crashes and prevents OpenFill/ComfyUI from starting</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xwvszr/rx_9070_xt_rocm_721_torchcudais_available_crashes/"/>
-<published>2026-11-15T13:42:40+00:00</published><updated>2026-11-15T13:42:40+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<summary>Hi, I'm trying to use OpenFill with PhotoCraft on Windows, but ComfyUI cannot start. System - Windows 11 - AMD Radeon RX 9070 XT (RDNA4 / Navi48) - AMD integrated graphics also present - PhotoCraft 0.23.1 - OpenFill AMD version - PyTorch 2.9.1+rocm7.2.1 Problem OpenFill fails with: "ComfyUI did not </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hi, I'm trying to use OpenFill with PhotoCraft on Windows, but ComfyUI cannot start. System - Windows 11 - AMD Radeon RX 9070 XT (RDNA4 / Navi48) - AMD integrated graphics also present - PhotoCraft 0.23.1 - OpenFill AMD version - PyTorch 2.9.1+rocm7.2.1 Problem OpenFill fails with: "ComfyUI did not start at http://127.0.0.1:8188 " The ComfyUI log consistently ends with: Windows fatal exception: access violation File "...torch\cuda\__init__.py", line 182 in is_available The stack trace points to: torch.cuda.is_available() comfy_kitchen.backends.cuda ComfyUI\main.py What I tested The bundled Python environment works: ```python import torch print(torch.__version__) print(torch.version.hip) prin&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xwvszr/rx_9070_xt_rocm_721_torchcudais_available_crashes/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
