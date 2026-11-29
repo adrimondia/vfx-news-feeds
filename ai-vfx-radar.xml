@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-29T17:30:23+00:00</updated>
+<updated>2026-11-29T19:30:24+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.33378</id><title>DreamTour: Layout Steering for Training-Free World Exploration</title>
@@ -2124,46 +2124,5 @@
 <category term="blender"/>
 <summary>Hey everyone, I want to know what artists think about ML/AI based approaches towards animation if introduced inside blender as an extension like what i have attached here. Would you use this if you could fully author the whole sequence by hand inside blender using an AI motion system then polish the</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/vfx · score 2 · animation, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey everyone, I want to know what artists think about ML/AI based approaches towards animation if introduced inside blender as an extension like what i have attached here. Would you use this if you could fully author the whole sequence by hand inside blender using an AI motion system then polish the base generated animation with all the existing tools it has like the graph editor, NLA, action slots and more with one coherent work flow all while being non destructive and updating in real time with motion debugging? I mean real time in the sense immediate feedback with 800-1000 ms? Good news is you don’t have to type anything inside a text box and get some slop out because these models don’t s&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/vfx/comments/1xx5b8g/ml_assisted_motion_rigs/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xx49is/a_world_model_you_can_run_locally_as_a/</id><title>A world model you can run locally as a multiplayer game</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xx49is/a_world_model_you_can_run_locally_as_a/"/>
-<published>2026-11-15T19:24:40+00:00</published><updated>2026-11-15T19:24:40+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="world model"/>
-<summary>We trained a world model on ~4,000 hours of CS:GO gameplay and turned it into a playable multiplayer game. Each player runs the model locally on their GPU, while a lightweight server keeps the game state in sync. It's still early: one small map, pistols only, some drift over time, and limited fine d</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · world model&lt;/small&gt;&lt;/p&gt;&lt;p&gt;We trained a world model on ~4,000 hours of CS:GO gameplay and turned it into a playable multiplayer game. Each player runs the model locally on their GPU, while a lightweight server keeps the game state in sync. It's still early: one small map, pistols only, some drift over time, and limited fine detail. The beta is free and open to try (RTX 3080+ recommended). More and the download: https://vor.tech/x/reddit-stable submitted by /u/bengal7ion [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xx49is/a_world_model_you_can_run_locally_as_a/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xx376j/realtime_talking_avatar_generated_locally_with/</id><title>Real-time talking avatar generated locally with SoulX-FlashHead + LFM3-Audio</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xx376j/realtime_talking_avatar_generated_locally_with/"/>
-<published>2026-11-15T18:42:29+00:00</published><updated>2026-11-15T18:42:29+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="video generation"/>
-<category term="avatar"/>
-<summary>I've been experimenting with real-time talking-head generation using SoulX-FlashHead, combined with local speech models to build an interactive avatar that can listen and respond. The whole pipeline runs locally, and the demo is available in the audio.cpp v0.9.5 WebUI. The workflow combines three mo</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 3 · video generation, avatar&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I've been experimenting with real-time talking-head generation using SoulX-FlashHead, combined with local speech models to build an interactive avatar that can listen and respond. The whole pipeline runs locally, and the demo is available in the audio.cpp v0.9.5 WebUI. The workflow combines three models: SoulX-FlashHead: Animates a portrait in real time from generated speech. OWSM v4: Transcribes voice input. LFM3-Audio: Handles conversational responses and speech synthesis. One interesting detail: LFM3-Audio is called twice. Its speech-to-speech path only offers one voice, so we use its TTS capability separately to synthesize responses in a different voice. Performance and limitations On an&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xx376j/realtime_talking_avatar_generated_locally_with/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xx2rhh/im_new_to_comfyui_and_id_like_to_know_some/</id><title>i’m new to comfyui and i’d like to know some examples of how to combine it with blender</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xx2rhh/im_new_to_comfyui_and_id_like_to_know_some/"/>
-<published>2026-11-15T18:25:14+00:00</published><updated>2026-11-15T18:25:14+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="rendering"/>
-<category term="comfyui"/>
-<category term="blender"/>
-<summary>i’m open to any ideas but the main curiosity i have is if i can somehow use ai to help with posing the armature within the software? i have seen some workflows for rendering out my characters in t or a pose and using comfy to pose them after as seen here , here and here . but i find posing in blende</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 5 · rendering, comfyui, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;i’m open to any ideas but the main curiosity i have is if i can somehow use ai to help with posing the armature within the software? i have seen some workflows for rendering out my characters in t or a pose and using comfy to pose them after as seen here , here and here . but i find posing in blender to either be time consuming or tricky to make look natural submitted by /u/shaneerose [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xx2rhh/im_new_to_comfyui_and_id_like_to_know_some/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xx1gu9/rifqa_رفقة_an_endless_journey/</id><title>RIFQA | رِفْقَة — An Endless Journey</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xx1gu9/rifqa_رفقة_an_endless_journey/"/>
-<published>2026-11-15T17:34:50+00:00</published><updated>2026-11-15T17:34:50+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="animation"/>
-<category term="comfyui"/>
-<category term="cinematic"/>
-<summary>I've been experimenting with creating a continuous cinematic moment rather than a conventional short film, I was also curious about AI generated music. The idea is simple: an Arabian warrior and a giant jinn walking together through an atmospheric landscape, with no destination or narrative progress</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · animation, comfyui, cinematic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I've been experimenting with creating a continuous cinematic moment rather than a conventional short film, I was also curious about AI generated music. The idea is simple: an Arabian warrior and a giant jinn walking together through an atmospheric landscape, with no destination or narrative progression. The main challenge was getting the walking animation to loop convincingly. I tested first/last-frame generation in minimax-h3, along with different durations, framing and transitions. The loop isn't completely seamless. There are still subtle changes in gait and atmosphere, but I've tried to minimize the transition without introducing too much ghosting or interrupting the movement. Workflow: &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xx1gu9/rifqa_رفقة_an_endless_journey/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
