@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-29T15:30:23+00:00</updated>
+<updated>2026-11-29T17:30:23+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.33378</id><title>DreamTour: Layout Steering for Training-Free World Exploration</title>
@@ -2165,72 +2165,5 @@
 <category term="cinematic"/>
 <summary>I've been experimenting with creating a continuous cinematic moment rather than a conventional short film, I was also curious about AI generated music. The idea is simple: an Arabian warrior and a giant jinn walking together through an atmospheric landscape, with no destination or narrative progress</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · animation, comfyui, cinematic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I've been experimenting with creating a continuous cinematic moment rather than a conventional short film, I was also curious about AI generated music. The idea is simple: an Arabian warrior and a giant jinn walking together through an atmospheric landscape, with no destination or narrative progression. The main challenge was getting the walking animation to loop convincingly. I tested first/last-frame generation in minimax-h3, along with different durations, framing and transitions. The loop isn't completely seamless. There are still subtle changes in gait and atmosphere, but I've tried to minimize the transition without introducing too much ghosting or interrupting the movement. Workflow: &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xx1gu9/rifqa_رفقة_an_endless_journey/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xx0zz2/comfyui_model_analytics_144_a_lot_has_changed/</id><title>ComfyUI Model Analytics 1.4.4 – A lot has changed since the original release</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xx0zz2/comfyui_model_analytics_144_a_lot_has_changed/"/>
-<published>2026-11-15T17:16:38+00:00</published><updated>2026-11-15T17:16:38+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="tracking"/>
-<category term="comfyui"/>
-<summary>A while ago, I shared the first version of ComfyUI Model Analytics here. Since then, I've spent quite some time developing and improving it, and I think it's time to introduce it again. For anyone who hasn't seen it before: ComfyUI Model Analytics is a custom node that helps you understand which mod</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · tracking, comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;A while ago, I shared the first version of ComfyUI Model Analytics here. Since then, I've spent quite some time developing and improving it, and I think it's time to introduce it again. For anyone who hasn't seen it before: ComfyUI Model Analytics is a custom node that helps you understand which models you're actually using and which ones are just sitting on your drives taking up space. The project has evolved quite a bit since the original version. Here's what it currently offers: What it does Disk Scanning: Automatically scans your model directories, including additional paths configured through extra_model_paths.yaml . Workflow Analysis: Scans saved workflows to identify which models are &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xx0zz2/comfyui_model_analytics_144_a_lot_has_changed/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/vfx/comments/1xx0tm3/trying_a_little_amount_of_compositing_work_for_an/</id><title>Trying a little amount of compositing work for an ad.</title>
-<link rel="alternate" href="https://www.reddit.com/r/vfx/comments/1xx0tm3/trying_a_little_amount_of_compositing_work_for_an/"/>
-<published>2026-11-15T17:09:52+00:00</published><updated>2026-11-15T17:09:52+00:00</updated>
-<author><name>r/vfx</name></author>
-<category term="compositing"/>
-<category term="blender"/>
-<summary>Used blender to create the cg background and I did the rest in after effects to make it match with the character plate and the cg lighting. submitted by /u/superz123q [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/vfx · score 3 · compositing, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Used blender to create the cg background and I did the rest in after effects to make it match with the character plate and the cg lighting. submitted by /u/superz123q [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/vfx/comments/1xx0tm3/trying_a_little_amount_of_compositing_work_for_an/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xx06c8/the_new_minimax_h3_image_model_seems_rushed_and/</id><title>The new Minimax H3- Image Model seems rushed and buggy.</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xx06c8/the_new_minimax_h3_image_model_seems_rushed_and/"/>
-<published>2026-11-15T16:45:03+00:00</published><updated>2026-11-15T16:45:03+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="video model"/>
-<category term="minimax"/>
-<category term="hailuo"/>
-<category term="consistency"/>
-<category term="character consistency"/>
-<summary>I will be honest, i have tried the Minimax H3 Image when it dropped on comfy day 0 and the images were amazing, but lacking detail despite being very high resolution. I thought maybe upping the MP would fix it but it didn't and then there came the anatomy issues as well. I checked some posts about t</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 6 · video model, minimax, hailuo, consistency, character consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I will be honest, i have tried the Minimax H3 Image when it dropped on comfy day 0 and the images were amazing, but lacking detail despite being very high resolution. I thought maybe upping the MP would fix it but it didn't and then there came the anatomy issues as well. I checked some posts about this, got the p-h3 vae and all but it still didn't fix it. So checked another post talking about how the edit mode is better and i was happy but that was actually FAR WORSE. It lacks character consistency, its too prompt sensitive in a bad way, and its just not good. Now i do not know if Hailuo is at fault or Comfy just released some poorly fine tuned version, is anybody else feeling the same way o&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xx06c8/the_new_minimax_h3_image_model_seems_rushed_and/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xwzz06/heavenly_relight/</id><title>Heavenly Relight</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xwzz06/heavenly_relight/"/>
-<published>2026-11-15T16:36:57+00:00</published><updated>2026-11-15T16:36:57+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="relight"/>
-<summary>Added a relight option in my Gaussian image to 3D Vr app. submitted by /u/darlens13 [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · relight&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Added a relight option in my Gaussian image to 3D Vr app. submitted by /u/darlens13 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xwzz06/heavenly_relight/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xwz98f/looks_like_ltx25_are_faking_likes_to_game_the/</id><title>Looks like LTX-2.5 are faking likes to game the trending tab, with heavy evidence</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xwz98f/looks_like_ltx25_are_faking_likes_to_game_the/"/>
-<published>2026-11-15T16:08:59+00:00</published><updated>2026-11-15T16:08:59+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="wan2"/>
-<category term="minimax"/>
-<category term="ltx"/>
-<category term="consistency"/>
-<summary>TL;DR LTX-2.5 likes are anomalous. Full HF thread: https://huggingface.co/Lightricks/LTX-2.5/discussions/97 . For those who already forgot about it, LTX-2 was basically the only open text-to-video-audio model earlier this year, even though it was censored, had poor copyright/anime knowledge, and was</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 4 · wan2, minimax, ltx, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;TL;DR LTX-2.5 likes are anomalous. Full HF thread: https://huggingface.co/Lightricks/LTX-2.5/discussions/97 . For those who already forgot about it, LTX-2 was basically the only open text-to-video-audio model earlier this year, even though it was censored, had poor copyright/anime knowledge, and was weak compared to closed models (Wan2.5, Sora2). Then MiniMax suddenly dropped H3 in August and blew past it. LTX quickly followed with LTX-2.5, which was even more censored, less impressive follow-up. Objective video benchmarks (IFM measured it in comparison with their own recent PAN2 model and MiniMax - https://huggingface.co/IFM/PAN2 ) show that it is far behind H3 mathematically, therefore it'&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xwz98f/looks_like_ltx25_are_faking_likes_to_game_the/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xwycw5/is_one_5090_enough_to_make_a_whole_ai_series_at/</id><title>Is one 5090 enough to make a whole AI series at home? What a 2.5-minute sci-fi pilot took with MiniMax H3 in ComfyUI</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xwycw5/is_one_5090_enough_to_make_a_whole_ai_series_at/"/>
-<published>2026-11-15T15:32:01+00:00</published><updated>2026-11-15T15:32:01+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="render"/>
-<category term="comfyui"/>
-<category term="minimax"/>
-<category term="lora"/>
-<category term="consistency"/>
-<summary>I'm making a hard sci-fi series alone in Budapest, and I wanted to find out how far one home GPU actually goes. Every shot in the pilot is MiniMax H3 running locally in ComfyUI on a single RTX 5090, hybrid fl2va + ref2va in int8. No cloud, no credits, no meter running per generation. What made it wo</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 7 · render, comfyui, minimax, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I'm making a hard sci-fi series alone in Budapest, and I wanted to find out how far one home GPU actually goes. Every shot in the pilot is MiniMax H3 running locally in ComfyUI on a single RTX 5090, hybrid fl2va + ref2va in int8. No cloud, no credits, no meter running per generation. What made it workable is splitting every shot into two stages. First a 4-step preview with the DMAD LoRA at 672x384, about a minute per take, usually three seeds per idea. I watch those, throw most of them away, and only the take I'd actually cut in goes to the native render at 1344x768, 20 steps, same seed and same refs. That one then goes through a tiled 2x H3 upscale and down to 1080p. Most of the GPU time go&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xwycw5/is_one_5090_enough_to_make_a_whole_ai_series_at/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
