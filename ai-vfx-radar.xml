@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-29T19:30:24+00:00</updated>
+<updated>2026-11-29T21:30:23+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.33378</id><title>DreamTour: Layout Steering for Training-Free World Exploration</title>
@@ -2085,44 +2085,5 @@
 <category term="cinematic"/>
 <summary>Windos 10 | i7 12700K | RTX 3090 TI | 96GB RAM Workflow I'm using: Reddit | Workflow I'm a digital artist and professional with several years experience, but my interest in these apps has primarily been playing around with the tech. However, since Minimax dropped, concepts I've had to shelve in the </summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 3 · minimax, cinematic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Windos 10 | i7 12700K | RTX 3090 TI | 96GB RAM Workflow I'm using: Reddit | Workflow I'm a digital artist and professional with several years experience, but my interest in these apps has primarily been playing around with the tech. However, since Minimax dropped, concepts I've had to shelve in the past are looking viable again as potential video shorts, and Minimax image was just the sort of thing I've been looking for as a visual creator to speed up the production pipeline. I got a chance yesterday afternoon to play around with it on some specific tasks, so here are my results and early thoughts. I've mostly been using the edit capabilities, since that's what I'm most interested in Minimax&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xx8as5/minimax_image_edit_my_early_thoughts/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xx6zg5/player_controls_sometimes_missing_when_bringing/</id><title>Player controls sometimes missing when bringing ComfyUI back into focus</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xx6zg5/player_controls_sometimes_missing_when_bringing/"/>
-<published>2026-11-15T21:15:34+00:00</published><updated>2026-11-15T21:15:34+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<summary>Anybody have this problem? Refreshing, of course, will bring it back, or you can try to click around where the buttons are SUPPOSED to be, and they'll reappear. Some kind of node glitch. submitted by /u/zeroedit [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Anybody have this problem? Refreshing, of course, will bring it back, or you can try to click around where the buttons are SUPPOSED to be, and they'll reappear. Some kind of node glitch. submitted by /u/zeroedit [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xx6zg5/player_controls_sometimes_missing_when_bringing/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xx653p/offload_text_encoder_to_anther_gpu/</id><title>Offload text encoder to anther GPU</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xx653p/offload_text_encoder_to_anther_gpu/"/>
-<published>2026-11-15T20:40:21+00:00</published><updated>2026-11-15T20:40:21+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="rendering"/>
-<category term="comfyui"/>
-<summary>if you have a different machine at home with old GPU like me, you can move big bad text encoder out of your rendering Comfyui VRAM; with remote text encoder custom node . Install this node pack on both machine, one run as server, one as client(your main comfy). replace clip loader with remote clip l</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · rendering, comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;if you have a different machine at home with old GPU like me, you can move big bad text encoder out of your rendering Comfyui VRAM; with remote text encoder custom node . Install this node pack on both machine, one run as server, one as client(your main comfy). replace clip loader with remote clip load in your workflow, that's about it. The server side check models from default comfyui text encoder directory, can dynamically load it with request from client. First time server side startup, go to setting toggle the server mode, or give a cmd line arg, see repo readme for detail. The client side workflow also provide connivance of connecting diffusion model node to remote clip loader node, aut&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xx653p/offload_text_encoder_to_anther_gpu/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xx5elx/is_it_possible_to_convert_existing_videos_to/</id><title>Is it possible to convert existing videos to VR180 locally with ComfyUI?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xx5elx/is_it_possible_to_convert_existing_videos_to/"/>
-<published>2026-11-15T20:10:04+00:00</published><updated>2026-11-15T20:10:04+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<category term="minimax"/>
-<summary>Hey everyone! I've been generating AI videos with MiniMax H3 and was wondering if there's a way to convert them into VR180 videos for my Meta Quest. Ideally, I'd like to do everything locally using ComfyUI. I'm running an RTX 5080 (16GB VRAM) with 64GB RAM. I haven't really seen anyone discussing th</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · comfyui, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey everyone! I've been generating AI videos with MiniMax H3 and was wondering if there's a way to convert them into VR180 videos for my Meta Quest. Ideally, I'd like to do everything locally using ComfyUI. I'm running an RTX 5080 (16GB VRAM) with 64GB RAM. I haven't really seen anyone discussing this here on Reddit, and unfortunately I don't have much free time to dig into it myself. Has anyone tried something like this or knows of any existing workflows or custom nodes? Would also be interesting to know if longer videos could be handled with chunking. Any advice would be much appreciated. Thanks! submitted by /u/SpiritedRepublic62 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xx5elx/is_it_possible_to_convert_existing_videos_to/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/vfx/comments/1xx5b8g/ml_assisted_motion_rigs/</id><title>ML assisted motion rigs</title>
-<link rel="alternate" href="https://www.reddit.com/r/vfx/comments/1xx5b8g/ml_assisted_motion_rigs/"/>
-<published>2026-11-15T20:06:14+00:00</published><updated>2026-11-15T20:06:14+00:00</updated>
-<author><name>r/vfx</name></author>
-<category term="animation"/>
-<category term="blender"/>
-<summary>Hey everyone, I want to know what artists think about ML/AI based approaches towards animation if introduced inside blender as an extension like what i have attached here. Would you use this if you could fully author the whole sequence by hand inside blender using an AI motion system then polish the</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/vfx · score 2 · animation, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey everyone, I want to know what artists think about ML/AI based approaches towards animation if introduced inside blender as an extension like what i have attached here. Would you use this if you could fully author the whole sequence by hand inside blender using an AI motion system then polish the base generated animation with all the existing tools it has like the graph editor, NLA, action slots and more with one coherent work flow all while being non destructive and updating in real time with motion debugging? I mean real time in the sense immediate feedback with 800-1000 ms? Good news is you don’t have to type anything inside a text box and get some slop out because these models don’t s&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/vfx/comments/1xx5b8g/ml_assisted_motion_rigs/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
