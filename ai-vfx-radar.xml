@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-30T03:30:48+00:00</updated>
+<updated>2026-11-30T05:30:36+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.33378</id><title>DreamTour: Layout Steering for Training-Free World Exploration</title>
@@ -1919,90 +1919,5 @@
 <category term="minimax"/>
 <summary>Geiru Keystone Attention + Hybrid Windows update: brighter chains, half the VRAM Geiru Keystone Attention is a new node that keeps long H3 chains from slowly darkening. It makes the keystone (clip 1's clean first frame) pull harder on each new clip than the frames carried over from the clip before. </summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · comfyui, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Geiru Keystone Attention + Hybrid Windows update: brighter chains, half the VRAM Geiru Keystone Attention is a new node that keeps long H3 chains from slowly darkening. It makes the keystone (clip 1's clean first frame) pull harder on each new clip than the frames carried over from the clip before. The prompt, references and sound keep their normal share. It only runs on the 13 blocks I found carry brightness (31-33, 36-44, 47), so it holds clip 1's look without messing with motion much. By clip 10 of my test chain, brightness dropped 28% with no protection, 22% with keystone only, and 8% with Keystone Attention Over 30 clips it held about -9% , vs -17% for keystone + capstone Geiru Hybrid W&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxhyy9/brightness_issue_solved_geiru_keystone_attention/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxh3pm/wan_22_i2v_fp8_vs_lightx2v_gguf_why_am_i_getting/</id><title>Wan 2.2 I2V FP8 vs LightX2V GGUF – Why am I getting better results with the distilled model?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxh3pm/wan_22_i2v_fp8_vs_lightx2v_gguf_why_am_i_getting/"/>
-<published>2026-11-16T05:21:23+00:00</published><updated>2026-11-16T05:21:23+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="video generation"/>
-<category term="wan"/>
-<category term="lora"/>
-<category term="ai video"/>
-<summary>Hi! I'm new to AI video generation, and I'm testing Wan 2.2 I2V on my RTX 5070 Ti (16GB VRAM). Surprisingly, I'm getting much better results with the LightX2V 4-step LoRA or GGUF versions than with the original FP8 Scaled models. I've attached a video comparing both generations using the same refere</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 5 · video generation, wan, lora, ai video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hi! I'm new to AI video generation, and I'm testing Wan 2.2 I2V on my RTX 5070 Ti (16GB VRAM). Surprisingly, I'm getting much better results with the LightX2V 4-step LoRA or GGUF versions than with the original FP8 Scaled models. I've attached a video comparing both generations using the same reference image, prompt and seed. As you can see, the FP8 version produces more artifacts and distortions, especially around the fingers and hands. It also tends to generate more erratic, unnatural movements and unwanted camera shaking. The FP8 Scaled version takes around 10 minutes to generate a video, while LightX2V takes only about 2 minutes and It also produces less movement, but the motion is smoot&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxh3pm/wan_22_i2v_fp8_vs_lightx2v_gguf_why_am_i_getting/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.17752</id><title>Stage-wise Lineage-aware Dropout for Sparse-View 3D Gaussian Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.17752"/>
-<published>2026-11-16T05:00:00+00:00</published><updated>2026-11-16T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="blender"/>
-<summary>arXiv:2611.17752v1 Announce Type: new Abstract: Sparse-view 3D Gaussian Splatting (3DGS) is prone to overfitting because only a limited number of images are available to constrain scene geometry. Dropout is one regularization strategy for alleviating this problem. We introduce the concept of a linea</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.17752v1 Announce Type: new Abstract: Sparse-view 3D Gaussian Splatting (3DGS) is prone to overfitting because only a limited number of images are available to constrain scene geometry. Dropout is one regularization strategy for alleviating this problem. We introduce the concept of a lineage family to describe a set of Gaussian primitives derived from the same founder through cloning or splitting operations. The founder Gaussians refer to all Gaussian primitives generated during initialization. Descendants within the same family often jointly contribute to the refinement of adjacent local regions. However, dropping individual Gaussians can be less effective due to the compensation &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.17752"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.18024</id><title>JaRS: Contrast-Free Localization of Memorized Regions in Diffusion Models via Jacobian Row Sums</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.18024"/>
-<published>2026-11-16T05:00:00+00:00</published><updated>2026-11-16T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="denoising"/>
-<category term="denoiser"/>
-<category term="stable diffusion"/>
-<category term="diffusion transformer"/>
-<category term="dit"/>
-<summary>arXiv:2611.18024v1 Announce Type: new Abstract: Diffusion models sometimes memorize and reproduce regions of their training images, raising privacy and copyright concerns. We aim to localize these regions. Existing contrast-based methods use the diagonal of the denoiser Jacobian, which reflects the </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · denoising, denoiser, stable diffusion, diffusion transformer, dit&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.18024v1 Announce Type: new Abstract: Diffusion models sometimes memorize and reproduce regions of their training images, raising privacy and copyright concerns. We aim to localize these regions. Existing contrast-based methods use the diagonal of the denoiser Jacobian, which reflects the posterior variance of each pixel. However, a small diagonal entry is ambiguous: it signals either memorization or averaging over many neighboring pixels in smooth or predictable regions. To resolve this ambiguity, these methods subtract a reference map, which requires a second evaluation with a null prompt or an earlier checkpoint. Unconditional models have no null prompt, and earlier checkpoints &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.18024"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.17938</id><title>Measured from the feed: the unsustainable growth of AI video generation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.17938"/>
-<published>2026-11-16T05:00:00+00:00</published><updated>2026-11-16T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="text-to-video"/>
-<category term="ai video"/>
-<summary>arXiv:2611.17938v1 Announce Type: cross Abstract: Text-to-video generation runs at commercial scale, but its broader environmental impacts remain, to our knowledge, understudied. Providers rarely disclose video volumes or energy needs; we measured the yearly video output of two commercial platforms </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, text-to-video, ai video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.17938v1 Announce Type: cross Abstract: Text-to-video generation runs at commercial scale, but its broader environmental impacts remain, to our knowledge, understudied. Providers rarely disclose video volumes or energy needs; we measured the yearly video output of two commercial platforms and built a prospective model of such services' absolute footprint from training to storage. Our projections suggest that reducing emissions depends on both limiting growth in video generation and achieving substantial efficiency gains. Under continued growth, emissions rise nearly seventy-five-fold by 2030 despite technological improvements. When usage remains at 2026 levels, the same improvement&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.17938"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxgmwy/h3_continuity_studio_10_is_here_a_lot_has_changed/</id><title>H3 Continuity Studio 1.0 is here – a lot has changed since the contest</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxgmwy/h3_continuity_studio_10_is_here_a_lot_has_changed/"/>
-<published>2026-11-16T04:56:16+00:00</published><updated>2026-11-16T04:56:16+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="rendering"/>
-<category term="comfyui"/>
-<category term="minimax"/>
-<summary>Hey everyone! Since my last post and the ComfyUI contest, I’ve been working hard on H3 Continuity Studio, and it’s now at 1.0. Here’s a look at what’s new: • Generate cast and frame images with MiniMax H3 Image • A redesigned, simpler Studio interface • Multiple video clip lanes for arranging your s</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 3 · rendering, comfyui, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey everyone! Since my last post and the ComfyUI contest, I’ve been working hard on H3 Continuity Studio, and it’s now at 1.0. Here’s a look at what’s new: • Generate cast and frame images with MiniMax H3 Image • A redesigned, simpler Studio interface • Multiple video clip lanes for arranging your story • Story tools, visual continuity and more control over frames and joins I also made an updated walkthrough: https://youtu.be/UZfIrmkC0zM The project is open source: https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio I’d love to hear what you think and what you make with it! https://reddit.com/link/1xxgmwy/video/s3utv75how1i1/player https://reddit.com/link/1xxgmwy/video/g06cequjow1i1/play&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxgmwy/h3_continuity_studio_10_is_here_a_lot_has_changed/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxg2bc/what_im_i_doing_wrong_minimax_h3_image/</id><title>What I'm I doing wrong? [Minimax H3 image]</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxg2bc/what_im_i_doing_wrong_minimax_h3_image/"/>
-<published>2026-11-16T04:24:13+00:00</published><updated>2026-11-16T04:24:13+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="minimax"/>
-<summary>I use this gguf model and the result is broken. Diffusion Model : MiniMax-H3-Image-Pruned-Q3_K_M.gguf Text Encoder : qwen3vl-32B-MiniMax-H3-Q2_K.gguf i use model from here https://huggingface.co/Abiray/MiniMax-H3-Image-GGUF I use rtx2060 12gb can anyone suggest me how to fix this Thanks submitted by</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I use this gguf model and the result is broken. Diffusion Model : MiniMax-H3-Image-Pruned-Q3_K_M.gguf Text Encoder : qwen3vl-32B-MiniMax-H3-Q2_K.gguf i use model from here https://huggingface.co/Abiray/MiniMax-H3-Image-GGUF I use rtx2060 12gb can anyone suggest me how to fix this Thanks submitted by /u/Economy_Version_6707 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxg2bc/what_im_i_doing_wrong_minimax_h3_image/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxfv22/relay_vsr_vs_starlight_video_upscaling/</id><title>Relay VSR vs Starlight (video upscaling)</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxfv22/relay_vsr_vs_starlight_video_upscaling/"/>
-<published>2026-11-16T04:13:20+00:00</published><updated>2026-11-16T04:13:20+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="upscaling"/>
-<summary>submitted by /u/reeight [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · upscaling&lt;/small&gt;&lt;/p&gt;&lt;p&gt;submitted by /u/reeight [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxfv22/relay_vsr_vs_starlight_video_upscaling/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxfts3/comfyui_рисование_художественных_портретов_с/</id><title>ComfyUI - рисование художественных портретов с сохранением узнаваемости лица (flux3_image_klein)⁠</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxfts3/comfyui_рисование_художественных_портретов_с/"/>
-<published>2026-11-16T04:11:28+00:00</published><updated>2026-11-16T04:11:28+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<summary>случайные фото из интернета аниме стиль уголь (Том Круз не получился....) плакат воркфлов приложить незнаю как в редитте ссылку оставлю https://drive.google.com/file/d/1WYPD9dILZADuTfzHk-VO5TVP0IkwACoI/view?usp=drive_link но там бардак полный, только изучаю если ктото скачает :))) там надо указать к</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;случайные фото из интернета аниме стиль уголь (Том Круз не получился....) плакат воркфлов приложить незнаю как в редитте ссылку оставлю https://drive.google.com/file/d/1WYPD9dILZADuTfzHk-VO5TVP0IkwACoI/view?usp=drive_link но там бардак полный, только изучаю если ктото скачает :))) там надо указать каталог в строкой переменной, в этом каталоге должны лежать изображения и самое главное!!! на каждом изображении должно быть хотя бы одно лицо submitted by /u/AlgAscar [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxfts3/comfyui_рисование_художественных_портретов_с/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
