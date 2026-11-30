@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-30T19:31:26+00:00</updated>
+<updated>2026-11-30T21:31:06+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.35303</id><title>SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset</title>
@@ -1821,61 +1821,5 @@
 <category term="lora"/>
 <summary>Another quick MOSS-Image news and goodies round-up, for those who may have missed some items. -&gt; RS-Camera-Control-MOSS. A new... "experimental 42-view camera adapter for MOSS-Image-SFT" which uses the Camera Control node from the RS MultiCharacter Sampler pack for ComfyUI. https://huggingface.co/ra</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · camera control, comfyui, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Another quick MOSS-Image news and goodies round-up, for those who may have missed some items. -&amp;gt; RS-Camera-Control-MOSS. A new... "experimental 42-view camera adapter for MOSS-Image-SFT" which uses the Camera Control node from the RS MultiCharacter Sampler pack for ComfyUI. https://huggingface.co/raspie/RS-CAMERA-CONTROL-MOSS https://github.com/raspie10032/ComfyUI_RS_MultiCharacter_Sampler (RS MultiCharacter Sampler, required) -&amp;gt; MOSS-Image-LoRA-Polaroid. Click, whirrr, ker-chunk. https://huggingface.co/SEEDRAAI/MOSS-Image-LoRA-Polaroid -&amp;gt; A Eurocomics version of the versatile Nix-Comics LoRA for MOSS-Image. I imagine this might be usefully combined with the Moebius LoRA at low strength? Not&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xy3fhc/a_quick_mossimage_news_roundup_16th_november_2026/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://github.com/aryamandarda/tamserve</id><title>Show HN: Open-source, real-time object tracking for live video feeds</title>
-<link rel="alternate" href="https://github.com/aryamandarda/tamserve"/>
-<published>2026-11-16T21:14:39+00:00</published><updated>2026-11-16T21:14:39+00:00</updated>
-<author><name>Hacker News</name></author>
-<category term="sam3"/>
-<category term="tracking"/>
-<summary>I type "forklift" on a live warehouse camera, and tamserve finds and tracks both forklifts, including the one driving in. Then I add "person" without stopping it. tamserve runs Meta's SAM 3 on live camera feeds. SAM 3's own tracker handles one recorded video at a time, runs at about 8 fps, and runs </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;Hacker News · score 3 · sam3, tracking&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I type "forklift" on a live warehouse camera, and tamserve finds and tracks both forklifts, including the one driving in. Then I add "person" without stopping it. tamserve runs Meta's SAM 3 on live camera feeds. SAM 3's own tracker handles one recorded video at a time, runs at about 8 fps, and runs out of memory on long videos. tamserve uses SAM 3 to find objects every few frames and a lightweight tracker (EdgeTAM) to follow them in between, with one copy of each model shared across all your cameras. *On one RTX 4090:* * *Any object you name:* 4x faster than SAM 3's tracker, at 92% of its accuracy * *People:* 16 cameras at once, 14x less GPU per frame, and slightly more accurate than SAM 3 (&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/aryamandarda/tamserve"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xy09b1/how_to_preserve_facial_identity_when_replacing_a/</id><title>How to preserve facial identity when replacing a character’s face in a stylized 3D scene?</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xy09b1/how_to_preserve_facial_identity_when_replacing_a/"/>
-<published>2026-11-16T20:27:14+00:00</published><updated>2026-11-16T20:27:14+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="inpainting"/>
-<category term="image editing"/>
-<category term="comfyui"/>
-<category term="controlnet"/>
-<category term="identity preservation"/>
-<summary>I’m building an AI image-generation pipeline and struggling with facial identity preservation. My current workflow: Take a real person’s face photo as input. Transform it into a semi-realistic, stylized 3D illustration. Take an existing 3D-style scene containing a character. Replace the character’s </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 5 · inpainting, image editing, comfyui, controlnet, identity preservation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I’m building an AI image-generation pipeline and struggling with facial identity preservation. My current workflow: Take a real person’s face photo as input. Transform it into a semi-realistic, stylized 3D illustration. Take an existing 3D-style scene containing a character. Replace the character’s face and hair with the generated 3D face while preserving the original scene, character’s pose, body proportions, lighting, and objects. The problem: I’m using Google’s Nano Banana models (Flash, Pro, etc.) for image editing. The models do a pretty good job preserving the scene’s composition, objects, and character pose. However, they consistently fail to preserve the facial identity of the refere&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xy09b1/how_to_preserve_facial_identity_when_replacing_a/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xy06x5/ww1_rap_made_with_comfyui_with_only_local_models/</id><title>WW1 RAP. Made with ComfyUI with only local models.</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xy06x5/ww1_rap_made_with_comfyui_with_only_local_models/"/>
-<published>2026-11-16T20:24:48+00:00</published><updated>2026-11-16T20:24:48+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<category term="minimax"/>
-<summary>Moss for images. Minimax for videos. The fact that this is possible locally and for free is incredible. Excited to see what models we'll get in 2027. submitted by /u/Motor_Mix2389 [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · comfyui, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Moss for images. Minimax for videos. The fact that this is possible locally and for free is incredible. Excited to see what models we'll get in 2027. submitted by /u/Motor_Mix2389 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xy06x5/ww1_rap_made_with_comfyui_with_only_local_models/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xy011y/vfx_rendering_with_minimax_h3/</id><title>VFX Rendering with MiniMax H3</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xy011y/vfx_rendering_with_minimax_h3/"/>
-<published>2026-11-16T20:18:45+00:00</published><updated>2026-11-16T20:18:45+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="vfx"/>
-<category term="visual effects"/>
-<category term="rendering"/>
-<category term="minimax"/>
-<category term="lora"/>
-<summary>After the physics videos, wanted to try the quality of some movie visual effects. Always have to be a little bit impressed how good results a local model can do. I especially enjoyed how easy it was to get very good looking transitions to the shots. Generated with the base FL2VA and REF2VA INT8 Conv</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 8 · vfx, visual effects, rendering, minimax, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;After the physics videos, wanted to try the quality of some movie visual effects. Always have to be a little bit impressed how good results a local model can do. I especially enjoyed how easy it was to get very good looking transitions to the shots. Generated with the base FL2VA and REF2VA INT8 ConvRot weights, Orbit LoRA used for bullet time, slopfab used for generation. submitted by /u/BittiAI [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xy011y/vfx_rendering_with_minimax_h3/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxz4yp/made_this_with_minimax_h3_could_seedance_25/</id><title>made this with minimax h3, could seedance 2.5 achieve the same reslult? i wonder...</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxz4yp/made_this_with_minimax_h3_could_seedance_25/"/>
-<published>2026-11-16T19:46:01+00:00</published><updated>2026-11-16T19:46:01+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="minimax"/>
-<category term="seedance"/>
-<summary>to be clear i am not saying one is better than the other, i am just asking if seedance could (in theory) achieve this high contrast anamorphic vintage look. i know seedecne is a ver ycapable model but from the vidoes i ve seen it seems like it tend to stick to its own visuel style and contrast and i</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 4 · minimax, seedance&lt;/small&gt;&lt;/p&gt;&lt;p&gt;to be clear i am not saying one is better than the other, i am just asking if seedance could (in theory) achieve this high contrast anamorphic vintage look. i know seedecne is a ver ycapable model but from the vidoes i ve seen it seems like it tend to stick to its own visuel style and contrast and is less versatile than minimax h3. i was curious to know your opinions guys. submitted by /u/ndroidz [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxz4yp/made_this_with_minimax_h3_could_seedance_25/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
