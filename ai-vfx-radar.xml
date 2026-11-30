@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-30T08:00:23+00:00</updated>
+<updated>2026-11-30T09:30:39+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.35303</id><title>SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset</title>
@@ -2095,57 +2095,5 @@
 <category term="lora"/>
 <summary>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. https://unsloth.ai/docs Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native U</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;GitHub trending (Python) · score 3 · video diffusion, flux, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. https://unsloth.ai/docs Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation ⚡ Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Windows (ARM64) Download Download from Unsloth or GitHub Releases . Or if you prefer to install manually: macOS, Linux, WSL: curl -fsSL https://unsloth.ai/install.sh | sh Windows: irm https://unsloth.ai/install.ps1&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/unslothai/unsloth"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxl09a/i_saved_my_workflow_in_comfyui_cloud_and_opened/</id><title>I saved my workflow in ComfyUI Cloud and opened it on another computer, but all the image previews in the Save Image nodes disappeared</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxl09a/i_saved_my_workflow_in_comfyui_cloud_and_opened/"/>
-<published>2026-11-16T09:22:54+00:00</published><updated>2026-11-16T09:22:54+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<summary>Hi! I'm new to ComfyUI. The generated images are still available in Assets, but they no longer appear in the Save Image nodes. Is there any way to restore the previews without having to regenerate the images? 😂 submitted by /u/ilillljijll [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hi! I'm new to ComfyUI. The generated images are still available in Assets, but they no longer appear in the Save Image nodes. Is there any way to restore the previews without having to regenerate the images? 😂 submitted by /u/ilillljijll [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxl09a/i_saved_my_workflow_in_comfyui_cloud_and_opened/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxk01j/comfyui_minimax_h3_image_conditioning_plus/</id><title>ComfyUI MiniMax H3 Image Conditioning Plus</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxk01j/comfyui_minimax_h3_image_conditioning_plus/"/>
-<published>2026-11-16T08:17:02+00:00</published><updated>2026-11-16T08:17:02+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="rendering"/>
-<category term="comfyui"/>
-<category term="minimax"/>
-<summary>An enhanced replacement for the official MiniMax H3 Image Conditioning node in ComfyUI, designed to improve texture quality, fine details, and overall rendering in Text-to-Image (T2I) generation. https://github.com/tritant/ComfyUI_Minimax_H3_Image_Conditioning_Plus submitted by /u/Away_Exam_4586 [li</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 5 · rendering, comfyui, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;An enhanced replacement for the official MiniMax H3 Image Conditioning node in ComfyUI, designed to improve texture quality, fine details, and overall rendering in Text-to-Image (T2I) generation. https://github.com/tritant/ComfyUI_Minimax_H3_Image_Conditioning_Plus submitted by /u/Away_Exam_4586 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxk01j/comfyui_minimax_h3_image_conditioning_plus/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxjwl2/combining_ltx_audio_nodes_with_minimax_h3/</id><title>Combining LTX audio nodes with Minimax H3</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxjwl2/combining_ltx_audio_nodes_with_minimax_h3/"/>
-<published>2026-11-16T08:10:54+00:00</published><updated>2026-11-16T08:10:54+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="lip-sync"/>
-<category term="minimax"/>
-<category term="ltx"/>
-<category term="lora"/>
-<summary>MM H3 is not very good at lip-syncing, but you can use LTX nodes to bundle the audio into latent before it generates the video. The result is as good as LTX with lip-sync and you get the H3 quality - best of both worlds! The workflow is simple, you just need to add the LTX audio input nodes and comb</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 6 · lip-sync, minimax, ltx, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;MM H3 is not very good at lip-syncing, but you can use LTX nodes to bundle the audio into latent before it generates the video. The result is as good as LTX with lip-sync and you get the H3 quality - best of both worlds! The workflow is simple, you just need to add the LTX audio input nodes and combine the audio with the visual latent. Download my workflow here to get started (I don't use speed turbo lora, you can add them and reduce the steps if you want): https://filebin.net/e1ibrm0b7wfbhwzh I edited and processed the video with a VHS filter to make it looks like a tape recorded 80s music video. submitted by /u/CQDSN [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxjwl2/combining_ltx_audio_nodes_with_minimax_h3/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxjvdk/combining_ltx_audio_nodes_with_minimax_h3/</id><title>Combining LTX audio nodes with Minimax H3</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxjvdk/combining_ltx_audio_nodes_with_minimax_h3/"/>
-<published>2026-11-16T08:08:46+00:00</published><updated>2026-11-16T08:08:46+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="minimax"/>
-<category term="ltx"/>
-<summary>submitted by /u/CQDSN [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 4 · minimax, ltx&lt;/small&gt;&lt;/p&gt;&lt;p&gt;submitted by /u/CQDSN [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxjvdk/combining_ltx_audio_nodes_with_minimax_h3/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxjruk/anima_lora_managing_multiple_people/</id><title>ANIMA LoRA - Managing Multiple People</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxjruk/anima_lora_managing_multiple_people/"/>
-<published>2026-11-16T08:02:32+00:00</published><updated>2026-11-16T08:02:32+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="comfyui"/>
-<category term="lora"/>
-<summary>Hey Legends, I’ve decided to play around with an ANIMA diffusion set, seeing what I can come up with, and whether I’m getting better or more consistent images vs. PONY. I’m running the latest ComfyUI setup, on my 5080 rig. One challenge Ive had - even with PONY, is managing the look of multiple peop</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 3 · comfyui, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey Legends, I’ve decided to play around with an ANIMA diffusion set, seeing what I can come up with, and whether I’m getting better or more consistent images vs. PONY. I’m running the latest ComfyUI setup, on my 5080 rig. One challenge Ive had - even with PONY, is managing the look of multiple people in a scene. I either get bleed-in, where the look of a defined character ends up on another, or in a multi-person scene (I’m working on a battle scene), I can affect the primary chatacter and one other, but that’s it (any and all others are left with just the default). Are there any tools, recommended prompts, or LoRA’s , Nodes or plugins that can help? I recall a prompt tool for Pony to manage&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxjruk/anima_lora_managing_multiple_people/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
