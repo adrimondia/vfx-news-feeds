@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-30T11:31:32+00:00</updated>
+<updated>2026-11-30T13:31:33+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.35303</id><title>SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset</title>
@@ -2018,61 +2018,5 @@
 <category term="lora"/>
 <summary>I'm building a 2D game that generates its art while you play, on FLUX.2 klein 4B with a LoRA trained on an illustrator's style. Things like fire, smoke or steam need to loop constantly, and this takes only a few frames and therefore should be cheap and fast. Approach 1: describing the motion The mod</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 4 · image-to-video, smoke, flux, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I'm building a 2D game that generates its art while you play, on FLUX.2 klein 4B with a LoRA trained on an illustrator's style. Things like fire, smoke or steam need to loop constantly, and this takes only a few frames and therefore should be cheap and fast. Approach 1: describing the motion The model gets the base drawing as reference and one prompt per frame e.g, "flames leaning left" and "flames leaning right" then put together into a loop. The model kinda overdid each swing and it looks unnatural, and since it redraws the whole image, the stones under the fire changed as well. https://i.redd.it/c24va39icz1i1.gif Approach 2: masked variants I stopped describing the motion and instead have&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxpxb9/how_i_tried_to_animate_ai_art_for_a_2d_game_how/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxp779/qwen_image_21_minimax_h3_image/</id><title>Qwen image 2.1 &amp; Minimax h3 image</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxp779/qwen_image_21_minimax_h3_image/"/>
-<published>2026-11-16T13:21:40+00:00</published><updated>2026-11-16T13:21:40+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="minimax"/>
-<summary>Convert to a realistic photography, and apply natural colors Restore this old analog film photo, and apply natural colors submitted by /u/Ant_6431 [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Convert to a realistic photography, and apply natural colors Restore this old analog film photo, and apply natural colors submitted by /u/Ant_6431 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxp779/qwen_image_21_minimax_h3_image/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxoysz/cubee_run_second_version_minimax_h3/</id><title>Cubee run, second version. Minimax H3</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxoysz/cubee_run_second_version_minimax_h3/"/>
-<published>2026-11-16T13:10:44+00:00</published><updated>2026-11-16T13:10:44+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="minimax"/>
-<summary>submitted by /u/JahJedi [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;submitted by /u/JahJedi [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxoysz/cubee_run_second_version_minimax_h3/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxokgy/minimax_h3_image_subject_loras_anyone_getting/</id><title>Minimax H3 Image Subject LoRAs – Anyone Getting Good Likeness?</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxokgy/minimax_h3_image_subject_loras_anyone_getting/"/>
-<published>2026-11-16T12:51:28+00:00</published><updated>2026-11-16T12:51:28+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="video model"/>
-<category term="minimax"/>
-<category term="lora"/>
-<summary>Anyone having success training Subject LoRAs with Minimax H3 Image? I've been struggling to train a successful Subject LoRA with Minimax H3 Image, and I'm curious to know if others are experiencing the same issues. I've experimented with pretty much everything: Different ranks, ranging from 16 to 64</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 4 · video model, minimax, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Anyone having success training Subject LoRAs with Minimax H3 Image? I've been struggling to train a successful Subject LoRA with Minimax H3 Image, and I'm curious to know if others are experiencing the same issues. I've experimented with pretty much everything: Different ranks, ranging from 16 to 64. Different optimizers, from AdamW to Automagic3/4. Both AI Toolkit and Fizgig. Different subjects and dataset sizes, ranging from relatively small to very large datasets. Unfortunately, the results are consistently disappointing. The model seems to learn an approximation of the subject rather than the actual person or character. The likeness is usually very poor, almost as if it's learning a diff&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxokgy/minimax_h3_image_subject_loras_anyone_getting/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/vfx/comments/1xxocp3/how_does_this_help_the_vfx_team/</id><title>How does this help the vfx team?</title>
-<link rel="alternate" href="https://www.reddit.com/r/vfx/comments/1xxocp3/how_does_this_help_the_vfx_team/"/>
-<published>2026-11-16T12:40:05+00:00</published><updated>2026-11-16T12:40:05+00:00</updated>
-<author><name>r/vfx</name></author>
-<category term="vfx"/>
-<summary>Hi there, I'm trying to learn more about vfx and would like to ask vfx people about this behind the scenes shot of Robert Bobroczkyi as Captain Clark in the Backrooms. How does making his leg and shoe green help the fx team. Wouldn't it cause problems with green cast on the set that would have to be</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/vfx · score 2 · vfx&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hi there, I'm trying to learn more about vfx and would like to ask vfx people about this behind the scenes shot of Robert Bobroczkyi as Captain Clark in the Backrooms. How does making his leg and shoe green help the fx team. Wouldn't it cause problems with green cast on the set that would have to be removed? Obviously it worked out and the team did an amazing job, but I would like to know how this is helpful for you to do your work. Thank you! submitted by /u/JellyFishMover [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/vfx/comments/1xxocp3/how_does_this_help_the_vfx_team/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxnytp/coming_from_after_effectspremiere_what_made/</id><title>Coming from After Effects/Premiere: what made ComfyUI click for you, and what wasted your time?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxnytp/coming_from_after_effectspremiere_what_made/"/>
-<published>2026-11-16T12:20:01+00:00</published><updated>2026-11-16T12:20:01+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<summary>Hey all, I'm starting ComfyUI from a video background (Premiere and After Effects). I think in layers and timelines, so node graphs are new to me. Goal: short microdramas [1–2 min]. vertical episodes with recurring original characters. My wife already makes microdramas in Google Flow/CapCut, and I w</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey all, I'm starting ComfyUI from a video background (Premiere and After Effects). I think in layers and timelines, so node graphs are new to me. Goal: short microdramas [1–2 min]. vertical episodes with recurring original characters. My wife already makes microdramas in Google Flow/CapCut, and I want to see what ComfyUI can do that CapCut can't, mainly keeping characters consistent across shots and episodes. I’m planning to run it via vast/runpod. I've been through comfy docs. A few questions: Which tutorials or channels actually got you from zero to building your own workflows? Free or paid. If you've made multi-shot or narrative video: how do you keep characters consistent across scenes?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxnytp/coming_from_after_effectspremiere_what_made/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxnbeb/recommendations_or_comparisons_for_comfyui/</id><title>Recommendations or comparisons for comfyui extending/continuation as of Nov 26?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxnbeb/recommendations_or_comparisons_for_comfyui/"/>
-<published>2026-11-16T11:45:04+00:00</published><updated>2026-11-16T11:45:04+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="comfyui"/>
-<summary>Given the state of new or constant improvements within the platform, nodes and models, what is the current top standing ways of generating clips at length and that are simple to setup and use for longform content creation? I have the hardware but now i seek ways of speeding up and automating my work</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Given the state of new or constant improvements within the platform, nodes and models, what is the current top standing ways of generating clips at length and that are simple to setup and use for longform content creation? I have the hardware but now i seek ways of speeding up and automating my workflow, submitted by /u/Cumchukka67 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxnbeb/recommendations_or_comparisons_for_comfyui/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
