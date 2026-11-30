@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-30T05:30:36+00:00</updated>
+<updated>2026-11-30T07:30:31+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.33378</id><title>DreamTour: Layout Steering for Training-Free World Exploration</title>
@@ -1909,15 +1909,5 @@
 <category term="lora"/>
 <summary>Hey Legends, I’ve decided to play around with an ANIMA diffusion set, seeing what I can come up with, and whether I’m getting better or more consistent images vs. PONY. I’m running the latest ComfyUI setup, on my 5080 rig. One challenge Ive had - even with PONY, is managing the look of multiple peop</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 3 · comfyui, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey Legends, I’ve decided to play around with an ANIMA diffusion set, seeing what I can come up with, and whether I’m getting better or more consistent images vs. PONY. I’m running the latest ComfyUI setup, on my 5080 rig. One challenge Ive had - even with PONY, is managing the look of multiple people in a scene. I either get bleed-in, where the look of a defined character ends up on another, or in a multi-person scene (I’m working on a battle scene), I can affect the primary chatacter and one other, but that’s it (any and all others are left with just the default). Are there any tools, recommended prompts, or LoRA’s , Nodes or plugins that can help? I recall a prompt tool for Pony to manage&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxjruk/anima_lora_managing_multiple_people/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxhyy9/brightness_issue_solved_geiru_keystone_attention/</id><title>Brightness Issue Solved: Geiru Keystone Attention and Hybrid Improvements</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxhyy9/brightness_issue_solved_geiru_keystone_attention/"/>
-<published>2026-11-16T06:11:48+00:00</published><updated>2026-11-16T06:11:48+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="comfyui"/>
-<category term="minimax"/>
-<summary>Geiru Keystone Attention + Hybrid Windows update: brighter chains, half the VRAM Geiru Keystone Attention is a new node that keeps long H3 chains from slowly darkening. It makes the keystone (clip 1's clean first frame) pull harder on each new clip than the frames carried over from the clip before. </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · comfyui, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Geiru Keystone Attention + Hybrid Windows update: brighter chains, half the VRAM Geiru Keystone Attention is a new node that keeps long H3 chains from slowly darkening. It makes the keystone (clip 1's clean first frame) pull harder on each new clip than the frames carried over from the clip before. The prompt, references and sound keep their normal share. It only runs on the 13 blocks I found carry brightness (31-33, 36-44, 47), so it holds clip 1's look without messing with motion much. By clip 10 of my test chain, brightness dropped 28% with no protection, 22% with keystone only, and 8% with Keystone Attention Over 30 clips it held about -9% , vs -17% for keystone + capstone Geiru Hybrid W&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxhyy9/brightness_issue_solved_geiru_keystone_attention/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
