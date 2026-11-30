@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-11-30T13:31:33+00:00</updated>
+<updated>2026-11-30T15:31:29+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.35303</id><title>SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset</title>
@@ -1963,60 +1963,5 @@
 <category term="lora"/>
 <summary>Hi, all. I was hoping someone could answer why my LoRA training sessions are taking at least 10 hours, when the expected training time is one to three. Here are the details of my situation: My computer has 32 GB of RAM, 12 GB of VRAM (GeForce RTX 5070), and my processor is an Intel Core Ultra 9 285k</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hi, all. I was hoping someone could answer why my LoRA training sessions are taking at least 10 hours, when the expected training time is one to three. Here are the details of my situation: My computer has 32 GB of RAM, 12 GB of VRAM (GeForce RTX 5070), and my processor is an Intel Core Ultra 9 285k. I am using the Amanatsu checkpoint model. I am training the LoRA on 15 1024x1024 images, with .txt files. I am using 1,500 steps, rank 32, bf16, and otherwise default settings. I'm at a loss why it should take so long. If anyone can provide any answers, I'd be immensely grateful. Thanks! submitted by /u/DoA_Reader_007 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxtmp1/why_is_my_lora_training_session_taking_10_hours/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxs8k1/moss_image_allpurpose_texttoimage_stunning/</id><title>MOSS Image: All-Purpose Text-to-Image | Stunning Aesthetics, Blazing Speed, Top-Tier Quality | Tuned Fusion Parameters | Beat Closed-Source Models</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxs8k1/moss_image_allpurpose_texttoimage_stunning/"/>
-<published>2026-11-16T15:27:51+00:00</published><updated>2026-11-16T15:27:51+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="upscaling"/>
-<category term="comfyui"/>
-<category term="lora"/>
-<summary>I tuned a MOSS Image workflow in ComfyUI around layer-specific Base/SFT blending, a low-strength Guanlan LoRA, and an 8-step acceleration option. For everyday text-to-image work, this is the combination I preferred: less of the overly polished look I got from SFT alone, without giving up the visual </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · upscaling, comfyui, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I tuned a MOSS Image workflow in ComfyUI around layer-specific Base/SFT blending, a low-strength Guanlan LoRA, and an 8-step acceleration option. For everyday text-to-image work, this is the combination I preferred: less of the overly polished look I got from SFT alone, without giving up the visual appeal I found missing in Base alone. The non-accelerated route remains available when texture matters more than turnaround time. I started with the individual models, then tested uniform blends ranging from 90% Base / 10% SFT to the reverse. After that, I moved to different ratios for different parts of the model and refined them through further image tests. The workflow stores those settings; it&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxs8k1/moss_image_allpurpose_texttoimage_stunning/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxrrsc/minimax_h3_image_can_not_make_eyes/</id><title>Minimax H3 Image can not make eyes!</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxrrsc/minimax_h3_image_can_not_make_eyes/"/>
-<published>2026-11-16T15:09:33+00:00</published><updated>2026-11-16T15:09:33+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="hdr"/>
-<category term="minimax"/>
-<summary>I have tried lower resolution, higher resolution, bf16 vae, P-H3 vae, HDR vae. I have tried with the image-detail hack posted by SEcourses and without, with different combinations of the hack from 10% all the way up to 90% (Which would obviously not work). Nothing helps. It just can't make eyes! I m</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · hdr, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I have tried lower resolution, higher resolution, bf16 vae, P-H3 vae, HDR vae. I have tried with the image-detail hack posted by SEcourses and without, with different combinations of the hack from 10% all the way up to 90% (Which would obviously not work). Nothing helps. It just can't make eyes! I mean at a first glance it looks great, but then... You see it and zooming in... OMG... Horrible!😣 It can't seem to be avoided. Something is strange about eyes! https://preview.redd.it/kuxao10vnz1i1.png?width=1965&amp;amp;format=png&amp;amp;auto=webp&amp;amp;s=1e3eaeafaf02a0a5e117d3b31cd1feda5161bdf2 https://textdrop.sh/yaZtxR#WTmOpEK65kVA7reQgqXf8MCvC7YXJBh-Xlg4O4u65JU submitted by /u/VirusCharacter [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxrrsc/minimax_h3_image_can_not_make_eyes/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxr2u0/what_is_the_best_ai_video_gen_i_can_do_on_my_specs/</id><title>What is the best AI video gen I can do on my specs?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxr2u0/what_is_the_best_ai_video_gen_i_can_do_on_my_specs/"/>
-<published>2026-11-16T14:42:37+00:00</published><updated>2026-11-16T14:42:37+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="video generation"/>
-<category term="ai video"/>
-<summary>I know nothing about video generation, so I am in need of help. These are my specs: GPU: RTX 3060 12GB VRAM CPU: Intel i5-10400F 2.90GHz RAM: 32GB I would prefer good times but then again I don't know anything. Thanks! submitted by /u/vixxzplayz123 [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 3 · video generation, ai video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I know nothing about video generation, so I am in need of help. These are my specs: GPU: RTX 3060 12GB VRAM CPU: Intel i5-10400F 2.90GHz RAM: 32GB I would prefer good times but then again I don't know anything. Thanks! submitted by /u/vixxzplayz123 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxr2u0/what_is_the_best_ai_video_gen_i_can_do_on_my_specs/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xxqdn5/graufels_a_minimax_h3_lighthouse_short_and_the/</id><title>Graufels, a MiniMax H3 lighthouse short, and the Filmworkbench v0.1.2 update</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xxqdn5/graufels_a_minimax_h3_lighthouse_short_and_the/"/>
-<published>2026-11-16T14:13:44+00:00</published><updated>2026-11-16T14:13:44+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="upscaler"/>
-<category term="rendering"/>
-<category term="comfyui"/>
-<category term="minimax"/>
-<summary>I updated my Filmworkbench, which is a a skill for your chat interface that let's you make semi-automated short films up to three minutes. It runs on claude or any local llm. This was a one-shot . One prompt and your LLM can flesh out the story, pick scenes and create a short movie. It basically use</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 5 · upscaler, rendering, comfyui, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I updated my Filmworkbench, which is a a skill for your chat interface that let's you make semi-automated short films up to three minutes. It runs on claude or any local llm. This was a one-shot . One prompt and your LLM can flesh out the story, pick scenes and create a short movie. It basically uses clip chaining and and different scene recipes and can hold the world quite consistent. The project is still ongoing, so there will be lots of ideas for the future (different genres, longer length). Original: https://www.reddit.com/r/StableDiffusion/comments/1xqgu4e/filmworkbench_making_semiautomated_short_films/ As an example: Here's Graufels , a short about two lighthouse keepers trying to get &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xxqdn5/graufels_a_minimax_h3_lighthouse_short_and_the/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xxpxb9/how_i_tried_to_animate_ai_art_for_a_2d_game_how/</id><title>How I tried to animate AI art for a 2D game. How would you do it?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xxpxb9/how_i_tried_to_animate_ai_art_for_a_2d_game_how/"/>
-<published>2026-11-16T13:54:37+00:00</published><updated>2026-11-16T13:54:37+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="image-to-video"/>
-<category term="smoke"/>
-<category term="flux"/>
-<category term="lora"/>
-<summary>I'm building a 2D game that generates its art while you play, on FLUX.2 klein 4B with a LoRA trained on an illustrator's style. Things like fire, smoke or steam need to loop constantly, and this takes only a few frames and therefore should be cheap and fast. Approach 1: describing the motion The mod</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 4 · image-to-video, smoke, flux, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I'm building a 2D game that generates its art while you play, on FLUX.2 klein 4B with a LoRA trained on an illustrator's style. Things like fire, smoke or steam need to loop constantly, and this takes only a few frames and therefore should be cheap and fast. Approach 1: describing the motion The model gets the base drawing as reference and one prompt per frame e.g, "flames leaning left" and "flames leaning right" then put together into a loop. The model kinda overdid each swing and it looks unnatural, and since it redraws the whole image, the stones under the fire changed as well. https://i.redd.it/c24va39icz1i1.gif Approach 2: masked variants I stopped describing the motion and instead have&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xxpxb9/how_i_tried_to_animate_ai_art_for_a_2d_game_how/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
