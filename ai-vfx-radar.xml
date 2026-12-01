@@ -2,8 +2,193 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-01T08:00:32+00:00</updated>
+<updated>2026-12-01T09:30:33+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2611.38025</id><title>PlayRender: Streaming Neural Rendering for Interactive Worlds</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.38025"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video diffusion"/>
+<category term="denoising"/>
+<category term="rendering"/>
+<category term="diffusion transformer"/>
+<summary>arXiv:2611.38025v1 Announce Type: new Abstract: Rendering a game simulation into game-quality video with a generative model offers a path toward neural rendering for interactive worlds, provided that the video follows the simulation precisely and is produced as the simulation unfolds. We introduce P</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video diffusion, denoising, rendering, diffusion transformer&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.38025v1 Announce Type: new Abstract: Rendering a game simulation into game-quality video with a generative model offers a path toward neural rendering for interactive worlds, provided that the video follows the simulation precisely and is produced as the simulation unfolds. We introduce PlayRender, a streaming neural renderer behind a game engine: the engine rasterizes its untextured 3D proxies and thereby determines what happens, including motion and contacts between characters, and a first frame and reference images of the characters and the scene determine how it looks. A bidirectional teacher learns this control by packing control and target latents into the same frames of a v&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.38025"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.38065</id><title>Anisotropic Feature Caching for Training-Free Long Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.38065"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="denoising"/>
+<category term="wan2"/>
+<category term="hunyuanvideo"/>
+<category term="diffusion transformer"/>
+<summary>arXiv:2611.38065v1 Announce Type: new Abstract: Training-free long video generation commonly extends a short-clip diffusion transformer with dual-path sampling: at every denoising step a local path denoises overlapping temporal windows, a global path denoises temporally dilated clips, and the two pr</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, denoising, wan2, hunyuanvideo, diffusion transformer&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.38065v1 Announce Type: new Abstract: Training-free long video generation commonly extends a short-clip diffusion transformer with dual-path sampling: at every denoising step a local path denoises overlapping temporal windows, a global path denoises temporally dilated clips, and the two predictions are fused. A 21 s video then needs 11 to 14 backbone evaluations per step and several GPU-hours in total. Existing feature caches treat all of these evaluations alike, although their errors do not affect the output equally: the fusion weight scales the error of each path and drives the global contribution toward zero late in sampling, and only a non-overlapping subset of the local window&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.38065"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.38312</id><title>StablePrivacy: Zero-Shot Full-Body Video Anonymization Using Diffusion Models For Downstream Data Utility</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.38312"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="segmentation"/>
+<category term="inpainting"/>
+<category term="stable diffusion"/>
+<category term="controlnet"/>
+<category term="consistency"/>
+<summary>arXiv:2611.38312v1 Announce Type: new Abstract: Existing privacy research mainly targets facial anonymization in images, overlooking identifying cues beyond the face (e.g., clothing and hair) or the challenges of video data. We propose StablePrivacy, a diffusion-based framework for full-body video a</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · segmentation, inpainting, stable diffusion, controlnet, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.38312v1 Announce Type: new Abstract: Existing privacy research mainly targets facial anonymization in images, overlooking identifying cues beyond the face (e.g., clothing and hair) or the challenges of video data. We propose StablePrivacy, a diffusion-based framework for full-body video anonymization that improves the privacy--utility trade-off. Built on Stable Diffusion, our method operates in a zero-shot manner without dataset-specific training. The framework preserves pose and scene context via ControlNet conditioning and latent-space inpainting, while a memory bank enforces temporal consistency across frames. We further introduce an injection module that retains task-relevant &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.38312"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.38529</id><title>MoDiR: Motion-Aware Compositional Dictionaries for Efficient Feed-Forward 4D Reconstruction</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.38529"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="3d reconstruction"/>
+<category term="tracking"/>
+<category term="multi-view"/>
+<summary>arXiv:2611.38529v1 Announce Type: new Abstract: Recent feed-forward 4D reconstruction models recover 3D scene geometry and motion directly from video, but their reliance on global attention to combine information across frames makes long sequences costly to process. In multi-view 3D reconstruction, </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 4d, 3d reconstruction, tracking, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.38529v1 Announce Type: new Abstract: Recent feed-forward 4D reconstruction models recover 3D scene geometry and motion directly from video, but their reliance on global attention to combine information across frames makes long sequences costly to process. In multi-view 3D reconstruction, token merging reduces this cost by assigning tokens with similar features to a shared representative. However, in dynamic videos, we observe that patches with similar features can correspond to different 3D positions and that tokens matched to the same representative can produce substantially different attention outputs. Based on these observations, we propose MoDiR, a motion-aware token reduction&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.38529"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.38609</id><title>WorldSmith: Unified Agentic 3D and 4D Content Creation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.38609"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="animation"/>
+<category term="blender"/>
+<category term="scene reconstruction"/>
+<summary>arXiv:2611.38609v1 Announce Type: new Abstract: Creating usable 3D and 4D content requires more than generating geometry: assets must be edited without damaging existing content, articulated motion must respect a rig, and objects must retain their identities when assembled into scenes. These operati</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 4d, animation, blender, scene reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.38609v1 Announce Type: new Abstract: Creating usable 3D and 4D content requires more than generating geometry: assets must be edited without damaging existing content, articulated motion must respect a rig, and objects must retain their identities when assembled into scenes. These operations are typically addressed by separate models and workflows. We present a unified agentic framework that organizes them around executable Blender programs and visual feedback. A vision-language agent authors code, invokes specialist tools, inspects rendered outcomes, and revises explicit assets within a shared execution environment, without task-specific agent training. Task-specific execution ha&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.38609"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.39035</id><title>Reconstructing High-Fidelity 3D Part Assemblies via Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.39035"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="3d reconstruction"/>
+<category term="tracking"/>
+<summary>arXiv:2611.39035v1 Announce Type: new Abstract: 3D part assembly aims to arrange and connect individual components into functional objects by determining their spatial configurations and assembly relationships. However, existing methods primarily focus on geometric reasoning and assembly feasibility</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, 3d reconstruction, tracking&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.39035v1 Announce Type: new Abstract: 3D part assembly aims to arrange and connect individual components into functional objects by determining their spatial configurations and assembly relationships. However, existing methods primarily focus on geometric reasoning and assembly feasibility. They often rely on predefined CAD models or point clouds and do not directly target high-fidelity 3D assembly reconstruction for immersive visualization and interactive applications. In this paper, we propose AssemblyGS, the first framework for reconstructing high-fidelity 3D part assemblies from assembly demonstration videos using 3D Gaussian Splatting. Specifically, we introduce a Gaussian Ass&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.39035"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.39370</id><title>PanoTrek: Generating Explorable 3D Worlds via Camera-Controlled Panoramic Video</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.39370"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="3d gaussian"/>
+<category term="3d reconstruction"/>
+<category term="camera control"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2611.39370v1 Announce Type: new Abstract: Creating high-fidelity, explorable 3D worlds from a single panorama offers a promising route to immersive content creation. However, a panorama captures the scene from one position, while reconstruction requires detailed, camera-aligned, geometrically </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · video generation, 3d gaussian, 3d reconstruction, camera control, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.39370v1 Announce Type: new Abstract: Creating high-fidelity, explorable 3D worlds from a single panorama offers a promising route to immersive content creation. However, a panorama captures the scene from one position, while reconstruction requires detailed, camera-aligned, geometrically consistent views of unobserved regions. Learning to generate such views is constrained by the scarcity of high-resolution, high-quality panoramic videos spanning diverse scenes. We present PanoTrek, a framework that generates panoramic videos as multi-view observations for explicit 3D reconstruction. We construct PanoTraj, a rendered panoramic video dataset spanning indoor and outdoor environments&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.39370"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.39442</id><title>Count Once, Carry Through: A Training-Free Framework for Numerically Aligned Text-to-Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.39442"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="text-to-video"/>
+<category term="denoising"/>
+<category term="consistency"/>
+<summary>arXiv:2611.39442v1 Announce Type: new Abstract: Text-to-video diffusion models often struggle to generate the specified number of objects and maintain that count throughout a video. A key challenge is that count estimates are less reliable early in denoising, whereas the global layout is already dif</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, video diffusion, text-to-video, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.39442v1 Announce Type: new Abstract: Text-to-video diffusion models often struggle to generate the specified number of objects and maintain that count throughout a video. A key challenge is that count estimates are less reliable early in denoising, whereas the global layout is already difficult to revise in later steps. We introduce OTC (Observe, Think, and Carry), a training-free framework that separates numerically aligned anchor generation from temporal propagation. Observe identifies instances in a draft anchor latent by associating self-attention clusters with object categories through cross-attention. Think performs localized edits and verifies their outcomes by recounting. &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.39442"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.39699</id><title>CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.39699"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="dit"/>
+<category term="consistency"/>
+<summary>arXiv:2611.39699v1 Announce Type: new Abstract: Recent advances in video diffusion models and LLM-driven coding agents have enabled promising progress in automated video generation. However, generating coherent multi-shot narrative videos remains challenging: end-to-end diffusion models struggle to </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, video diffusion, dit, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.39699v1 Announce Type: new Abstract: Recent advances in video diffusion models and LLM-driven coding agents have enabled promising progress in automated video generation. However, generating coherent multi-shot narrative videos remains challenging: end-to-end diffusion models struggle to preserve object states across cuts and often alter the entire video when a single shot is edited, while existing 3D agents suffer from fragile spatial control and slow environment interaction that bottlenecks interactive coding. To provide a stable world state across cuts, we present CineCoder, a visual coding framework that anchors scenes, stateful objects, and characters in executable code befor&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.39699"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.40817</id><title>CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.40817"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="animation"/>
+<category term="render"/>
+<category term="rendering"/>
+<category term="blender"/>
+<category term="consistency"/>
+<summary>arXiv:2611.40817v1 Announce Type: new Abstract: Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appeara</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · animation, render, rendering, blender, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.40817v1 Announce Type: new Abstract: Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leaving a gap between using visual feedback and learning from it. We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learn&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.40817"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.40949</id><title>Will It Render? Learned Attention Steering for Object Presence in Text-to-Video</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.40949"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="text-to-video"/>
+<category term="render"/>
+<category term="rendering"/>
+<category term="wan2"/>
+<summary>arXiv:2611.40949v1 Announce Type: new Abstract: Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantia</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · text-to-video, render, rendering, wan2&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.40949v1 Announce Type: new Abstract: Text-to-video diffusion models generate increasingly realistic videos, yet often fail to render all objects requested by the prompt, particularly as the number of objects grows. Improving such fine-grained adherence through training requires substantial video supervision, motivating inference-time methods that steer intermediate diffusion latents. Existing approaches typically define hand-crafted objectives over cross-attention maps, relying on indirect attention statistics rather than whether the model ultimately renders a requested object. We propose AttnSteer, a learned attention-steering model that predicts object rendering directly from in&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.40949"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.38391</id><title>SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.38391"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<summary>arXiv:2611.38391v1 Announce Type: cross Abstract: We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a s</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · gaussian splatting, 3d gaussian&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.38391v1 Announce Type: cross Abstract: We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of training memory. By dropping the first moment, pooling the second moment across a Gaussian, and exploiting the low-rank structure of gradients, we achieve a $3.3\times$ reduction in static memory, and a $1.7\times$ reduction in peak memory on standard benchmarks that grows to $2.5\times$ at scale. Our approach also lowers the memory bandwidth for the optimizer, resulting in &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.38391"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.39124</id><title>A Test-Time Solver for Uncertainty-Aware 4D Novel View Synthesis</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.39124"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="novel view synthesis"/>
+<category term="4d"/>
+<summary>arXiv:2611.39124v1 Announce Type: cross Abstract: 4D novel view synthesis (NVS) methods require many input frames to faithfully reconstruct long, complex, and dynamic scenes. However, current Transformer-based methods are bottlenecked by the quadratic scaling of softmax attention. Test-time training</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · novel view synthesis, 4d&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.39124v1 Announce Type: cross Abstract: 4D novel view synthesis (NVS) methods require many input frames to faithfully reconstruct long, complex, and dynamic scenes. However, current Transformer-based methods are bottlenecked by the quadratic scaling of softmax attention. Test-time training (TTT) attempts to address this limitation by compressing tokens into fast weights at linear cost, but introduces a dependency on token order that can affect performance, as well as the need for gradient-based optimization at inference time. We propose a novel Test-time solver (TTS) layer that solves the same fitting via a closed-form expression, resulting in an order-invariant approach that train&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.39124"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2603.02048</id><title>Volumetric Simulation and Rendering of Heat-induced Optical Turbulence at Interactive Rates</title>
+<link rel="alternate" href="https://arxiv.org/abs/2603.02048"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="render"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<summary>arXiv:2603.02048v2 Announce Type: replace Abstract: Heat-induced optical turbulence produces complex, depth-dependent image distortions that are challenging to simulate interactively because thermally-driven flow must be coupled with refractive light transport. Existing methods either rely on single</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · render, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2603.02048v2 Announce Type: replace Abstract: Heat-induced optical turbulence produces complex, depth-dependent image distortions that are challenging to simulate interactively because thermally-driven flow must be coupled with refractive light transport. Existing methods either rely on single-view 2D screen-space warping that breaks multi-view coherence, or employ high-fidelity offline solvers that preclude interactive use. We present an interactive, fully 3D Lagrangian framework that models the complete simulation pipeline from thermal transport to density variation to optical refraction. Our system augments Smoothed Particle Hydrodynamics (SPH) with temperature transport, buoyancy, &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2603.02048"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2607.05376</id><title>MV-Forcing: Long Multi-View Video Generation via 4D-Grounded Spatio-Temporal Self-Forcing</title>
+<link rel="alternate" href="https://arxiv.org/abs/2607.05376"/>
+<published>2026-12-01T05:00:00+00:00</published><updated>2026-12-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="4d"/>
+<category term="3d reconstruction"/>
+<category term="denoising"/>
+<category term="render"/>
+<category term="multi-view"/>
+<summary>arXiv:2607.05376v2 Announce Type: replace-cross Abstract: Recent advances in video diffusion models have enabled either long single-view generation through temporal autoregression, or short multi-view synthesis through bidirectional attention. However, generating long, multi-view consistent videos o</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 9 · video generation, video diffusion, 4d, 3d reconstruction, denoising, render, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2607.05376v2 Announce Type: replace-cross Abstract: Recent advances in video diffusion models have enabled either long single-view generation through temporal autoregression, or short multi-view synthesis through bidirectional attention. However, generating long, multi-view consistent videos of dynamic scenes remains unsolved. In this work, we present MV-Forcing, a framework that composes temporal and view-wise autoregression within a single diffusion model by introducing a 4D geometric bridge between sequentially generated views. Our key insight is that an autoregressive 3D reconstruction model naturally interfaces between autoregressively generated views. Given a completed source vie&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.05376"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://arxiv.org/abs/2611.35303</id><title>SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset</title>
 <link rel="alternate" href="https://arxiv.org/abs/2611.35303"/>
@@ -1550,26 +1735,5 @@
 <category term="minimax"/>
 <summary>Hey, so I still can't get this under control. I generate videos with minimax H3 and the video itself is great. But the sound just keeps adding stuff I never write in the prompt OR goes directly against my prompt, for example I write "no background music, nobody talks" and it's ignored. Some people l</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey, so I still can't get this under control. I generate videos with minimax H3 and the video itself is great. But the sound just keeps adding stuff I never write in the prompt OR goes directly against my prompt, for example I write "no background music, nobody talks" and it's ignored. Some people linked me a website before, but I fail to understand that website, so it'd be really great if those of you familiar with minimax H3 could simply give me a short, easy to undestand desription how to avoid background music and unwanted voices, with examples if possible. Thank you! submitted by /u/bickid [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xyiigi/minimax_h3videos_keep_adding_nonsense_voices_and/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://github.com/superdesigndev/treg</id><title>superdesigndev/treg</title>
-<link rel="alternate" href="https://github.com/superdesigndev/treg"/>
-<published>2026-11-17T09:30:29+00:00</published><updated>2026-11-17T09:30:29+00:00</updated>
-<author><name>GitHub trending (Python)</name></author>
-<category term="video generation"/>
-<category term="render"/>
-<summary>OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn https://treg.to Treg (OpenRouter for Tools) OpenRouter, but for agent tools instead of models. Point an agent at one base URL with one token and it can do the job: a curated catalog of thousands of endpoints across many p</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;GitHub trending (Python) · score 2 · video generation, render&lt;/small&gt;&lt;/p&gt;&lt;p&gt;OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn https://treg.to Treg (OpenRouter for Tools) OpenRouter, but for agent tools instead of models. Point an agent at one base URL with one token and it can do the job: a curated catalog of thousands of endpoints across many providers — SEO and backlinks, social and trends, people and company enrichment, ads, scraping, image and video generation — priced per call, from a cent , with no provider signup. Plus your own team's keys, skills and CLIs, callable by every teammate's agent without the credential ever leaving the server. Ask for the task, not the tool. You do not need to know which vendor sells backlink data, or &lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/superdesigndev/treg"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xyfl2x/looking_for_comfyui_workflows_or_tips_for_true/</id><title>Looking for ComfyUI workflows or tips for true image style transformation</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xyfl2x/looking_for_comfyui_workflows_or_tips_for_true/"/>
-<published>2026-11-17T08:56:58+00:00</published><updated>2026-11-17T08:56:58+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="upscaling"/>
-<category term="comfyui"/>
-<category term="flux"/>
-<summary>Hi everyone! I’m looking for advice, ideas, or ComfyUI workflows for transforming existing images into a completely different visual style . My current use case involves low-detail 3D CGI comics that I’d like to transform into convincing photorealistic images. The goal is true stylistic reinterpreta</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 4 · upscaling, comfyui, flux&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hi everyone! I’m looking for advice, ideas, or ComfyUI workflows for transforming existing images into a completely different visual style . My current use case involves low-detail 3D CGI comics that I’d like to transform into convincing photorealistic images. The goal is true stylistic reinterpretation rather than simply applying a filter, upscaling, or enhancing the original image . Ideally, the transformation should preserve most of the original content, including characters, identities, poses, composition, objects, and text, while completely reimagining the visual appearance. I’d also love a solution that works across different scenes without having to manually describe the image content&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xyfl2x/looking_for_comfyui_workflows_or_tips_for_true/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
