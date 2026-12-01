@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-01T11:31:56+00:00</updated>
+<updated>2026-12-01T13:31:48+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://github.com/superdesigndev/treg</id><title>superdesigndev/treg</title>
@@ -1715,35 +1715,5 @@
 <category term="3d gaussian"/>
 <summary>arXiv:2611.22240v1 Announce Type: cross Abstract: Scenes captured with handheld and wearable cameras are still shipped to a CUDA workstation for 3D Gaussian Splatting (3DGS) training. Training on the device that captured them, or on its companion phone or laptop, requires more than translating kerne</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · gaussian splatting, 3d gaussian&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.22240v1 Announce Type: cross Abstract: Scenes captured with handheld and wearable cameras are still shipped to a CUDA workstation for 3D Gaussian Splatting (3DGS) training. Training on the device that captured them, or on its companion phone or laptop, requires more than translating kernels: GPUs and drivers differ in parallel features, memory limits, and command submission, and these differences decide whether a training schedule executes and returns the correct update. We present Cross3DGS, a cross-vendor, cross-platform Vulkan trainer that keeps one optimizer and chooses its execution schedule per device in two steps: rules on device limits, workload size, and observed driver f&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.22240"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xyj9vg/anyone_skipping_the_upscale_chain_with_native_4k/</id><title>Anyone skipping the upscale chain with native 4K generation on 16GB VRAM?</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xyj9vg/anyone_skipping_the_upscale_chain_with_native_4k/"/>
-<published>2026-11-17T12:32:44+00:00</published><updated>2026-11-17T12:32:44+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="upscaling"/>
-<category term="minimax"/>
-<summary>Anyone tested the new MiniMax H3-Image open weights locally at 4K? I am running a 4070 Ti Super (16GB VRAM) and I wonder if my card can even handle generating at that resolution out of the box without running into OOM errors. To be honest I am tired of the upscale workflows. You dial in a great 1K o</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 2 · upscaling, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Anyone tested the new MiniMax H3-Image open weights locally at 4K? I am running a 4070 Ti Super (16GB VRAM) and I wonder if my card can even handle generating at that resolution out of the box without running into OOM errors. To be honest I am tired of the upscale workflows. You dial in a great 1K or 2K generation, running it through Hires.fix or an upscale node ends up ruining the best parts of the image. Things like, the original composition gets shifted. Skin pores are gone, and turn into something plasticky. Clothes lose texture. It just kicks back in that AI sheen. Skipping the whole upscaling chain would be nice if 4K does hold up. Would be good to know if anyone’s got a workflow runni&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xyj9vg/anyone_skipping_the_upscale_chain_with_native_4k/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xyis6a/btw_pan2_native_on_comfy_now/</id><title>Btw PAN2 native on Comfy now</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xyis6a/btw_pan2_native_on_comfy_now/"/>
-<published>2026-11-17T12:07:16+00:00</published><updated>2026-11-17T12:07:16+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="world model"/>
-<category term="wan"/>
-<category term="minimax"/>
-<summary>if there is already mentioned about this on comfy native please feel free to take down. TLDR: I think their approach is more so on world model / physic prediction engine just like Cosmos, so for those of you who want to test on VLA it is a welcome. Latent compression is Wan 2.2 VAE, could be as fast</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 3 · world model, wan, minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;if there is already mentioned about this on comfy native please feel free to take down. TLDR: I think their approach is more so on world model / physic prediction engine just like Cosmos, so for those of you who want to test on VLA it is a welcome. Latent compression is Wan 2.2 VAE, could be as fast as Minimax H3. TE is 9B Qwen (YEY CHEAP TE) No WF yet, even from Comfy submitted by /u/Altruistic_Heat_9531 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xyis6a/btw_pan2_native_on_comfy_now/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xyiigi/minimax_h3videos_keep_adding_nonsense_voices_and/</id><title>Minimax H3-videos keep adding nonsense voices and music, how to avoid?</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xyiigi/minimax_h3videos_keep_adding_nonsense_voices_and/"/>
-<published>2026-11-17T11:53:40+00:00</published><updated>2026-11-17T11:53:40+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="minimax"/>
-<summary>Hey, so I still can't get this under control. I generate videos with minimax H3 and the video itself is great. But the sound just keeps adding stuff I never write in the prompt OR goes directly against my prompt, for example I write "no background music, nobody talks" and it's ignored. Some people l</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · minimax&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hey, so I still can't get this under control. I generate videos with minimax H3 and the video itself is great. But the sound just keeps adding stuff I never write in the prompt OR goes directly against my prompt, for example I write "no background music, nobody talks" and it's ignored. Some people linked me a website before, but I fail to understand that website, so it'd be really great if those of you familiar with minimax H3 could simply give me a short, easy to undestand desription how to avoid background music and unwanted voices, with examples if possible. Thank you! submitted by /u/bickid [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xyiigi/minimax_h3videos_keep_adding_nonsense_voices_and/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
