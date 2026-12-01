@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-01T05:30:23+00:00</updated>
+<updated>2026-12-01T07:30:32+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
 <entry>
 <id>https://arxiv.org/abs/2611.35303</id><title>SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset</title>
@@ -1571,59 +1571,5 @@
 <category term="flux"/>
 <summary>Hi everyone! I’m looking for advice, ideas, or ComfyUI workflows for transforming existing images into a completely different visual style . My current use case involves low-detail 3D CGI comics that I’d like to transform into convincing photorealistic images. The goal is true stylistic reinterpreta</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 4 · upscaling, comfyui, flux&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hi everyone! I’m looking for advice, ideas, or ComfyUI workflows for transforming existing images into a completely different visual style . My current use case involves low-detail 3D CGI comics that I’d like to transform into convincing photorealistic images. The goal is true stylistic reinterpretation rather than simply applying a filter, upscaling, or enhancing the original image . Ideally, the transformation should preserve most of the original content, including characters, identities, poses, composition, objects, and text, while completely reimagining the visual appearance. I’d also love a solution that works across different scenes without having to manually describe the image content&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xyfl2x/looking_for_comfyui_workflows_or_tips_for_true/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xydyog/large_lora_collection_helper_extension_forge_neo/</id><title>Large LoRA Collection Helper Extension (Forge Neo)</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xydyog/large_lora_collection_helper_extension_forge_neo/"/>
-<published>2026-11-17T07:13:07+00:00</published><updated>2026-11-17T07:13:07+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="lora"/>
-<summary>I have upwards of 30,000 loras in my collection, and it was getting increasingly difficult to access them without severe slowdown. So, I had ChatGPT develop an extension that fixes basically all the issues I had. Mainly Incremental LoRA loading and an optimized, debounced search - as well as adding </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;I have upwards of 30,000 loras in my collection, and it was getting increasingly difficult to access them without severe slowdown. So, I had ChatGPT develop an extension that fixes basically all the issues I had. Mainly Incremental LoRA loading and an optimized, debounced search - as well as adding a random sort option, and adjustable heights for the card display while accessing it on mobile). It now has performance comparable to having a very minimalist lora collection. https://github.com/Kaybe97/forge-large-collection-helper submitted by /u/Artistic-Account-423 [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xydyog/large_lora_collection_helper_extension_forge_neo/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xydt2j/vid_upscalers_relayvsr_5x_render_speed_vs/</id><title>vid upscalers: RelayVSR (5x render speed) vs Starlight (more details)</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xydt2j/vid_upscalers_relayvsr_5x_render_speed_vs/"/>
-<published>2026-11-17T07:03:28+00:00</published><updated>2026-11-17T07:03:28+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="render"/>
-<category term="comfyui"/>
-<summary>ComfyUI nodes also! submitted by /u/reeight [link] [comments]</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 3 · render, comfyui&lt;/small&gt;&lt;/p&gt;&lt;p&gt;ComfyUI nodes also! submitted by /u/reeight [link] [comments]&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xydt2j/vid_upscalers_relayvsr_5x_render_speed_vs/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/StableDiffusion/comments/1xyd6gl/posewright_a_simple_program_to_pose_figures_for/</id><title>Posewright: A Simple program to pose figures for img2img generations</title>
-<link rel="alternate" href="https://www.reddit.com/r/StableDiffusion/comments/1xyd6gl/posewright_a_simple_program_to_pose_figures_for/"/>
-<published>2026-11-17T06:25:15+00:00</published><updated>2026-11-17T06:25:15+00:00</updated>
-<author><name>r/StableDiffusion</name></author>
-<category term="comfyui"/>
-<category term="controlnet"/>
-<summary>This program allows you to pose up to four 3D figures right in your browser, then export ControlNet images straight from the same camera view, with everything lined up pixel for pixel. What it exports: OpenPose (with optional hands and face) Depth, normals, and a wireframe for canny or lineart Per-f</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/StableDiffusion · score 2 · comfyui, controlnet&lt;/small&gt;&lt;/p&gt;&lt;p&gt;This program allows you to pose up to four 3D figures right in your browser, then export ControlNet images straight from the same camera view, with everything lined up pixel for pixel. What it exports: OpenPose (with optional hands and face) Depth, normals, and a wireframe for canny or lineart Per-figure masks and per-figure OpenPose images, handy for regional prompting with multiple characters A shaded 3D model plate and a 3D outline for Anima's 3D pose ControlNet It has body and pose presets, FK and IK posing, mirroring, and joint limits. Export sizes run from 512 up to 1024×1536, or any custom size, and you can export everything at once as a zip. Drop the images into Load Image, then Appl&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/StableDiffusion/comments/1xyd6gl/posewright_a_simple_program_to_pose_figures_for/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xycr1g/open_source_animation_and_vfx_pipeline/</id><title>Open Source animation and VFX pipeline integration for ComfyUI and Prism Pipeline</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xycr1g/open_source_animation_and_vfx_pipeline/"/>
-<published>2026-11-17T06:00:57+00:00</published><updated>2026-11-17T06:00:57+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="animation"/>
-<category term="vfx"/>
-<category term="comfyui"/>
-<category term="nuke"/>
-<category term="blender"/>
-<summary>We released an open-source animation and VFX pipeline integration for ComfyUI and Prism Pipeline. It lets you manage and version your ComfyUI workflows in projects with assets, sequences and shots. You can easily bring in media or 3D assets from other tools like Blender and publish generated content</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 8 · animation, vfx, comfyui, nuke, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;We released an open-source animation and VFX pipeline integration for ComfyUI and Prism Pipeline. It lets you manage and version your ComfyUI workflows in projects with assets, sequences and shots. You can easily bring in media or 3D assets from other tools like Blender and publish generated content back to the project for use in Nuke, After Effects and other tools. You can find the custom node in the ComfyUI Nodes Manager by searching for the "Prism Pipeline" node pack. https://registry.comfy.org/nodes/ComfyUI-Prism-Pipeline You can also download Prism from our website and add the ComfyUI integration from there. Check out the docs here: https://prism-pipeline.com/docs/latest/plugins/comfyui&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xycr1g/open_source_animation_and_vfx_pipeline/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://www.reddit.com/r/comfyui/comments/1xycqcn/viggle_character_motion_transfer_in_comfyui_6gb/</id><title>Viggle Character Motion Transfer in ComfyUI – 6GB VRAM + Fully Automated Workflow</title>
-<link rel="alternate" href="https://www.reddit.com/r/comfyui/comments/1xycqcn/viggle_character_motion_transfer_in_comfyui_6gb/"/>
-<published>2026-11-17T06:00:03+00:00</published><updated>2026-11-17T06:00:03+00:00</updated>
-<author><name>r/comfyui</name></author>
-<category term="upscaling"/>
-<category term="comfyui"/>
-<category term="minimax"/>
-<category term="lora"/>
-<summary>Hello everyone I’ve just released a new fully automated Viggle character motion transfer workflow that works with 6GB of vram. This workflow allows you to take any character reference image and transfer the motion from a video onto that character with impressive precision,it is optimized for low-VRA</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;r/comfyui · score 5 · upscaling, comfyui, minimax, lora&lt;/small&gt;&lt;/p&gt;&lt;p&gt;Hello everyone I’ve just released a new fully automated Viggle character motion transfer workflow that works with 6GB of vram. This workflow allows you to take any character reference image and transfer the motion from a video onto that character with impressive precision,it is optimized for low-VRAM users thanks to the INT8 ConvRot version of the Viggle model . you can also use LoRA version that converts MiniMax H3 Ref2V into Viggle mode for the motion-transfer process. The entire workflow is highly automated: ➡️ Load your character reference image ➡️ Upload your motion video ➡️ Choose the video duration ➡️ Let the integrated Qwen VL prompt system analyze the video and handle the prompting &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.reddit.com/r/comfyui/comments/1xycqcn/viggle_character_motion_transfer_in_comfyui_6gb/"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
