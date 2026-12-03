@@ -2,8 +2,253 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-03T03:30:47+00:00</updated>
+<updated>2026-12-03T05:30:38+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.03083</id><title>Domain-Adapted Stable Diffusion for Mask-Guided Residential Landscape Inpainting: A Small-Data Case Study</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03083"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="inpainting"/>
+<category term="denoising"/>
+<category term="rendering"/>
+<category term="stable diffusion"/>
+<summary>arXiv:2612.03083v1 Announce Type: new Abstract: Text-guided diffusion models can generate convincing outdoor scenes, but redesigning the garden in a photograph of a real home requires two things that general-purpose models do not provide by default: familiarity with landscaping vocabulary (decking, </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · inpainting, denoising, rendering, stable diffusion&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03083v1 Announce Type: new Abstract: Text-guided diffusion models can generate convincing outdoor scenes, but redesigning the garden in a photograph of a real home requires two things that general-purpose models do not provide by default: familiarity with landscaping vocabulary (decking, stone pathways, hedging, raised planters) and strict preservation of everything outside the region being redesigned. We study a simple recipe that targets both. We briefly fine-tune the U-Net of Stable Diffusion 2 on 433 captioned landscaping images, keeping the autoencoder and text encoder frozen, and use the resulting checkpoint for mask-guided latent editing in which only a user-painted ground &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03083"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03104</id><title>VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03104"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="relighting"/>
+<category term="smoke"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.03104v1 Announce Type: new Abstract: Reconstructing dynamic smoke from rendered multi-view videos requires recovering fine-scale geometry while accounting for self-shadowing. Although volumetric Gaussian reconstruction has advanced view synthesis, approaches focused on camera-side transmi</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · 4d, relighting, smoke, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03104v1 Announce Type: new Abstract: Reconstructing dynamic smoke from rendered multi-view videos requires recovering fine-scale geometry while accounting for self-shadowing. Although volumetric Gaussian reconstruction has advanced view synthesis, approaches focused on camera-side transmittance neglect light-side attenuation, baking shadows into primitive colors and limiting relighting. We present VFOM-GS, a shadow-aware 4D Gaussian reconstruction framework that explicitly couples self-shadow formation to the reconstructed density field. Our Volumetric Fourier Opacity Map (VFOM) encodes analytic Gaussian ray profiles in a compact Fourier basis to estimate light-side transmittance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03104"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03163</id><title>CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03163"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.03163v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) relies on sparse structurefrom-motion initialization and often fails in textureless or sparsely observed regions. While densification can reduce rendering residuals, blindly propagating new Gaussians in regions with insuffi</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03163v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) relies on sparse structurefrom-motion initialization and often fails in textureless or sparsely observed regions. While densification can reduce rendering residuals, blindly propagating new Gaussians in regions with insufficient multi-view evidence frequently creates floaters, thick surfaces, and inconsistent geometry. We introduce CalibGS, a calibrated selective geometric completion framework that reformulates densification as a three-action decision. Starting from a standard 3DGS warm-up, CalibGS evaluates high-residual candidates using multi-view geometric evidence, including track support, triangulation geometry&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03163"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03164</id><title>TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03164"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="compositing"/>
+<category term="rendering"/>
+<summary>arXiv:2612.03164v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) renders each pixel via alpha-compositing, whose weights form a proper probability distribution over the Gaussians along a ray. We show the resulting mixture variance $\hat{U}=\mathbb{E}[c^2]-\mathbb{E}[c]^2$ is exactly the </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, compositing, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03164v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) renders each pixel via alpha-compositing, whose weights form a proper probability distribution over the Gaussians along a ray. We show the resulting mixture variance $\hat{U}=\mathbb{E}[c^2]-\mathbb{E}[c]^2$ is exactly the disagreement of a weighted ensemble of per-ray scene hypotheses -- the 3DGS analogue of deep-ensemble predictive variance -- giving 3DGS a parameter-free, single-forward-pass uncertainty signal. We derive its complete analytic gradient through the compositing transmittance recursion, making $\hat{U}$ trainable, and calibrate it with a stop-gradient heteroscedastic negative-log-likelihood that prev&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03164"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03230</id><title>STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03230"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="4d"/>
+<category term="rendering"/>
+<summary>arXiv:2612.03230v1 Announce Type: new Abstract: 4D Gaussian Splatting (4DGS) synthesizes novel views of dynamic scenes in real time, but the Level-of-Detail (LoD) of its renderings is fixed to the spatio-temporal resolution of the training videos. In practice, however, users demand more than novel v</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · novel view synthesis, gaussian splatting, 4d, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03230v1 Announce Type: new Abstract: 4D Gaussian Splatting (4DGS) synthesizes novel views of dynamic scenes in real time, but the Level-of-Detail (LoD) of its renderings is fixed to the spatio-temporal resolution of the training videos. In practice, however, users demand more than novel view synthesis, such as zooming into regions of interest or slowing playback down, which requires rendering views at spatio-temporal resolutions beyond those observed in training, without compromising the compact storage and real-time interactivity of 4DGS. Existing LoD-controllable GS methods address only the spatial axis of static scenes. They either filter detail away for distant views or store &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03230"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03240</id><title>Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03240"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="denoising"/>
+<category term="consistency"/>
+<summary>arXiv:2612.03240v1 Announce Type: new Abstract: Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, video diffusion, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03240v1 Announce Type: new Abstract: Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and propagate errors under prompt changes. These limitations arise from failing to distinguish useful from conflicting history and account for its varying utility across denoising steps and prompt changes. To address these limitations, here we present a framework, Policy Forcing, which learns a lightweight policy that selectively masks cached frames from a frozen generator's attention at each denoisin&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03240"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03356</id><title>GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03356"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video diffusion"/>
+<category term="novel view synthesis"/>
+<category term="4d"/>
+<category term="render"/>
+<category term="rendering"/>
+<category term="dit"/>
+<category term="consistency"/>
+<summary>arXiv:2612.03356v1 Announce Type: new Abstract: Dynamic novel view synthesis requires both geometric consistency with the observed video and the ability to synthesize unobserved regions. Existing geometry-conditioned generative methods render a reconstructed 4D prior into the target view and encode </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 9 · video diffusion, novel view synthesis, 4d, render, rendering, dit, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03356v1 Announce Type: new Abstract: Dynamic novel view synthesis requires both geometric consistency with the observed video and the ability to synthesize unobserved regions. Existing geometry-conditioned generative methods render a reconstructed 4D prior into the target view and encode the resulting incomplete view as a condition, so its holes and rendering artifacts spread into the latent features of the video diffusion backbone. We therefore argue that how the prior is delivered can matter as much as backbone scale, and introduce GeoDYN, which uses a 4D Gaussian prior to transport source-video features, rather than rendered appearance, to target cameras and scene times at mult&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03356"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03474</id><title>GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03474"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="relighting"/>
+<category term="optical flow"/>
+<category term="diffusion transformer"/>
+<category term="consistency"/>
+<summary>arXiv:2612.03474v1 Announce Type: new Abstract: Video relighting modifies scene illumination while preserving the content and motion of the source video. Text provides an intuitive way to specify lighting direction and atmosphere, yet achieving spatially accurate illumination changes and temporal co</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · relighting, optical flow, diffusion transformer, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03474v1 Announce Type: new Abstract: Video relighting modifies scene illumination while preserving the content and motion of the source video. Text provides an intuitive way to specify lighting direction and atmosphere, yet achieving spatially accurate illumination changes and temporal consistency under scene motion remains challenging. We present GLOSS-Relight, a text-guided framework that integrates geometry-anchored lighting conditioning, one-step generation, and source-guided temporal stabilization. Specifically, we propose a Geometry-Anchored Relative Lighting Buffer (GeAR-Buffer) that combines first-frame geometry with text-specified lighting parameters to encode source-rela&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03474"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03507</id><title>MoBack: End-to-End Video Background Replacement with Versatile Guidance</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03507"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="text-to-video"/>
+<category term="video editing"/>
+<category term="animation"/>
+<category term="diffusion transformer"/>
+<category term="dit"/>
+<summary>arXiv:2612.03507v1 Announce Type: new Abstract: Video background replacement is an important part of video post-processing and editing, and plays a crucial role in the film and animation industries. Most existing methods are designed around one type of guidance, such as textual instructions, backgro</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · text-to-video, video editing, animation, diffusion transformer, dit&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03507v1 Announce Type: new Abstract: Video background replacement is an important part of video post-processing and editing, and plays a crucial role in the film and animation industries. Most existing methods are designed around one type of guidance, such as textual instructions, background images, or a reference first frame, and their results often fall short of practical requirements. In this paper, we propose MoBack, a unified video background replacement model that accepts versatile guidance, including textual instructions, background images as well as reference frames, and generates the edited video in an end-to-end manner while preserving the foreground performance. Inspire&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03507"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03732</id><title>AdaVGGT: Self-Supervised Test-Time Adaptation of VGGT</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03732"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="3d reconstruction"/>
+<category term="tracking"/>
+<category term="camera pose"/>
+<category term="camera tracking"/>
+<category term="depth estimation"/>
+<category term="optical flow"/>
+<category term="lora"/>
+<category term="consistency"/>
+<summary>arXiv:2612.03732v1 Announce Type: new Abstract: Feed-forward geometry models reconstruct 3D scenes in a single pass, yet their fixed parameters cannot adapt to the video being processed, allowing scene-specific errors to persist and accumulate over long sequences. Traditional per-scene optimization </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 9 · 3d reconstruction, tracking, camera pose, camera tracking, depth estimation, optical flow, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03732v1 Announce Type: new Abstract: Feed-forward geometry models reconstruct 3D scenes in a single pass, yet their fixed parameters cannot adapt to the video being processed, allowing scene-specific errors to persist and accumulate over long sequences. Traditional per-scene optimization refines camera poses and scene geometry by enforcing consistency across observed frames, but typically relies on hand-crafted geometric constraints and careful initialization, with substantial iterative computation. We combine pretrained geometric knowledge with scene-specific refinement through AdaVGGT, a self-supervised method for online test-time adaptation. With the VGGT backbone frozen, we jo&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03732"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03734</id><title>Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03734"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="mesh generation"/>
+<category term="render"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.03734v1 Announce Type: new Abstract: Object-level reconstruction allows individual objects in an indoor scene to be edited and manipulated independently. Yet existing methods often miss objects that are visible in the input images, particularly small objects that appear in only a few view</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, mesh generation, render, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03734v1 Announce Type: new Abstract: Object-level reconstruction allows individual objects in an indoor scene to be edited and manipulated independently. Yet existing methods often miss objects that are visible in the input images, particularly small objects that appear in only a few views. We present Splagent, an agentic framework that uses a shared 3D Gaussian Splatting (3DGS) scene to reconstruct indoor environments as collections of compositional assets. Its vision-language agents search calibrated images for objects, using full-resolution close-ups to help identify small instances. They use the scene geometry to associate detections across views and reconcile them with a scen&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03734"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03822</id><title>Inverse VFX: Recovering Executable Effect Trees from Text and Video</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03822"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="vfx"/>
+<category term="visual effects"/>
+<category term="unreal"/>
+<category term="unreal engine"/>
+<summary>arXiv:2612.03822v1 Announce Type: new Abstract: Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that wr</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · 4d, vfx, visual effects, unreal, unreal engine&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03822v1 Announce Type: new Abstract: Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inverse problem: given a text description and, optionally, frames sampled from a reference video, recover an effect tree, a closed-vocabulary program that a deterministic executor compiles into a native effect in Unreal Engine, Unity, or Godot. Because the&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03822"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03881</id><title>WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03881"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="tracking"/>
+<category term="camera tracking"/>
+<category term="optical flow"/>
+<category term="slam"/>
+<summary>arXiv:2612.03881v1 Announce Type: new Abstract: Most visual SLAM systems assume a static scene, which can limit tracking and reconstruction accuracy in dynamic environments. We present WildFlow, a monocular dynamic SLAM pipeline that learns per-pixel uncertainty online from optical flow. The predict</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · tracking, camera tracking, optical flow, slam&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03881v1 Announce Type: new Abstract: Most visual SLAM systems assume a static scene, which can limit tracking and reconstruction accuracy in dynamic environments. We present WildFlow, a monocular dynamic SLAM pipeline that learns per-pixel uncertainty online from optical flow. The predicted uncertainty reduces the influence of dynamic object on camera tracking. We robustly fit rigid flow to optical flow and define the differences between them as flow residuals. We use these noisy residuals from multiple keyframes to train a predictor conditioned on pretrained visual features, rather than to identify dynamic regions directly. This allows motion evidence from other keyframes to info&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03881"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.04049</id><title>PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.04049"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="world model"/>
+<category term="4d"/>
+<category term="consistency"/>
+<summary>arXiv:2612.04049v1 Announce Type: new Abstract: World modeling aims to predict future observations while retaining a scene state for downstream use. Existing reconstruction and generation-centric methods mainly capture geometry and visual dynamics, and rarely represent the spatially varying material</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, world model, 4d, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.04049v1 Announce Type: new Abstract: World modeling aims to predict future observations while retaining a scene state for downstream use. Existing reconstruction and generation-centric methods mainly capture geometry and visual dynamics, and rarely represent the spatially varying material parameters a soft-body simulator requires, so the retained state cannot be used directly for deformable simulation. We present PhysVerse, a deformable simulation-ready 4D world model that links reconstruction, video generation, and deformable simulation through a shared scene state. Given monocular video, a feed-forward reconstructor jointly predicts depth, dynamic Gaussian primitives, and dense &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.04049"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.04098</id><title>U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.04098"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="3d reconstruction"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.04098v1 Announce Type: new Abstract: Multi-view transformers for feed-forward 3D reconstruction must jointly solve two tasks. They need to extract precise per-view features and reason about cross-view geometric correspondences. Existing architectures distribute cross-view attention across</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · novel view synthesis, gaussian splatting, 3d gaussian, 3d reconstruction, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.04098v1 Announce Type: new Abstract: Multi-view transformers for feed-forward 3D reconstruction must jointly solve two tasks. They need to extract precise per-view features and reason about cross-view geometric correspondences. Existing architectures distribute cross-view attention across the network without distinguishing the roles of individual layers, leaving each layer to handle both objectives together. We revisit this design through a layer-wise probing analysis of feed-forward geometry transformers and observe that trained models tend to divide these two roles across layers. Early layers tend to specialize in per-frame feature extraction, while spatial cognition and cross-v&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.04098"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.04228</id><title>Synchro: Learning a Unified Video World Model with View-Time Autoregression</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.04228"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="world model"/>
+<category term="camera control"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.04228v1 Announce Type: new Abstract: Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time a</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · world model, camera control, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.04228v1 Announce Type: new Abstract: Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations. This formulation facilitates joint learning of single- and multi-view generation, using shared context to maintain long-term consistency and cross-view synchronization. To support open-domain learning, we construct SyncOpenVid by re-rendering real-world vi&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.04228"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.04334</id><title>Native Autoregressive Few-step Video Diffusion Model</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.04334"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="text-to-video"/>
+<category term="image-to-video"/>
+<category term="wan2"/>
+<summary>arXiv:2612.04334v1 Announce Type: new Abstract: We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts f</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, video diffusion, text-to-video, image-to-video, wan2&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.04334v1 Announce Type: new Abstract: We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding suboptimal performance. Our method introduces (1) multi-step autoregressive video pretraining with an independent KV writer and Decoupled Muon optimizer for faster convergence and better performance; and (2) Causal Score Distillation (CSD) that removes the ne&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.04334"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2505.07373</id><title>Geometric Prior-Guided Neural Implicit Surface Reconstruction in the Wild</title>
+<link rel="alternate" href="https://arxiv.org/abs/2505.07373"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="nerf"/>
+<category term="3d reconstruction"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2505.07373v2 Announce Type: replace Abstract: Neural implicit surface reconstruction using volume rendering techniques has recently achieved significant advancements in creating high-fidelity surfaces from multiple 2D images. However, current methods primarily target scenes with consistent ill</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · novel view synthesis, nerf, 3d reconstruction, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2505.07373v2 Announce Type: replace Abstract: Neural implicit surface reconstruction using volume rendering techniques has recently achieved significant advancements in creating high-fidelity surfaces from multiple 2D images. However, current methods primarily target scenes with consistent illumination and struggle to accurately reconstruct 3D geometry in uncontrolled environments with transient occlusions or varying appearances. While some neural radiance field (NeRF)-based variants can better manage photometric variations and transient objects in complex scenes, they are designed for novel view synthesis and lack the surface constraints needed for precise surface reconstruction. To o&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2505.07373"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2605.10705</id><title>TransmissiveGS: Residual-Guided Disentangled Gaussian Splatting for Transmissive Scene Reconstruction and Rendering</title>
+<link rel="alternate" href="https://arxiv.org/abs/2605.10705"/>
+<published>2026-12-03T05:00:00+00:00</published><updated>2026-12-03T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="render"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<category term="scene reconstruction"/>
+<summary>arXiv:2605.10705v2 Announce Type: replace Abstract: Transmissive scenes are ubiquitous in daily life, yet reconstructing and rendering them remains highly challenging due to the inherent entanglement between near-field reflections from the surrounding environment on the transmissive surface, and the</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 8 · gaussian splatting, render, rendering, multi-view, scene reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2605.10705v2 Announce Type: replace Abstract: Transmissive scenes are ubiquitous in daily life, yet reconstructing and rendering them remains highly challenging due to the inherent entanglement between near-field reflections from the surrounding environment on the transmissive surface, and the transmitted content of the scene behind it. This coupling gives rise to dual surface geometries and dual radiance components within each observation, posing ambiguities for standard methods. We present TransmissiveGS, a novel framework for disentangled reconstruction and rendering of transmissive scenes. Specifically, we model the scene with a dual-Gaussian representation and introduce a deferred&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.10705"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://arxiv.org/abs/2612.00484</id><title>Order Sensitivity in Multiview Diffusion Models for Set-Novel View Synthesis</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.00484"/>
@@ -1648,157 +1893,5 @@
 <category term="render"/>
 <summary>A declarative, efficient, and flexible JavaScript library for building user interfaces. https://solidjs.com Website • Docs • Tutorial • Playground • Discord Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and u</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;GitHub trending (all) · score 2 · tracking, render&lt;/small&gt;&lt;/p&gt;&lt;p&gt;A declarative, efficient, and flexible JavaScript library for building user interfaces. https://solidjs.com Website • Docs • Tutorial • Playground • Discord Solid is a declarative JavaScript library for building user interfaces. Instead of a Virtual DOM, it compiles templates to real DOM nodes and updates them with fine-grained reactivity. Declare your state and use it throughout your app — when a piece of state changes, only the code that depends on it re-runs. At a glance import { createSignal } from "solid-js"; import { render } from "@solidjs/web"; function Counter() { const [count, setCount] = createSignal(0); const doubled = () =&amp;gt; count() * 2; // The component body runs once. Only `{do&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/solidjs/solid"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.23417</id><title>Autoregressive View Model</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.23417"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video diffusion"/>
-<category term="4d"/>
-<category term="camera control"/>
-<category term="denoising"/>
-<category term="diffusion transformer"/>
-<category term="consistency"/>
-<summary>arXiv:2611.23417v1 Announce Type: new Abstract: We present the Autoregressive View Model (AVM), which generates a scene as a stream of views without constructing an explicit 3D representation. Through a unified in-context interface, AVM conditions on images or videos to generate short clips along a </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video diffusion, 4d, camera control, denoising, diffusion transformer, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.23417v1 Announce Type: new Abstract: We present the Autoregressive View Model (AVM), which generates a scene as a stream of views without constructing an explicit 3D representation. Through a unified in-context interface, AVM conditions on images or videos to generate short clips along a requested camera path. Visual context grounds reconstruction and interpolation, while a learned prior enables extrapolation into unseen regions. AVM retrieves relevant views from inputs and generated history to form a bounded active context. We fine-tune a pretrained bidirectional video diffusion transformer with flow matching in an N-in-1-out formulation. We then tune a causal model on its own ro&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.23417"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.23450</id><title>NIRJALA: Draining the Sea out of Gaussian Splatting with Three-Path Optics and Reversible Physics</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.23450"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="rendering"/>
-<category term="blender"/>
-<summary>arXiv:2611.23450v1 Announce Type: new Abstract: Water does not just tint an underwater photograph; it rewrites it. Each pixel mixes attenuated scene radiance, backscattered light, and scene light scattered forward on its way to the camera, and many combinations of scene and water explain the same pi</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, rendering, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.23450v1 Announce Type: new Abstract: Water does not just tint an underwater photograph; it rewrites it. Each pixel mixes attenuated scene radiance, backscattered light, and scene light scattered forward on its way to the camera, and many combinations of scene and water explain the same pixels. Most Gaussian-splatting methods for underwater scenes model only the first two effects and remove the water by dividing by a transmission that decays exponentially with range, so their inversion gain grows without bound. We present NIRJALA (Sanskrit for "without water"), a 3D Gaussian Splatting framework that recovers water-free appearance and geometry together. TRIVENI, a three-path image f&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.23450"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.24116</id><title>EVF-Bench: A Comprehensive Benchmark for E-commerce Visual Effects in Video Generation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.24116"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="visual effects"/>
-<category term="consistency"/>
-<summary>arXiv:2611.24116v1 Announce Type: new Abstract: E-commerce visual effects (EVF) are dynamic, product-centered visual presentations in e-commerce videos, often accompanied by promotional text. They play an important role in attracting viewer attention and conveying product information. However, gener</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, visual effects, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.24116v1 Announce Type: new Abstract: E-commerce visual effects (EVF) are dynamic, product-centered visual presentations in e-commerce videos, often accompanied by promotional text. They play an important role in attracting viewer attention and conveying product information. However, general measures of visual quality and text relevance alone do not establish whether generated videos preserve product appearance, maintain readable text, and produce coherent, contextually appropriate effects. To address this issue, we introduce EVF-Bench, a dedicated benchmark spanning six evaluation dimensions: visual quality and text relevance as general dimensions, and motion, product consistency,&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.24116"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.24404</id><title>RAPID: Reconstruction Accelerated by Polarization-Informed Depth for 2D Gaussian Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.24404"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="rendering"/>
-<category term="multi-view"/>
-<category term="multiview"/>
-<summary>arXiv:2611.24404v1 Announce Type: new Abstract: Efficient and accurate 3D surface reconstruction from multi-view images remains a fundamental challenge in Gaussian splatting. Many existing methods rely on sparse geometric initialization and iterative densification, resulting in substantial optimizat</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, rendering, multi-view, multiview&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.24404v1 Announce Type: new Abstract: Efficient and accurate 3D surface reconstruction from multi-view images remains a fundamental challenge in Gaussian splatting. Many existing methods rely on sparse geometric initialization and iterative densification, resulting in substantial optimization overhead and difficulties in balancing rendering quality and geometric accuracy, particularly in reflective and weakly textured regions. To address these limitations, we propose RAPID, a geometry-first framework that uses multiview polarization cues to recover dense surface priors. We integrate surface normals into depth maps using sparse geometric anchors. These depth maps are then fused acro&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.24404"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.24408</id><title>StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.24408"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="world model"/>
-<category term="rendering"/>
-<category term="consistency"/>
-<summary>arXiv:2611.24408v1 Announce Type: new Abstract: Interactive video world models turn user commands into the exploration of a generated scene, which requires the scene to keep its 3D structure as the camera moves and each action to keep a stable effect. Existing benchmarks mostly evaluate these proper</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · world model, rendering, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.24408v1 Announce Type: new Abstract: Interactive video world models turn user commands into the exploration of a generated scene, which requires the scene to keep its 3D structure as the camera moves and each action to keep a stable effect. Existing benchmarks mostly evaluate these properties against references fitted to the video under test, either a scene reconstructed from its own frames or a camera trajectory aligned to the command path with a free scale. Such references can absorb gradual scene deformation and changes in pace and route length, so these errors can pass undetected. We therefore introduce StrideWorld, a benchmark whose references are fixed before the motion they&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.24408"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.24479</id><title>Every Query Routes Itself: Accelerating Video Diffusion Transformers with Per-Query Routed Sparse Attention</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.24479"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video diffusion"/>
-<category term="text-to-video"/>
-<category term="image-to-video"/>
-<category term="denoising"/>
-<category term="wan"/>
-<category term="wan2"/>
-<category term="hunyuanvideo"/>
-<summary>arXiv:2611.24479v1 Announce Type: new Abstract: Self-attention over long token sequences dominates the inference cost of video diffusion transformers. Clustering-based sparse attention clusters both queries and keys and lets all queries in a cluster share one selection of key clusters. We show that </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 8 · video diffusion, text-to-video, image-to-video, denoising, wan, wan2, hunyuanvideo&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.24479v1 Announce Type: new Abstract: Self-attention over long token sequences dominates the inference cost of video diffusion transformers. Clustering-based sparse attention clusters both queries and keys and lets all queries in a cluster share one selection of key clusters. We show that this sharing limits accuracy: with key clusters and density fixed, attention grows more accurate as the query clusters are refined, and is most accurate when each query selects on its own, which needs no query clustering at all. We therefore propose Per-Query Routed Sparse Attention (PQRS), a training-free method that clusters only keys, lets each query select its own key clusters, and compensates&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.24479"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.24941</id><title>UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.24941"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="texture generation"/>
-<category term="pbr"/>
-<category term="relighting"/>
-<category term="rendering"/>
-<category term="multi-view"/>
-<summary>arXiv:2611.24941v1 Announce Type: new Abstract: Generating physically based rendering (PBR) texture maps for a 3D mesh from a single reference image is highly ambiguous, as the observed appearance entangles material identity, surface reflectance, and illumination. While current generative methods pr</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · texture generation, pbr, relighting, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.24941v1 Announce Type: new Abstract: Generating physically based rendering (PBR) texture maps for a 3D mesh from a single reference image is highly ambiguous, as the observed appearance entangles material identity, surface reflectance, and illumination. While current generative methods produce realistic albedo maps, they still struggle to infer accurate metallic and roughness attributes for relighting. We present UltraTex, a cascaded multi-view framework that moves beyond appearance matching by integrating physical knowledge into multi-view diffusion-based PBR generation. UltraTex first jointly predicts albedo and world-space shading normals to generate more detailed albedo maps, &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.24941"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.23352</id><title>Streaming Generative Video Compression with Embedding Alignment and In-Context Propagation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.23352"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video diffusion"/>
-<category term="dit"/>
-<category term="consistency"/>
-<category term="generative video"/>
-<summary>arXiv:2611.23352v1 Announce Type: cross Abstract: Video compression at ultra-low bitrates presents substantial challenges in preserving perceptual quality. Although pretrained video diffusion transformers (DiTs) provide powerful generative priors, existing generative video compression (GVC) methods </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video diffusion, dit, consistency, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.23352v1 Announce Type: cross Abstract: Video compression at ultra-low bitrates presents substantial challenges in preserving perceptual quality. Although pretrained video diffusion transformers (DiTs) provide powerful generative priors, existing generative video compression (GVC) methods built on them typically rely on computationally expensive VAE decoders to reconstruct video frames. Moreover, jointly refining multiple frames to exploit the inherent spatiotemporal modeling capabilities of video DiTs introduces additional buffering delay. To address these challenges, we propose SGVC, a streaming generative video compression framework that adapts a pretrained latent video DiT into&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.23352"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.23935</id><title>Facet-SLAM: Real-Time Triangle Splatting SLAM</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.23935"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="tracking"/>
-<category term="render"/>
-<category term="rendering"/>
-<category term="slam"/>
-<summary>arXiv:2611.23935v1 Announce Type: cross Abstract: Dense SLAM systems based on 3D Gaussian splatting build maps that render photorealistically, but their surface geometry is poor, and obtaining a mesh requires extraction or fusion stages. Triangle splatting avoids this with surface primitives whose v</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, tracking, render, rendering, slam&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.23935v1 Announce Type: cross Abstract: Dense SLAM systems based on 3D Gaussian splatting build maps that render photorealistically, but their surface geometry is poor, and obtaining a mesh requires extraction or fusion stages. Triangle splatting avoids this with surface primitives whose vertices can be triangulated directly into a connected mesh, yet SLAM with this representation has so far relied on photometric tracking, which is too slow for localization at sensor rate. We present Facet-SLAM, the first real-time triangle splatting SLAM system for RGB-D cameras. Fast geometric registration is the natural alternative, but it is not sufficient alone, since the mapper's optimization&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.23935"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2607.04311</id><title>Aura: Consistent Multi-Subject Video Generation via VLM-Grounded Semantic Alignment</title>
-<link rel="alternate" href="https://arxiv.org/abs/2607.04311"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="diffusion transformer"/>
-<category term="dit"/>
-<category term="consistency"/>
-<summary>arXiv:2607.04311v3 Announce Type: replace Abstract: Subject-driven and multi-element video generation are central to controllable video synthesis, but existing methods still struggle to preserve identity consistency and model complex relationships among multiple subjects. In this paper, we propose A</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, diffusion transformer, dit, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2607.04311v3 Announce Type: replace Abstract: Subject-driven and multi-element video generation are central to controllable video synthesis, but existing methods still struggle to preserve identity consistency and model complex relationships among multiple subjects. In this paper, we propose Aura, a unified framework for high-fidelity and identity-consistent video generation. To better capture scene dynamics and subject interactions, we introduce AI director-level captions that provide dense and structured descriptions of video content. We further leverage a vision-language model (VLM) with learnable queries to extract multimodal semantic features from textual and visual references, co&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.04311"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.02658</id><title>OctreeSplat: Hierarchical Octree-Guided Feed-Forward Gaussian Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.02658"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="novel view synthesis"/>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="3d reconstruction"/>
-<category term="rendering"/>
-<category term="multi-view"/>
-<summary>arXiv:2611.02658v3 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) has shown considerable potential for novel view synthesis (NVS) and 3D reconstruction. Feed-forward methods avoid costly per-scene optimization, but fixed image or spatial resolutions limit their ability to allocate pri</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · novel view synthesis, gaussian splatting, 3d gaussian, 3d reconstruction, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.02658v3 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) has shown considerable potential for novel view synthesis (NVS) and 3D reconstruction. Feed-forward methods avoid costly per-scene optimization, but fixed image or spatial resolutions limit their ability to allocate primitives according to local complexity. We present OctreeSplat, a hierarchical octree-guided feed-forward Gaussian splatting. OctreeSplat extracts multi-view features and geometric priors from a frozen visual foundation model (VFM), constructs a hierarchical octree, and predicts densification scores. The resulting representation allocates Gaussian primitives at spatially varying densities according&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.02658"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.24423</id><title>Probing Physics in Motion Diffusion Models Against Their Own Estimate</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.24423"/>
-<published>2026-11-19T05:00:00+00:00</published><updated>2026-11-19T05:00:00+00:00</updated>
-<author><name>arXiv cs.GR</name></author>
-<category term="video diffusion"/>
-<category term="video model"/>
-<category term="denoising"/>
-<category term="wan"/>
-<summary>arXiv:2611.24423v1 Announce Type: cross Abstract: Recent studies report that video diffusion models "know more than they show": physical properties decode better from their activations than from their inputs or outputs. But a diffusion model computes its clean-sample estimate from those same activat</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · video diffusion, video model, denoising, wan&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.24423v1 Announce Type: cross Abstract: Recent studies report that video diffusion models "know more than they show": physical properties decode better from their activations than from their inputs or outputs. But a diffusion model computes its clean-sample estimate from those same activations, so such a comparison measures how easily a readout extracts the information. Whether the model hides anything is a separate question. We set out to find hidden physical knowledge in kinematic text-to-motion diffusion models, where the physics of every intermediate estimate can be computed exactly, and recorded every layer along the sampling trajectories of MDM (two checkpoints) and MotionDif&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.24423"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
