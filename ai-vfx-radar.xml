@@ -2,8 +2,194 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-09T03:30:59+00:00</updated>
+<updated>2026-12-10T09:32:59+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.13794</id><title>2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.13794"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="segmentation"/>
+<category term="rendering"/>
+<category term="scene reconstruction"/>
+<summary>arXiv:2612.13794v1 Announce Type: new Abstract: High-quality semantic segmentation requires not only rich semantic understanding but also precise delineation of object boundaries. While prevailing methods rely on discrete feature representations that often lead to boundary misalignment, jagged conto</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, segmentation, rendering, scene reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.13794v1 Announce Type: new Abstract: High-quality semantic segmentation requires not only rich semantic understanding but also precise delineation of object boundaries. While prevailing methods rely on discrete feature representations that often lead to boundary misalignment, jagged contours, and blurry edges along complex contours,we present GSSeg, a novel semantic segmentation paradigm based on Gaussian Splatting that has been successfully applied to 3D scene reconstruction. Specifically, GSSeg reformulates the discrete feature space as continuous Gaussian fields, thereby rendering spatial continuity modeling to produce high-quality segmentation results. However, directly adapti&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.13794"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.13992</id><title>ANIMACT: What Breaks When Characters Meet? A Capability Taxonomy for Multi-Reference Animated Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.13992"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="animation"/>
+<category term="consistency"/>
+<category term="identity preservation"/>
+<summary>arXiv:2612.13992v1 Announce Type: new Abstract: Reference-conditioned animated video generation requires models to preserve visually specified characters and props while executing a short story with the correct actions, interactions, and bindings. Animation makes this evaluation particularly challen</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, animation, consistency, identity preservation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.13992v1 Announce Type: new Abstract: Reference-conditioned animated video generation requires models to preserve visually specified characters and props while executing a short story with the correct actions, interactions, and bindings. Animation makes this evaluation particularly challenging: stylized deformation and exaggerated motion may be intentional, while identity, contact, weight, and who-acted-on-whom must remain visually clear. Existing benchmarks capture parts of this problem, but do not jointly evaluate reference-grounded story execution within a single generated clip. We introduce ANIMACT, a human evaluation benchmark that combines 14 overall criteria with eight targe&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.13992"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.14184</id><title>PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.14184"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="animation"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.14184v1 Announce Type: new Abstract: Creating photorealistic and animatable human avatars with 3D Gaussian Splatting remains challenging under large articulated motion, where photometric optimization can trade off Gaussian center offsets against anisotropic rendered footprints and produce</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, animation, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.14184v1 Announce Type: new Abstract: Creating photorealistic and animatable human avatars with 3D Gaussian Splatting remains challenging under large articulated motion, where photometric optimization can trade off Gaussian center offsets against anisotropic rendered footprints and produce pose-specific geometry. We find that the deformation field used for animation already encodes local geometric cues about how Gaussian support should rotate, contract, and remain oriented. Based on this observation, we present PUG, a prior-guided framework that converts this LBS geometry into detached guidance for pose-dependent anisotropy while retaining residual prediction for non-kinematic effe&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.14184"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.14568</id><title>Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.14568"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="novel view synthesis"/>
+<category term="3d gaussian"/>
+<category term="4d"/>
+<category term="3d reconstruction"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<category term="scene reconstruction"/>
+<summary>arXiv:2612.14568v1 Announce Type: new Abstract: Monocular 4D scene reconstruction is a challenging yet important task for immersive 3D applications. Existing optimization-based methods require multi-view inputs and costly per-scene optimization, while camera-controlled video generation lacks explici</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 10 · video generation, novel view synthesis, 3d gaussian, 4d, 3d reconstruction, rendering, multi-view, scene reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.14568v1 Announce Type: new Abstract: Monocular 4D scene reconstruction is a challenging yet important task for immersive 3D applications. Existing optimization-based methods require multi-view inputs and costly per-scene optimization, while camera-controlled video generation lacks explicit 3D representations and demands repeated inference for new camera trajectories; recent feedforward 3D reconstruction models perform well on static scenes but suffer from severe geometric and inter-frame inconsistencies on dynamic scenes. To address these challenges, we introduce Mono4D, a framework built upon geometry-aligned temporal Gaussian consolidation that lifts single-image feedforward 3DG&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.14568"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.14777</id><title>Object Anchor:Scaling Instance-Centric Generative Video Rendering</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.14777"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="rendering"/>
+<category term="wan2"/>
+<category term="consistency"/>
+<category term="generative video"/>
+<summary>arXiv:2612.14777v1 Announce Type: new Abstract: Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear b</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · video generation, rendering, wan2, consistency, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.14777v1 Announce Type: new Abstract: Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRo&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.14777"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.15158</id><title>RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.15158"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="denoising"/>
+<category term="consistency"/>
+<summary>arXiv:2612.15158v1 Announce Type: new Abstract: Autoregressive video diffusion enables continuous generation with a fixed-size key-value (KV) cache, yet long rollouts still suffer from identity drift and quality degradation. Recent sink-based approaches retain opening frames as persistent anchors an</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, video diffusion, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.15158v1 Announce Type: new Abstract: Autoregressive video diffusion enables continuous generation with a fixed-size key-value (KV) cache, yet long rollouts still suffer from identity drift and quality degradation. Recent sink-based approaches retain opening frames as persistent anchors and remap their temporal positions within a sliding window. However, retaining these frames does not ensure that they are used. At the far end of the window they are attended far less than the frames near the current chunk, and moving them closer affects each temporal Rotary Position Embedding (RoPE) band differently. We introduce RePhase Forcing, a training-free framework for selective temporal rep&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.15158"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.15409</id><title>Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.15409"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="tracking"/>
+<category term="camera pose"/>
+<summary>arXiv:2612.15409v1 Announce Type: new Abstract: The world evolves continuously, yet geometry foundation models reconstruct it only at the instants their input frames were captured, leaving the motion between and beyond them unmodeled. We present Aion, which encodes timestamped RGB frames into a glob</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 4d, tracking, camera pose&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.15409v1 Announce Type: new Abstract: The world evolves continuously, yet geometry foundation models reconstruct it only at the instants their input frames were captured, leaving the motion between and beyond them unmodeled. We present Aion, which encodes timestamped RGB frames into a global, continuous-time 4D scene representation. Queried at, between, or beyond the input frames, it locates any observed point at any time by modeling camera and object motion. Trained only on public data, it achieves state-of-the-art 3D tracking, video depth, and camera pose at the input frames, up to scale and in meters. Queried between frames, it learns directly from asynchronous sensor measuremen&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.15409"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.15426</id><title>Conformal Uncertainty Calibration for 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.15426"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="3d reconstruction"/>
+<summary>arXiv:2612.15426v1 Announce Type: new Abstract: 3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, 3d reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.15426v1 Announce Type: new Abstract: 3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty methods provide a variety of scores, but are often designed around particular sources of error or downstream applications. We instead propose conformal prediction as a flexible and unifying approach for calibrating such scores in the predictive image space, where ground-truth views are available. Our approach accommodates a wide range of uncertainty scor&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.15426"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.14733</id><title>Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.14733"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="avatar"/>
+<category term="animation"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.14733v1 Announce Type: cross Abstract: Transforming animatable 4D Gaussian head avatars into target styles requires modifying appearance and geometry while preserving the source identity and facial motion. Existing methods using diffusion-edited renderings as supervision struggle when sty</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 8 · 4d, avatar, animation, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.14733v1 Announce Type: cross Abstract: Transforming animatable 4D Gaussian head avatars into target styles requires modifying appearance and geometry while preserving the source identity and facial motion. Existing methods using diffusion-edited renderings as supervision struggle when stylization requires coordinated changes to the source avatar's facial proportions, overall head shape, and silhouette. This difficulty arises because the edited views provide view-specific targets instead of a consistent 3D target shape before optimization. We propose Editability Map-Guided Morphing, which constructs target supervision from a stylized frontal image and a corresponding textured mesh.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.14733"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2512.25073</id><title>GaMO: Geometry-aware Multi-view Diffusion Outpainting for Sparse-View 3D Reconstruction</title>
+<link rel="alternate" href="https://arxiv.org/abs/2512.25073"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="3d reconstruction"/>
+<category term="outpainting"/>
+<category term="denoising"/>
+<category term="multi-view"/>
+<summary>arXiv:2512.25073v3 Announce Type: replace Abstract: Sparse-view 3D reconstruction methods recover the observed part of a scene well but fail just outside the input views, where test views routinely look: renderings show holes, blur, and artifacts near the image border. Diffusion-based methods add su</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 9 · gaussian splatting, 3d gaussian, 3d reconstruction, outpainting, denoising, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2512.25073v3 Announce Type: replace Abstract: Sparse-view 3D reconstruction methods recover the observed part of a scene well but fail just outside the input views, where test views routinely look: renderings show holes, blur, and artifacts near the image border. Diffusion-based methods add supervision by generating novel views, yet their poses come from heuristics that do not target these regions. We introduce GaMO (Geometry-aware Multi-view Outpainter), a training-free method that supplies this missing supervision by widening the input views instead of inventing new ones: GaMO keeps every input pose, enlarges its field of view (FOV), and outpaints all views jointly with a frozen mult&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2512.25073"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2604.20841</id><title>DASH: Physics-based Dexterous Character Animation from Imitating Synthetic Human-Object Interaction Videos</title>
+<link rel="alternate" href="https://arxiv.org/abs/2604.20841"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="tracking"/>
+<category term="human motion"/>
+<category term="character animation"/>
+<category term="animation"/>
+<summary>arXiv:2604.20841v3 Announce Type: replace Abstract: Physics-based character control for dexterous Human-Object Interaction (HOI) relies heavily on motion-capture data, which limits its applicability beyond captured scenarios. Meanwhile, video generative models can synthesize realistic HOI videos for</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · tracking, human motion, character animation, animation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2604.20841v3 Announce Type: replace Abstract: Physics-based character control for dexterous Human-Object Interaction (HOI) relies heavily on motion-capture data, which limits its applicability beyond captured scenarios. Meanwhile, video generative models can synthesize realistic HOI videos for unseen objects and scenarios directly from text prompts, but 3D interactions learned from such synthetic data remain kinematic without ensuring physical plausibility. Imitating these videos with physics-based control is a promising direction, yet unreliable object tracking and hand-object misalignment make it difficult to obtain accurate imitation targets. We present DASH, a novel framework that &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.20841"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2610.28594</id><title>Learning the 4D World through Point Trajectory Forecasting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2610.28594"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="world model"/>
+<category term="4d"/>
+<category term="multi-view"/>
+<summary>arXiv:2610.28594v2 Announce Type: replace Abstract: Reliable multi-view forecasting requires videos from different cameras to describe the same evolving 3D scene. To this end, we introduce Video-Point Model (VPM), a world model that conditions on multi-view video histories and a language instruction</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, world model, 4d, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2610.28594v2 Announce Type: replace Abstract: Reliable multi-view forecasting requires videos from different cameras to describe the same evolving 3D scene. To this end, we introduce Video-Point Model (VPM), a world model that conditions on multi-view video histories and a language instruction to jointly forecast future videos from arbitrary viewpoints and the 3D trajectories of persistent scene points. We extend a pretrained world model with camera-conditioned multi-view processing that integrates complementary observations across cameras, and add a trajectory head that predicts how physical points move through time. Each trajectory tracks a single point across all views, and supervis&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2610.28594"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.12716</id><title>Spaghetti Splatting: Differentiating Curvilinear Dirac Masses via Convolution</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.12716"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="physics simulation"/>
+<category term="render"/>
+<category term="rendering"/>
+<summary>arXiv:2611.12716v2 Announce Type: replace Abstract: In production systems, 3D geometry is represented by primitives such as points, lines, and triangles, as rendering hardware is optimized to generate images from them very efficiently. Learning such primitives from images by volume rendering is chal</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, physics simulation, render, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.12716v2 Announce Type: replace Abstract: In production systems, 3D geometry is represented by primitives such as points, lines, and triangles, as rendering hardware is optimized to generate images from them very efficiently. Learning such primitives from images by volume rendering is challenging, as they are Dirac masses defined at infinitesimal locations in space. EWA splatting, Poisson reconstruction, and 3D Gaussian Splatting overcome this by convolving Dirac masses with a low-frequency kernel, a recipe that generalizes along two axes: the kernel and the primitive. As points and triangles have already received significant attention, we investigate this recipe for curvilinear pr&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.12716"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.13496</id><title>Sample&amp;Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.13496"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="compositing"/>
+<category term="render"/>
+<summary>arXiv:2612.13496v2 Announce Type: replace Abstract: Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, compositing, render&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.13496v2 Announce Type: replace Abstract: Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that use the input views locate details by image matching or near a single depth per pixel, which can be unreliable where the reconstruction is inaccurate. Our key insight is that even there, the Gaussians tell us where to look in the input views: along each target ray, their compositing weights define a distribution over candidate depths that carries m&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.13496"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2607.22890</id><title>Meshless Domain Randomization of 3D Gaussian Splatting for Insect Specimen Datasets</title>
+<link rel="alternate" href="https://arxiv.org/abs/2607.22890"/>
+<published>2026-12-10T05:00:00+00:00</published><updated>2026-12-10T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<summary>arXiv:2607.22890v2 Announce Type: replace Abstract: Biological species identification relies on annotated data and natural history collections. Among megadiverse groups, insects are one of the most challenging for automated identification methods. Meshing complex organic subjects with filamentary an</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · gaussian splatting, 3d gaussian&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2607.22890v2 Announce Type: replace Abstract: Biological species identification relies on annotated data and natural history collections. Among megadiverse groups, insects are one of the most challenging for automated identification methods. Meshing complex organic subjects with filamentary antennae and semi-transparent wings is laborious and prone to loss. To address this, we present a work-in-progress meshless Domain Randomization (DR) framework that operates on the parameter space of 3D Gaussian Splatting (3DGS). From a single smartphone video, we generate a base 3DGS model and use two independent perturbation branches to synthesize labeled, randomized training datasets. One is a Ph&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.22890"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://github.com/zeux/meshoptimizer</id><title>zeux/meshoptimizer</title>
 <link rel="alternate" href="https://github.com/zeux/meshoptimizer"/>
@@ -1709,494 +1895,5 @@
 <category term="scene reconstruction"/>
 <summary>arXiv:2605.30863v2 Announce Type: replace-cross Abstract: Dynamic Gaussian splatting reconstructs multi-view dynamic scenes with high fidelity, but its cost limits AR/VR and edge applications. Existing dynamic-static decomposition methods jointly optimize geometry and motion, repeatedly rendering an</summary>
 <content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 7 · gaussian splatting, rendering, multi-view, scene reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2605.30863v2 Announce Type: replace-cross Abstract: Dynamic Gaussian splatting reconstructs multi-view dynamic scenes with high fidelity, but its cost limits AR/VR and edge applications. Existing dynamic-static decomposition methods jointly optimize geometry and motion, repeatedly rendering and updating static Gaussians. We propose DSD-GS, a snapshot dynamic-static decomposition framework that learns scene geometry before motion, freezes static Gaussians before dynamic optimization, and caches their rendering. Subsequent training and rendering thus process only dynamic Gaussians. Bidirectional Label Correction, Keyframe Propagation, and Emergent-Content Seeding address labeling errors &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.30863"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.33378</id><title>DreamTour: Layout Steering for Training-Free World Exploration</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.33378"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video diffusion"/>
-<category term="camera control"/>
-<category term="inpainting"/>
-<category term="denoising"/>
-<category term="rendering"/>
-<category term="consistency"/>
-<summary>arXiv:2611.33378v1 Announce Type: new Abstract: Video diffusion and world models generate plausible videos but do not reliably match the requested camera direction and travel distance. We present DreamTour, a training-free framework that generates camera tours from a single image with more accurate </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video diffusion, camera control, inpainting, denoising, rendering, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.33378v1 Announce Type: new Abstract: Video diffusion and world models generate plausible videos but do not reliably match the requested camera direction and travel distance. We present DreamTour, a training-free framework that generates camera tours from a single image with more accurate control over camera motion. DreamTour first uses a frozen image inpainting prior to extend the photograph beyond its original field of view while preserving the input pixels. Depth-based rendering of this extended scene along the requested camera path produces approximate target views that serve as spatial guidance. We introduce Layout Steering, which aligns early video latents with these views th&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33378"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.33591</id><title>VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.33591"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="world model"/>
-<category term="camera control"/>
-<category term="consistency"/>
-<summary>arXiv:2611.33591v1 Announce Type: new Abstract: Long-horizon video generation is key to interactive world modeling, physical intelligence, and spatial reasoning, yet maintaining geometric consistency and accurate camera control remains challenging without 3D grounding. We introduce \textbf{VivaWorld</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, world model, camera control, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.33591v1 Announce Type: new Abstract: Long-horizon video generation is key to interactive world modeling, physical intelligence, and spatial reasoning, yet maintaining geometric consistency and accurate camera control remains challenging without 3D grounding. We introduce \textbf{VivaWorld}, a framework for generating geometry- and view-consistent long videos from an image. We first construct a compositional hybrid 3D representation that combines reconstructed point clouds, which preserve observed scene geometry and appearance, with generated textured meshes, which provide complete object geometry across $360^\circ$ novel views. We also introduce a connected-region filter removing &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33591"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.33698</id><title>Efficient Scene-Distribution-Aware Second-Order Optimization for 3D Gaussian Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.33698"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="compositing"/>
-<category term="rendering"/>
-<category term="multi-view"/>
-<summary>arXiv:2611.33698v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) optimization updates the Gaussian parameters one training view at a time, tens of thousands of times. Unlike such single-view updates, multi-view batches reduce dependence on individual training views, and second-order opti</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, compositing, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.33698v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) optimization updates the Gaussian parameters one training view at a time, tens of thousands of times. Unlike such single-view updates, multi-view batches reduce dependence on individual training views, and second-order optimization reduces the number of updates with larger, structured parameter changes. Because fewer updates leave fewer chances to correct a change that fits only the views used in one update, scene coverage becomes more important for each second-order update. Multi-view second-order updates, however, are expensive. Pixel sampling reduces this cost, but two issues remain. First, selecting views withou&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33698"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.33734</id><title>DualCast: Dual-Image Conditioned Diffusion Transformers for Digital Human E-Commerce Video Generation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.33734"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="video model"/>
-<category term="camera pose"/>
-<category term="camera control"/>
-<category term="digital human"/>
-<category term="pose estimation"/>
-<summary>arXiv:2611.33734v1 Announce Type: new Abstract: Recent advances in world models for game interaction and control have increased the demand for large-scale gameplay videos paired with camera trajectories. However, capturing synchronized camera trajectories often requires game-specific pipelines, limi</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 8 · video generation, video model, camera pose, camera control, digital human, pose estimation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.33734v1 Announce Type: new Abstract: Recent advances in world models for game interaction and control have increased the demand for large-scale gameplay videos paired with camera trajectories. However, capturing synchronized camera trajectories often requires game-specific pipelines, limiting scalability. We therefore propose GameWeaver, a unified diffusion framework that automatically produces paired video--camera data through three complementary tasks: camera pose estimation from observed video, video generation along a prescribed camera trajectory, and joint video--camera generation from a reference image and text. First, each tipxel stores the normalized 3D coordinates of a pi&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33734"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.33824</id><title>Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.33824"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="camera pose"/>
-<category term="pose estimation"/>
-<category term="rendering"/>
-<summary>arXiv:2611.33824v1 Announce Type: new Abstract: In-Hand Object Scanning (IHOS) from monocular video captured by a commodity smartphone holds immense potential to democratize 3D digitization for non-expert users, facilitating applications in digital archiving, augmented reality, and custom fabricatio</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, camera pose, pose estimation, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.33824v1 Announce Type: new Abstract: In-Hand Object Scanning (IHOS) from monocular video captured by a commodity smartphone holds immense potential to democratize 3D digitization for non-expert users, facilitating applications in digital archiving, augmented reality, and custom fabrication. Yet, IHOS remains largely understudied due to a lack of realistic datasets and systematic benchmarks. To bridge this gap, we introduce ToysRUs, a high-quality dataset featuring diverse figurines captured by 4K Ultra High-Definition (UHD) monocular videos. Studying IHOS from first principles, we examine structure-from-motion (SfM) for camera pose estimation, which is key to IHOS. We identify two&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33824"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34064</id><title>SPARC: Geometry-Guided Attention Pruning for Long-Horizon Camera-Controlled Video Generation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34064"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="video diffusion"/>
-<category term="camera control"/>
-<category term="consistency"/>
-<summary>arXiv:2611.34064v1 Announce Type: new Abstract: We present SPARC, a geometry-guided attention pruning framework that turns the native self-attention of pretrained video diffusion transformers into a unified mechanism for camera control and persistent scene memory. Our key insight is that attention c</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, video diffusion, camera control, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34064v1 Announce Type: new Abstract: We present SPARC, a geometry-guided attention pruning framework that turns the native self-attention of pretrained video diffusion transformers into a unified mechanism for camera control and persistent scene memory. Our key insight is that attention connectivity can simultaneously serve as geometric conditioning for camera control and spatial addressing for historical memory retrieval. Motivated by the asymmetric contextual requirements of reconstructing observed content and synthesizing novel regions, SPARC restricts observed tokens to geometrically corresponding historical tokens and local spatiotemporal context, while preserving dense atten&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34064"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34223</id><title>AnyCam4D: Ray-Based 4D Gaussian Rendering for Arbitrary Camera Models</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34223"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="4d"/>
-<category term="render"/>
-<category term="rendering"/>
-<summary>arXiv:2611.34223v1 Announce Type: new Abstract: Real cameras are not pinholes, yet most dynamic Gaussian splatting assumes they are. Footage is therefore undistorted first, losing field of view or detail, especially with wide-angle and fisheye cameras. Static Gaussian splatting has largely solved th</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 4d, render, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34223v1 Announce Type: new Abstract: Real cameras are not pinholes, yet most dynamic Gaussian splatting assumes they are. Footage is therefore undistorted first, losing field of view or detail, especially with wide-angle and fisheye cameras. Static Gaussian splatting has largely solved this with ray-based rendering, which suits any camera. Native 4D Gaussians, which model motion in space-time, cannot use it directly: each Gaussian's orientation and size cannot be recovered reliably from its covariance. We present AnyCam4D, which trains native 4D Gaussians on original footage by ray-based rasterization, preserving field of view and resolution at about the per-step cost of standard &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34223"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34393</id><title>Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34393"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="depth estimation"/>
-<category term="monocular depth"/>
-<category term="veo"/>
-<summary>arXiv:2611.34393v1 Announce Type: new Abstract: Failure analyses of monocular depth models often name a cause for each error, such as an occluding boundary, a thin object or a reflective surface, but such labels are rarely tested. We present the Vision Error Observatory (VEO), an audit that finds re</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · depth estimation, monocular depth, veo&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34393v1 Announce Type: new Abstract: Failure analyses of monocular depth models often name a cause for each error, such as an occluding boundary, a thin object or a reflective surface, but such labels are rarely tested. We present the Vision Error Observatory (VEO), an audit that finds regions failing the $\delta_1$ criterion on sensor-measured pixels, labels each with a likely cause or abstains, and then subjects the labels to four tests: agreement with object annotations on data the label model never saw, agreement with blinded human raters, response to targeted image edits, and value as a training signal. We apply it to eight models on NYU Depth V2, DIODE and iBims-1, with labe&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34393"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34680</id><title>Neural Rendering Compiler: Generative Video Models as Programmable Renderers</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34680"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="text-to-video"/>
-<category term="image-to-video"/>
-<category term="rendering"/>
-<category term="blender"/>
-<category term="wan"/>
-<category term="minimax"/>
-<category term="seedance"/>
-<category term="generative video"/>
-<summary>arXiv:2611.34680v1 Announce Type: new Abstract: Generative video models are becoming powerful renderers, yet lack the predictable control interfaces of conventional systems such as HTML/CSS engines or Blender. Their capabilities emerge implicitly from training, making it difficult to determine what </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 10 · text-to-video, image-to-video, rendering, blender, wan, minimax, seedance, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34680v1 Announce Type: new Abstract: Generative video models are becoming powerful renderers, yet lack the predictable control interfaces of conventional systems such as HTML/CSS engines or Blender. Their capabilities emerge implicitly from training, making it difficult to determine what they can reliably execute. We present Neural Rendering Compiler (NeurCo), which automatically probes frozen video models to construct model-specific capability manuals describing which semantic requirements they can reliably satisfy. NeurCo represents user intent in a model-agnostic intermediate representation of objects, constraints, events, and cameras, then compiles it into model-specific execu&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34680"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34931</id><title>DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34931"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="4d"/>
-<category term="segmentation"/>
-<category term="tracking"/>
-<category term="rendering"/>
-<summary>arXiv:2611.34931v1 Announce Type: new Abstract: A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. We constrain the reconstruction with the structure of the motion itself. Building on D</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · 4d, segmentation, tracking, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34931v1 Announce Type: new Abstract: A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. We constrain the reconstruction with the structure of the motion itself. Building on DynMF, we model a scene's motion as a handful of SE(3) trajectories, each rigid, and let every point follow one of them alone, never a blend. DynMF2 computes this factorization directly from 3D point trajectories, with no rendering, by Expectation-Maximization (EM). Its M-step fits, in closed form, every rigid motion to the points assigned to it, and its E-step reassigns every point to the motion t&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34931"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34940</id><title>LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34940"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video diffusion"/>
-<category term="pbr"/>
-<category term="relighting"/>
-<category term="avatar"/>
-<category term="animation"/>
-<category term="rendering"/>
-<summary>arXiv:2611.34940v1 Announce Type: new Abstract: We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrins</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video diffusion, pbr, relighting, avatar, animation, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34940v1 Announce Type: new Abstract: We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader. This proxy disentangles canonical geometry and reflectance attributes, rapidly rasterizing deformed Gaussians into view- and motion-consistent PBR buffers. Conditioned on these buffers, our neural shader formulates forward rendering as a conditional video diffusion process, bypassing explicit PBR computation to synthesize realistic shadi&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34940"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34941</id><title>Improving and Expanding Video Editing Capabilities Without Videos</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34941"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="image-to-video"/>
-<category term="relighting"/>
-<category term="video editing"/>
-<category term="image editing"/>
-<category term="denoising"/>
-<category term="consistency"/>
-<summary>arXiv:2611.34941v1 Announce Type: new Abstract: Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · image-to-video, relighting, video editing, image editing, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34941v1 Announce Type: new Abstract: Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural changes and no new videos, using only individual images. Our key idea is to let the video editor role-play as an image editor: it edits an image as a one-fr&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34941"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34944</id><title>AnyCam: Anything Can Represent Camera for Video Generation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34944"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="video diffusion"/>
-<category term="3d reconstruction"/>
-<category term="camera control"/>
-<category term="render"/>
-<summary>arXiv:2611.34944v1 Announce Type: new Abstract: Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition eithe</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, video diffusion, 3d reconstruction, camera control, render&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34944v1 Announce Type: new Abstract: Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguous in monocular video, or on explicit geometry such as warped point clouds or depth, which breaks down under large viewpoint changes. We present AnyCam, a method that represents the camera with an anchor object in the scene: we reconstruct it in 3D and render it along the target trajectory, a camera signal that is scale-aware, view-complete and easy t&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34944"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2605.16582</id><title>ArtMesh: Part-Aware Articulated Mesh Fields with Motion-Consistent Dynamics</title>
-<link rel="alternate" href="https://arxiv.org/abs/2605.16582"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="rendering"/>
-<category term="consistency"/>
-<category term="multi-view"/>
-<summary>arXiv:2605.16582v2 Announce Type: replace Abstract: We present ArtMesh, a mesh-native method for reconstructing articulated objects explicitly as connected triangle meshes with per-part rigid motion from multi-view observations in start and end states. Existing 3D Gaussian Splatting pipelines for ar</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2605.16582v2 Announce Type: replace Abstract: We present ArtMesh, a mesh-native method for reconstructing articulated objects explicitly as connected triangle meshes with per-part rigid motion from multi-view observations in start and end states. Existing 3D Gaussian Splatting pipelines for articulated reconstruction inherit the unstructured point-based geometry of their splatting base, which provides no surface topology for reasoning about part boundaries or enforcing motion consistency along the object's connectivity. ArtMesh instead builds on a mesh-based differentiable rendering backbone, enabling part-aware dynamics to act directly on the structured topology. To make the topology &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.16582"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2607.19986</id><title>STEREOFLOW: Progressive Stereo Matching with StereoDiT and Transition Flow Matching</title>
-<link rel="alternate" href="https://arxiv.org/abs/2607.19986"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="3d reconstruction"/>
-<category term="diffusion transformer"/>
-<category term="consistency"/>
-<category term="stereo"/>
-<summary>arXiv:2607.19986v2 Announce Type: replace Abstract: Stereo matching is a fundamental task in 3D reconstruction. Despite remarkable advances, the prevailing paradigms formulate stereo matching as a deterministic regression problem, collapsing the multimodal distribution modeling into a single-point e</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 3d reconstruction, diffusion transformer, consistency, stereo&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2607.19986v2 Announce Type: replace Abstract: Stereo matching is a fundamental task in 3D reconstruction. Despite remarkable advances, the prevailing paradigms formulate stereo matching as a deterministic regression problem, collapsing the multimodal distribution modeling into a single-point estimation. This formulation suffers from a regression-to-mean bias, frequently struggling with ambiguous regions. In contrast, we introduce a prior-guided generative framework that integrates deterministic matching regression and generative distribution modeling within a complementary formulation. Built upon this formulation, we introduce StereoFlow through three key components: (i) a two-stage pr&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.19986"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2609.31050</id><title>Where Compute Matters: Heterogeneous Attention for Efficient Video Diffusion</title>
-<link rel="alternate" href="https://arxiv.org/abs/2609.31050"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="video diffusion"/>
-<category term="denoising"/>
-<category term="wan2"/>
-<summary>arXiv:2609.31050v2 Announce Type: replace Abstract: Efficient video generation requires reducing the quadratic cost of self-attention over long spatiotemporal token sequences. Denoising difficulty varies across video regions and evolves throughout generation, motivating an adaptive allocation of glo</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, video diffusion, denoising, wan2&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2609.31050v2 Announce Type: replace Abstract: Efficient video generation requires reducing the quadratic cost of self-attention over long spatiotemporal token sequences. Denoising difficulty varies across video regions and evolves throughout generation, motivating an adaptive allocation of global context. We introduce HetA-DiT, a heterogeneous attention mechanism that routes uncertain tokens through global attention and processes more reliable tokens with local attention. A lightweight uncertainty branch is trained with an uncertainty-aware distribution-matching objective. At inference, its preceding-step predictions are shared across attention heads and reused across blocks, without a&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.31050"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2605.05876</id><title>3DSS: 3D Surface Splatting for Inverse Rendering</title>
-<link rel="alternate" href="https://arxiv.org/abs/2605.05876"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="novel view synthesis"/>
-<category term="relighting"/>
-<category term="compositing"/>
-<category term="hdr"/>
-<category term="rendering"/>
-<category term="multi-view"/>
-<summary>arXiv:2605.05876v4 Announce Type: replace-cross Abstract: We present 3D Surface Splatting (3DSS), the first differentiable surface splatting renderer for physically-based inverse rendering from multi-view images. Our central insight is that surface separation, which groups the surfels covering a pix</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · novel view synthesis, relighting, compositing, hdr, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2605.05876v4 Announce Type: replace-cross Abstract: We present 3D Surface Splatting (3DSS), the first differentiable surface splatting renderer for physically-based inverse rendering from multi-view images. Our central insight is that surface separation, which groups the surfels covering a pixel by the surface they sample, can be formulated with the reconstruction kernels themselves: two surfels sample the same surface when their kernels overlap in depth. Compositing each resulting surface layer with a coverage opacity derived from its accumulated Elliptical Weighted Average (EWA) weight yields anti-aliased silhouettes and informative visibility gradients at sparsely covered edges. Wit&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.05876"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.34284</id><title>ReMeDi: Single-Image PBR Material Estimation via Reparameterization between Metal and Dielectric Hypotheses</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.34284"/>
-<published>2026-11-26T05:00:00+00:00</published><updated>2026-11-26T05:00:00+00:00</updated>
-<author><name>arXiv cs.GR</name></author>
-<category term="pbr"/>
-<category term="relighting"/>
-<category term="rendering"/>
-<summary>arXiv:2611.34284v1 Announce Type: cross Abstract: Physically based rendering (PBR) material estimation facilitates relighting, material editing, and 3D content creation. As the reflectance of a surface heavily depends on whether it is a metal or a dielectric, producing any map that determines albedo</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · pbr, relighting, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.34284v1 Announce Type: cross Abstract: Physically based rendering (PBR) material estimation facilitates relighting, material editing, and 3D content creation. As the reflectance of a surface heavily depends on whether it is a metal or a dielectric, producing any map that determines albedo involves a decision on metalness, which we call the "intended metalness" of the map. Rendering maps with mismatched intended metalness yields physically implausible or misinterpreted materials. The metallic--roughness workflow makes metalness explicit and thus encourages base color to match it, but does not enforce this match, especially for automated methods directly predicting each map. Therefo&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.34284"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.31428</id><title>Enhancing Sparse-View Gaussian Splatting with Feed-Forward Priors via Spectral Fusion and Distillation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.31428"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="novel view synthesis"/>
-<category term="gaussian splatting"/>
-<category term="render"/>
-<category term="rendering"/>
-<summary>arXiv:2611.31428v1 Announce Type: new Abstract: Gaussian splatting from sparse training views renders high-quality images near training views, but reconstruction quality degrades at distant regions, which are undersampled by the training set. Feed-forward novel view synthesis (NVS) models use strong</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · novel view synthesis, gaussian splatting, render, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.31428v1 Announce Type: new Abstract: Gaussian splatting from sparse training views renders high-quality images near training views, but reconstruction quality degrades at distant regions, which are undersampled by the training set. Feed-forward novel view synthesis (NVS) models use strong learned priors to resample the scene from substantially different viewpoints, but they take more than ten times as long to render and produce high-frequency artifacts on out-of-domain scenes. We propose a plug-and-play method that enhances an existing sparse-view Gaussian model with a pretrained feed-forward NVS model. We observe that the two are complementary in the frequency domain: the prior i&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.31428"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.31651</id><title>Anchoring VAE Fine-Tuning to Its Latent Diffusion Prior</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.31651"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="depth estimation"/>
-<category term="monocular depth"/>
-<category term="normal estimation"/>
-<category term="physics simulation"/>
-<category term="flux"/>
-<category term="wan2"/>
-<summary>arXiv:2611.31651v1 Announce Type: new Abstract: Pretrained latent diffusion models are effective priors for transfer learning, from geometry estimation to physics simulation. Existing approaches fine-tune the diffusion backbone but freeze the encoder of the VAE to preserve the latent distribution. H</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · depth estimation, monocular depth, normal estimation, physics simulation, flux, wan2&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.31651v1 Announce Type: new Abstract: Pretrained latent diffusion models are effective priors for transfer learning, from geometry estimation to physics simulation. Existing approaches fine-tune the diffusion backbone but freeze the encoder of the VAE to preserve the latent distribution. However, a frozen encoder may miss salient details in non-RGB inputs and is limited to three channels. We introduce Diffusion Prior Anchoring (DPA), a regularizer applied during VAE fine-tuning that uses a score-distillation update to steer latents toward the high-density manifold on which the pretrained diffusion model denoises accurately. We validate DPA across three image and video models (FLUX &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.31651"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.31918</id><title>HiGS: A Hierarchical Architecture for Fast Differentiable 3D Gaussian Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.31918"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="compositing"/>
-<category term="render"/>
-<category term="rendering"/>
-<summary>arXiv:2611.31918v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) makes one screen tile the cell of partitioning, the cell of rasterization, and the unit of parallel work. Partitioning favors large tiles and rasterization small ones, and with one unit per tile the densest tiles set the fr</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, compositing, render, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.31918v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) makes one screen tile the cell of partitioning, the cell of rasterization, and the unit of parallel work. Partitioning favors large tiles and rasterization small ones, and with one unit per tile the densest tiles set the frame time. We present Hierarchically Tiled Gaussian Splatting (HiGS), a unified architecture for rendering and reconstruction that gives each role its own granularity: Gaussians are partitioned over coarse macro-tiles, rasterized over the fine render tiles within them, and processed in bounded depth-sorted batches. A dense region issues more batches instead of one longer unit, so frame time follows&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.31918"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32011</id><title>Distractors are the Real Enemy: Visual Distraction Adversarial Perturbations on SAM2-Based Video Tracking and Segmentation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32011"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="segmentation"/>
-<category term="sam2"/>
-<category term="tracking"/>
-<category term="consistency"/>
-<summary>arXiv:2611.32011v1 Announce Type: new Abstract: Promptable video trackers such as SAM2 achieve accurate and robust performance through strong temporal consistency, making them important foundations for downstream video understanding and tracking applications. As their use continues to expand, unders</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · segmentation, sam2, tracking, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32011v1 Announce Type: new Abstract: Promptable video trackers such as SAM2 achieve accurate and robust performance through strong temporal consistency, making them important foundations for downstream video understanding and tracking applications. As their use continues to expand, understanding their robustness to adversarial perturbations becomes increasingly important. Existing attacks on SAM2 largely focus on local mask degradation and short-term temporal feature disruption, leaving its longer-term dynamics and competing object interferences (Distractors) insufficiently explored. We observe that SAM2 itself exposes useful distractor cues when tracking becomes uncertain. Based &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32011"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32198</id><title>MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32198"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="4d"/>
-<category term="tracking"/>
-<category term="camera pose"/>
-<summary>arXiv:2611.32198v1 Announce Type: new Abstract: Reconstructing dynamic scenes from RGB video requires reasoning about both 3D geometry and motion across viewpoints, yet existing methods either split reconstruction and tracking into fragmented pipelines or face prohibitive dense spatiotemporal decodi</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 4d, tracking, camera pose&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32198v1 Announce Type: new Abstract: Reconstructing dynamic scenes from RGB video requires reasoning about both 3D geometry and motion across viewpoints, yet existing methods either split reconstruction and tracking into fragmented pipelines or face prohibitive dense spatiotemporal decoding costs. We introduce MoGe-4D, a feed-forward framework that unifies geometry and motion prediction via ordered queries of paired allocentric and egocentric dynamic point maps. Each query maps source pixels to a target time simultaneously in both camera frames, resolving relative camera pose in closed form while flexibly serving depth, dynamic registration, and dense 3D tracking. For efficient de&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32198"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32345</id><title>LRQ-Cache: Compressing Feature Caches in Video Diffusion via Low-Rank Approximation and Quantization</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32345"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video diffusion"/>
-<category term="denoising"/>
-<category term="wan2"/>
-<category term="hunyuanvideo"/>
-<summary>arXiv:2611.32345v1 Announce Type: new Abstract: Video diffusion transformers (DiTs) achieve high-fidelity generation, but inference is expensive because every denoising step evaluates a large transformer over all spatiotemporal tokens of the video. Temporal caching accelerates them by reusing interm</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video diffusion, denoising, wan2, hunyuanvideo&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32345v1 Announce Type: new Abstract: Video diffusion transformers (DiTs) achieve high-fidelity generation, but inference is expensive because every denoising step evaluates a large transformer over all spatiotemporal tokens of the video. Temporal caching accelerates them by reusing intermediate features across denoising steps. However, retaining dense feature tensors introduces a persistent storage cost that grows with video length, resolution, and cache coverage, reaching 109-346 GiB per video for the predictive caches we evaluate. Such states exceed the memory of a single GPU, so native caches must either be offloaded to the CPU, which slows generation, or be sharded across seve&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32345"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32383</id><title>Improving Character Identity Consistency in Diffusion-Based Visual Story Generation through Identity Memory and Automatic Reranking</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32383"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="stable diffusion"/>
-<category term="controlnet"/>
-<category term="lora"/>
-<category term="consistency"/>
-<summary>arXiv:2611.32383v1 Announce Type: new Abstract: Automatic visual story generation using diffusion-based models has become an increasingly important research direction in generative artificial intelligence. However, maintaining character identity consistency across consecutive frames remains an open </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · stable diffusion, controlnet, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32383v1 Announce Type: new Abstract: Automatic visual story generation using diffusion-based models has become an increasingly important research direction in generative artificial intelligence. However, maintaining character identity consistency across consecutive frames remains an open challenge, as existing models often produce significant variations in facial traits, clothing, visual style, or anatomical proportions. This paper proposes a modular pipeline to improve character identity consistency in multi-frame visual story generation using Stable Diffusion XL alongside additional conditioning and automatic selection mechanisms. The proposed system integrates LoRA fine-tuning &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32383"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32482</id><title>COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32482"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="4d"/>
-<category term="camera pose"/>
-<category term="human motion"/>
-<category term="consistency"/>
-<summary>arXiv:2611.32482v1 Announce Type: new Abstract: Human and scene foundation models offer complementary strengths for monocular 4D reconstruction: human models recover metric-scale body meshes but lack scene grounding, whereas scene models estimate globally consistent 3D geometry and camera motion wit</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 4d, camera pose, human motion, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32482v1 Announce Type: new Abstract: Human and scene foundation models offer complementary strengths for monocular 4D reconstruction: human models recover metric-scale body meshes but lack scene grounding, whereas scene models estimate globally consistent 3D geometry and camera motion without reliable metric scale. Crucially, both models reconstruct the same foreground human surface. Yet existing methods do not directly exploit this shared surface: lacking reliable foreground human geometry in scene reconstructions, earlier approaches either resort to sparse contact constraints or learn data-driven alignment modules that generalize poorly to out-of-distribution scenes. We present &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32482"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32628</id><title>Completion-Aware Compression for Progressive 3D Gaussian Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32628"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="3d reconstruction"/>
-<category term="rendering"/>
-<summary>arXiv:2611.32628v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) enables high-quality novel-view rendering, but its large scene representations are costly to transmit. Pruning and compression reduce file sizes, yet progressive delivery also requires usable reconstructions before the full</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, 3d reconstruction, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32628v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) enables high-quality novel-view rendering, but its large scene representations are costly to transmit. Pruning and compression reduce file sizes, yet progressive delivery also requires usable reconstructions before the full scene arrives. Existing progressive representations provide partial scenes, but level-based updates are limited by predefined coding boundaries. This paper presents a progressive 3DGS codec that balances attribute fidelity with the image benefit of making Gaussians available earlier. Its single compact stream supports partial 3D reconstruction and adds newly decoded Gaussians as more bytes arrive&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32628"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32675</id><title>TokenMatte: Unlocking T2V Diffusion Priors for Pixel-Native Video Matting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32675"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="text-to-video"/>
-<category term="matting"/>
-<category term="dit"/>
-<category term="generative video"/>
-<summary>arXiv:2611.32675v1 Announce Type: new Abstract: High-resolution video matting requires accurate recovery of continuous alpha values, including fine hair, soft boundaries, and motion blur, yet dense alpha supervision remains scarce. Pretrained text-to-video diffusion transformers (DiTs) offer rich sp</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · text-to-video, matting, dit, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32675v1 Announce Type: new Abstract: High-resolution video matting requires accurate recovery of continuous alpha values, including fine hair, soft boundaries, and motion blur, yet dense alpha supervision remains scarce. Pretrained text-to-video diffusion transformers (DiTs) offer rich spatio-temporal priors, whereas existing generative video matting approaches typically route alpha predictions through RGB-trained VAE latents, which can attenuate fine details and introduce additional decoding overhead. We present TokenMatte, which adapts a pretrained video DiT into a single-pass, auxiliary-free RGB-to-alpha predictor with a pixel-native output interface. At its core is a single sh&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32675"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32716</id><title>SplatSeg3D: Efficient Zero-Shot 3D Segmentation via Point Cloud Surfelization and Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32716"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="segmentation"/>
-<category term="render"/>
-<category term="multi-view"/>
-<category term="point cloud"/>
-<summary>arXiv:2611.32716v1 Announce Type: new Abstract: Open-vocabulary 3D segmentation methods rely on 2D foundation models applied to registered images captured alongside the 3D point clouds. However, such images may not be available in many cases, while direct 3D point cloud segmentation methods require </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · segmentation, render, multi-view, point cloud&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32716v1 Announce Type: new Abstract: Open-vocabulary 3D segmentation methods rely on 2D foundation models applied to registered images captured alongside the 3D point clouds. However, such images may not be available in many cases, while direct 3D point cloud segmentation methods require semantic class supervision and are challenging to deploy in a zero-shot manner. To address these issues, we present SplatSeg3D, which segments a bare colored point cloud in an open-vocabulary manner without requiring the accompanying images, camera poses, class supervision, or instance mask proposals. To achieve this, we first surfelize the input point cloud and obtain oriented 2D Gaussians. We th&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32716"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32735</id><title>AnyPrune: Optimization-Free Pruning for Any Feedforward 3D Gaussian Splatting Pipeline</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32735"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="render"/>
-<category term="rendering"/>
-<summary>arXiv:2611.32735v1 Announce Type: new Abstract: Feedforward 3D Gaussian Splatting (3DGS) pipelines reconstruct a scene from images in a single forward pass, representing it as real-time-renderable 3D Gaussians. However, the resulting representations contain far more Gaussians than are needed to rend</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, render, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32735v1 Announce Type: new Abstract: Feedforward 3D Gaussian Splatting (3DGS) pipelines reconstruct a scene from images in a single forward pass, representing it as real-time-renderable 3D Gaussians. However, the resulting representations contain far more Gaussians than are needed to render the scene faithfully, especially when there are many input views. This drastically increases memory and storage requirements. Existing pruning methods either require costly re-optimization, which defeats the purpose of a single forward pass, or rely on simple strategies that do not exploit all the available information. We present AnyPrune, a transformer-based, optimization-free pruning module &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32735"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.32835</id><title>Aqua2CAD : Observation-Guided Point Cloud Correction and Completion for CAD Reconstruction from Underwater Stereo Images</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.32835"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="multi-view"/>
-<category term="stereo"/>
-<category term="point cloud"/>
-<summary>arXiv:2611.32835v1 Announce Type: new Abstract: Recovering editable computer-aided design (CAD) models from underwater stereo images requires accurate and complete geometry, yet stereo reconstruction produces displaced points and missing regions. The original views retain cross-view disagreement and</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · multi-view, stereo, point cloud&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32835v1 Announce Type: new Abstract: Recovering editable computer-aided design (CAD) models from underwater stereo images requires accurate and complete geometry, yet stereo reconstruction produces displaced points and missing regions. The original views retain cross-view disagreement and ray evidence lost during point-cloud fusion. Aqua2CAD exploits this evidence in two stages: view-conditioned correction and quality filtering establish reliable geometric support, while multi-view observations condition a learned shape prior to infer missing surfaces in the original metric frame. The recovered points support surface fitting and solid assembly with manually revised face groups. On&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32835"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.33017</id><title>E-MAPS: Event-Based Promptable Video Segmentation with Memory-as-Prompt</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.33017"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="segmentation"/>
-<category term="video segmentation"/>
-<category term="tracking"/>
-<summary>arXiv:2611.33017v1 Announce Type: new Abstract: RGB-based video object segmentation (VOS) remains brittle under fast motion and adverse illumination. Event cameras preserve signal under blur and challenging exposure, but provide little evidence when motion slows. Interaction can restore object state</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · segmentation, video segmentation, tracking&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.33017v1 Announce Type: new Abstract: RGB-based video object segmentation (VOS) remains brittle under fast motion and adverse illumination. Event cameras preserve signal under blur and challenging exposure, but provide little evidence when motion slows. Interaction can restore object state for subsequent propagation, yet promptable event methods merely address single windows. We formalize event-based Promptable Video Segmentation (ePVS), where prompts at arbitrary windows initialize, correct, or introduce objects and predictions. We present Event Memory-As-Prompt Segmentation (E-MAPS), which transfers a pretrained promptable segmenter to event streams and learns propagation and cor&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33017"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2611.33157</id><title>PointX: Multi-View Consistent Intrinsics by Querying Surface Points</title>
-<link rel="alternate" href="https://arxiv.org/abs/2611.33157"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="3d reconstruction"/>
-<category term="relighting"/>
-<category term="multi-view"/>
-<category term="point cloud"/>
-<summary>arXiv:2611.33157v1 Announce Type: new Abstract: The appearance of a scene is determined by the albedo, roughness, metallicity and normal of every point on its surface, and by the light that reaches it, its irradiance. Recovering these intrinsics from images is ambiguous, and methods that predict the</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 3d reconstruction, relighting, multi-view, point cloud&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.33157v1 Announce Type: new Abstract: The appearance of a scene is determined by the albedo, roughness, metallicity and normal of every point on its surface, and by the light that reaches it, its irradiance. Recovering these intrinsics from images is ambiguous, and methods that predict them per pixel give the same surface point a different decomposition in every view. We introduce PointX, a simple feed-forward model that predicts intrinsics per 3D surface point instead. A multi-view transformer encodes a set of unposed images, and for any queried surface point, PointX pools the point's tokens across the views in which it appears and decodes the point's intrinsics once. Each point o&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.33157"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2508.11284</id><title>TimeMachine: Fine-Grained Facial Age Editing with Identity Preservation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2508.11284"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="image editing"/>
-<category term="denoising"/>
-<category term="consistency"/>
-<category term="identity preservation"/>
-<summary>arXiv:2508.11284v3 Announce Type: replace Abstract: With the advancement of generative models, facial image editing has made significant progress. However, achieving fine-grained age editing while preserving personal identity remains a challenging task. In this paper, we propose TimeMachine, a unifi</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · image editing, denoising, consistency, identity preservation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2508.11284v3 Announce Type: replace Abstract: With the advancement of generative models, facial image editing has made significant progress. However, achieving fine-grained age editing while preserving personal identity remains a challenging task. In this paper, we propose TimeMachine, a unified diffusion-based framework for accurate facial age editing with identity preservation. TimeMachine employs fine-grained age conditions and a Multi-Cross-Attention module to decouple the dedicated age and identity conditions. This branch-wise design enables controllable age transformation while maintaining identity consistency. Furthermore, we introduce an Age Classifier Guidance (ACG) module tha&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2508.11284"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2512.12898</id><title>Beyond Primitive Bloat: High-Fidelity Gaussian Splatting via Coordinate-Convolution Neural Network</title>
-<link rel="alternate" href="https://arxiv.org/abs/2512.12898"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="novel view synthesis"/>
-<category term="gaussian splatting"/>
-<category term="super-resolution"/>
-<category term="rendering"/>
-<summary>arXiv:2512.12898v3 Announce Type: replace Abstract: Gaussian Splatting (GS) has revolutionized Novel View Synthesis (NVS) with fast training and real-time rendering, yet pushing its fidelity to arbitrary high levels remains an open challenge. We theoretically explain this barrier by proving that dis</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · novel view synthesis, gaussian splatting, super-resolution, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2512.12898v3 Announce Type: replace Abstract: Gaussian Splatting (GS) has revolutionized Novel View Synthesis (NVS) with fast training and real-time rendering, yet pushing its fidelity to arbitrary high levels remains an open challenge. We theoretically explain this barrier by proving that discrete Gaussian representations require an exponentially increasing number of primitives to raise training PSNR, which inevitably triggers optimization issues and validation overfitting. To bypass this scaling limit without primitive bloat, we formulate detail recovery as a continuous neural field over coarse renderings and prove that monotonically reducing approximation risk to zero requires joint&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2512.12898"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2605.20044</id><title>OP2GS: Feature-Free Gaussian Splatting with Dual Opacity for 3D Instance Segmentation</title>
-<link rel="alternate" href="https://arxiv.org/abs/2605.20044"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="segmentation"/>
-<category term="rendering"/>
-<category term="multi-view"/>
-<summary>arXiv:2605.20044v2 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) provides an explicit and efficient scene representation, but its primitives do not naturally expose object-level identity. Existing methods either learn contrastive per-Gaussian features that need post-hoc clustering, o</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, segmentation, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2605.20044v2 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) provides an explicit and efficient scene representation, but its primitives do not naturally expose object-level identity. Existing methods either learn contrastive per-Gaussian features that need post-hoc clustering, or supervise identity encodings with view-consistent 2D masks. We propose OP2GS, a lightweight object-aware Gaussian representation that augments each primitive with an explicit instance label and a dedicated instance opacity $\sigma^{*}$, which serves as an instance occupancy field for object-mask rendering. This dual-opacity formulation decouples visual appearance from instance occupancy, so that&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.20044"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2606.28016</id><title>TempAct: Advancing Temporal Plausibility in Autoregressive Video Generation via Planner-Executor RL</title>
-<link rel="alternate" href="https://arxiv.org/abs/2606.28016"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video generation"/>
-<category term="video diffusion"/>
-<category term="video model"/>
-<category term="denoising"/>
-<category term="consistency"/>
-<summary>arXiv:2606.28016v3 Announce Type: replace Abstract: Autoregressive (AR) video diffusion models enable low-latency streaming generation by synthesizing videos chunk by chunk with cached visual context, but this chunk-wise formulation makes temporal instruction following ambiguous. A single global pro</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, video diffusion, video model, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2606.28016v3 Announce Type: replace Abstract: Autoregressive (AR) video diffusion models enable low-latency streaming generation by synthesizing videos chunk by chunk with cached visual context, but this chunk-wise formulation makes temporal instruction following ambiguous. A single global prompt does not specify which sub-event should be realized in each chunk, while naively switching to step-wise prompts often leads to delayed reactions, blended step semantics, and error propagation across prompt transitions. These failures are difficult to address with supervised fine-tuning or distillation alone: SFT suffers from exposure bias, while rollout-based distillation still optimizes low-l&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.28016"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2608.04701</id><title>UniView: Large-Baseline View Synthesis via Video Diffusion Models</title>
-<link rel="alternate" href="https://arxiv.org/abs/2608.04701"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="video diffusion"/>
-<category term="novel view synthesis"/>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="nerf"/>
-<category term="4d"/>
-<category term="camera control"/>
-<category term="render"/>
-<summary>arXiv:2608.04701v3 Announce Type: replace Abstract: Novel view synthesis from casually captured monocular images and videos offers a practical route to immersive content creation without dedicated multi-view capture. However, the limited viewpoint coverage of such inputs leaves scene geometry insuff</summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 12 · video diffusion, novel view synthesis, gaussian splatting, 3d gaussian, nerf, 4d, camera control, render&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2608.04701v3 Announce Type: replace Abstract: Novel view synthesis from casually captured monocular images and videos offers a practical route to immersive content creation without dedicated multi-view capture. However, the limited viewpoint coverage of such inputs leaves scene geometry insufficiently constrained, restricting the ability of reconstruction-based methods, such as neural radiance fields (NeRF) and 3D Gaussian Splatting (3DGS), to render views far from the observed viewpoints. Generative approaches leverage learned visual priors to synthesize unobserved content, but maintaining geometric consistency and precise camera control remains challenging under large viewpoint chang&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2608.04701"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
-</entry>
-<entry>
-<id>https://arxiv.org/abs/2610.06688</id><title>GS-Pool: Object-Level Change Detection in 3D Gaussian Splatting</title>
-<link rel="alternate" href="https://arxiv.org/abs/2610.06688"/>
-<published>2026-11-25T05:00:00+00:00</published><updated>2026-11-25T05:00:00+00:00</updated>
-<author><name>arXiv cs.CV</name></author>
-<category term="gaussian splatting"/>
-<category term="3d gaussian"/>
-<category term="sam2"/>
-<category term="render"/>
-<summary>arXiv:2610.06688v2 Announce Type: replace Abstract: Many physical spaces require photographic monitoring of changes to their structure over time. When each visit is reconstructed with 3D Gaussian Splatting (3DGS), a direct comparison of the two reconstructions cannot answer this because training is </summary>
-<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, sam2, render&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2610.06688v2 Announce Type: replace Abstract: Many physical spaces require photographic monitoring of changes to their structure over time. When each visit is reconstructed with 3D Gaussian Splatting (3DGS), a direct comparison of the two reconstructions cannot answer this because training is stochastic and two reconstructions of an unchanged space never coincide. To address this, we propose GS-Pool, which takes two independently reconstructed Gaussian scans of the same space and returns the changed objects in each, together with their change masks. Our method begins by extracting SAM2 masks from the photographs of each visit. These are then lifted onto the Gaussians that render them a&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2610.06688"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
 </entry>
 </feed>
