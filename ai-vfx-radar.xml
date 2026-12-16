@@ -2,8 +2,180 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-16T05:30:47+00:00</updated>
+<updated>2026-12-16T07:30:26+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.23313</id><title>Rate-Constrained Edge Metadata for Sender-Receiver Generative Video Super-Resolution</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.23313"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video diffusion"/>
+<category term="super-resolution"/>
+<category term="diffusion transformer"/>
+<category term="dit"/>
+<category term="generative video"/>
+<summary>arXiv:2612.23313v1 Announce Type: new Abstract: Real-world television and streaming pipelines often deliver compressed HD video to increasingly capable displays, making video super-resolution (VSR) both practically important and fundamentally ambiguous. Many generative VSR methods are formulated as </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · video diffusion, super-resolution, diffusion transformer, dit, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.23313v1 Announce Type: new Abstract: Real-world television and streaming pipelines often deliver compressed HD video to increasingly capable displays, making video super-resolution (VSR) both practically important and fundamentally ambiguous. Many generative VSR methods are formulated as receiver-only reconstruction, requiring the model to infer missing high-frequency structures from degraded pixels alone. We propose MetaVSR, a rate-accounted sender--receiver collaborative framework that transmits compact structural edge metadata as bitrate-constrained side information for generative VSR. MetaVSR builds on a one-step video diffusion transformer and encodes both the low-quality vid&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23313"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.23390</id><title>Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.23390"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="tracking"/>
+<summary>arXiv:2612.23390v1 Announce Type: new Abstract: Triplane-based solutions have emerged to model 3D Gaussian Splatting (3DGS) scenes while emphasizing compactness for practical, real-world deployment. However, existing solutions lack a mechanism to effectively capture temporal motion dynamics in a sce</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, tracking&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.23390v1 Announce Type: new Abstract: Triplane-based solutions have emerged to model 3D Gaussian Splatting (3DGS) scenes while emphasizing compactness for practical, real-world deployment. However, existing solutions lack a mechanism to effectively capture temporal motion dynamics in a scene. To address this limitations, we introduce three key contributions: (1) We propose anchor moving which allows the positions of a sparse set of anchors to be adapted based on temporal motion in the scene; (2) We further propose a position prediction scheme to exploit temporal redundancy, improving the compression efficiency of anchor points; and (3) We propose a pixel-shuffle strategy when packi&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23390"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.23454</id><title>TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.23454"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.23454v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) enables high-quality free-viewpoint rendering of volumetric video but transmitting 3DGS information efficiently is challenging. It is difficult to exploit spatial and temporal redundancies in the millions of independent Gau</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.23454v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) enables high-quality free-viewpoint rendering of volumetric video but transmitting 3DGS information efficiently is challenging. It is difficult to exploit spatial and temporal redundancies in the millions of independent Gaussians, each with separate attributes, that represent dynamic scenes. To address this, we propose Triplane Video-based 3DGS (TV-GS). TV-GS is an anchor-based neural Gaussian framework compatible with 2D video codecs. TV-GS uses anchor positions, triplanes, and lightweight Multi-Layer Perceptrons (MLPs) to represent the appearances and locations of neural Gaussians relative to their anchors. For dy&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23454"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.23577</id><title>PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.23577"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="3d reconstruction"/>
+<category term="rendering"/>
+<summary>arXiv:2612.23577v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) has shown potential for 3D reconstruction and novel view synthesis. Feed-forward 3DGS methods avoid costly per-scene optimization. However, obtaining accurate 3DGS in a single forward pass remains challenging when facing de</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · novel view synthesis, gaussian splatting, 3d gaussian, 3d reconstruction, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.23577v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) has shown potential for 3D reconstruction and novel view synthesis. Feed-forward 3DGS methods avoid costly per-scene optimization. However, obtaining accurate 3DGS in a single forward pass remains challenging when facing dense unposed images. In this paper, we present \textbf{PivotSplat}, a geometrically accurate feed-forward 3DGS method designed for dense-view images. PivotSplat uses a frozen visual foundation model (VFM) as the backbone to predict per-view camera parameters, depth maps, and patch tokens, which are then unprojected into 3D tokens. A training-free, similarity-based 3D token merging strategy then agg&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23577"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.23758</id><title>Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.23758"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="super-resolution"/>
+<category term="denoising"/>
+<category term="denoiser"/>
+<category term="stable diffusion"/>
+<category term="dit"/>
+<summary>arXiv:2612.23758v1 Announce Type: new Abstract: Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quant</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · super-resolution, denoising, denoiser, stable diffusion, dit&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.23758v1 Announce Type: new Abstract: Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.23758"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.24557</id><title>GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.24557"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="super-resolution"/>
+<category term="upscaling"/>
+<category term="rendering"/>
+<summary>arXiv:2612.24557v1 Announce Type: new Abstract: Diffusion models excel at plausible video generation and restoration, offering a promising approach for space-time video super-resolution (STVSR). However, extending these methods to arbitrary spatiotemporal resolutions remains challenging, as larger u</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, super-resolution, upscaling, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.24557v1 Announce Type: new Abstract: Diffusion models excel at plausible video generation and restoration, offering a promising approach for space-time video super-resolution (STVSR). However, extending these methods to arbitrary spatiotemporal resolutions remains challenging, as larger upscaling factors require denser target sampling grids, substantially increasing diffusion inference costs. This paper presents GaMEnhancer, a novel diffusion framework for efficient continuous STVSR with content-adaptive Gaussian modeling. Our key insight is to decode dense diffusion latents into a temporally continuous 2D Gaussian representation, enabling rendering at arbitrary spatiotemporal res&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24557"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.24569</id><title>Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.24569"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="camera pose"/>
+<category term="lora"/>
+<category term="consistency"/>
+<summary>arXiv:2612.24569v1 Announce Type: new Abstract: Video generation models show strong potential for architectural visualization and interior design, motivating floor-plan-conditioned indoor walkthrough generation from 2D layouts, style prompts, and optional furniture references. However, existing layo</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, camera pose, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.24569v1 Announce Type: new Abstract: Video generation models show strong potential for architectural visualization and interior design, motivating floor-plan-conditioned indoor walkthrough generation from 2D layouts, style prompts, and optional furniture references. However, existing layout- and reference-conditioned generators rely on sparse 2D cues that suffer 3D layout drift under large viewpoint changes, incur cross-object interference under multi-reference conditioning, and lose historical object appearances beyond finite context windows. To address these challenges jointly, we present Design2Real, coupling a coding agent with a pretrained reference-to-video model around a ve&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24569"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.25016</id><title>IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.25016"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="depth estimation"/>
+<category term="monocular depth"/>
+<category term="optical flow"/>
+<category term="video editing"/>
+<category term="consistency"/>
+<summary>arXiv:2612.25016v1 Announce Type: new Abstract: Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits fro</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · 4d, depth estimation, monocular depth, optical flow, video editing, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.25016v1 Announce Type: new Abstract: Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal structural consistency. By leveraging spatial maski&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25016"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2607.06173</id><title>MobileWan: Closing the Quality Gap for Mobile Video Diffusion</title>
+<link rel="alternate" href="https://arxiv.org/abs/2607.06173"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="wan2"/>
+<category term="diffusion transformer"/>
+<category term="dit"/>
+<summary>arXiv:2607.06173v3 Announce Type: replace Abstract: Recent advances in video diffusion have been driven by scaling transformer-based architectures to billions of parameters, substantially improving visual fidelity and motion coherence. In contrast, existing mobile video diffusion models remain limit</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, video diffusion, wan2, diffusion transformer, dit&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2607.06173v3 Announce Type: replace Abstract: Recent advances in video diffusion have been driven by scaling transformer-based architectures to billions of parameters, substantially improving visual fidelity and motion coherence. In contrast, existing mobile video diffusion models remain limited to relatively small parameter budgets, typically 0.4--1.8B, restricting generation quality. In this work, we show that high-quality mobile video generation does not require small models. Instead, we demonstrate that a server-scale 5B-parameter video diffusion transformer can be deployed efficiently on memory-constrained mobile hardware through recurrent reformulation and structured compression.&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.06173"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2609.21176</id><title>4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors</title>
+<link rel="alternate" href="https://arxiv.org/abs/2609.21176"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video diffusion"/>
+<category term="gaussian splatting"/>
+<category term="4d"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2609.21176v4 Announce Type: replace Abstract: This paper addresses the challenges of dynamic scene synthesis from sparse-view videos. Existing methods employ geometric priors, adaptive optimization, or density-control strategies to improve 4D Gaussian modeling under sparse observations. Howeve</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 8 · video diffusion, gaussian splatting, 4d, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2609.21176v4 Announce Type: replace Abstract: This paper addresses the challenges of dynamic scene synthesis from sparse-view videos. Existing methods employ geometric priors, adaptive optimization, or density-control strategies to improve 4D Gaussian modeling under sparse observations. However, they cannot fundamentally resolve the ill-posed problem caused by insufficient observations and missing scene information. Moreover, sparse-view 4D Gaussian Splatting (4DGS) often suffers from poor geometric initialization: with only a few input views, COLMAP typically reconstructs sparse and incomplete point clouds, leaving large scene regions without sufficient Gaussian support and making the&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.21176"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.00937</id><title>What Helps Denoising Can Hurt Memory: Rethinking History in Long Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.00937"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="denoising"/>
+<category term="consistency"/>
+<summary>arXiv:2611.00937v3 Announce Type: replace Abstract: Autoregressive video generators produce videos block by block from historical context. They are trained within a bounded horizon, whereas inference can extend far beyond it, causing temporal consistency to gradually decrease. Existing methods focus</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.00937v3 Announce Type: replace Abstract: Autoregressive video generators produce videos block by block from historical context. They are trained within a bounded horizon, whereas inference can extend far beyond it, causing temporal consistency to gradually decrease. Existing methods focus on eliminating this mismatch, but we instead ask whether the historical context used in training remains suitable for inference. Each block reads historical context in two stages, when denoising generates it and when committing writes it into the KV cache for later blocks. We find that older historical context such as the sink helps denoising but can hurt later blocks when read during committing,&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.00937"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.24213</id><title>Controllable Fluid Motion Synthesis with Video Diffusion Model</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.24213"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="image-to-video"/>
+<category term="diffusion transformer"/>
+<category term="dit"/>
+<summary>arXiv:2612.24213v1 Announce Type: new Abstract: Animating fluid elements in landscape images can break the boundaries of static art, bringing scenes to life and immersing viewers in a dynamically evolving natural environment. However, fluid motions are complex and exhibit diverse flow patterns, whic</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 6 · video generation, video diffusion, image-to-video, diffusion transformer, dit&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.24213v1 Announce Type: new Abstract: Animating fluid elements in landscape images can break the boundaries of static art, bringing scenes to life and immersing viewers in a dynamically evolving natural environment. However, fluid motions are complex and exhibit diverse flow patterns, which present significant challenges for fluid video generation and editing. To address these challenges, we propose SketchFluid, a novel framework that generates naturally flowing fluid motions from motion sketches and text prompts that explicitly control fluid motions through intuitive sketch control. The proposed framework begins with a conditional text-to-image diffusion model for generating an in&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24213"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.24706</id><title>PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.24706"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.24706v1 Announce Type: cross Abstract: Recovering coherent surfaces from 3D Gaussian representations remains challenging when weak texture, occlusion, and uneven camera coverage leave local geometry ambiguous. We introduce PNFSurf, a projective normal field framework for multi-view surfac</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · 3d gaussian, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.24706v1 Announce Type: cross Abstract: Recovering coherent surfaces from 3D Gaussian representations remains challenging when weak texture, occlusion, and uneven camera coverage leave local geometry ambiguous. We introduce PNFSurf, a projective normal field framework for multi-view surface reconstruction. A visibility- and appearance-guided graph aggregates normal-axis evidence across compatible Gaussians, while Gaussian-aware anchors combine covariance-derived axes with neighborhood geometry. A rendering term aligns alpha-composited field tensors with normal projectors derived from the current rendered depth, incorporating image-space geometric consistency into field inference. W&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.24706"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2508.04078</id><title>RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2508.04078"/>
+<published>2026-12-16T05:00:00+00:00</published><updated>2026-12-16T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2508.04078v2 Announce Type: replace Abstract: Hyperparameter tuning in 3D Gaussian Splatting (3DGS) is a labor-intensive and expert-driven process, often resulting in inconsistent reconstructions and suboptimal results. We propose RLGS, a plug-and-play reinforcement learning framework for adap</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2508.04078v2 Announce Type: replace Abstract: Hyperparameter tuning in 3D Gaussian Splatting (3DGS) is a labor-intensive and expert-driven process, often resulting in inconsistent reconstructions and suboptimal results. We propose RLGS, a plug-and-play reinforcement learning framework for adaptive hyperparameter tuning in 3DGS through lightweight policy modules, dynamically adjusting critical hyperparameters such as learning rates and densification thresholds. The framework is model-agnostic and seamlessly integrates into existing 3DGS pipelines without architectural modifications. We demonstrate its generalization ability across multiple state-of-the-art 3DGS variants, including Tamin&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2508.04078"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/</id><title>Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass</title>
 <link rel="alternate" href="https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/"/>
