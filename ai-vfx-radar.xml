@@ -2,8 +2,171 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-17T05:30:52+00:00</updated>
+<updated>2026-12-17T07:30:26+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.25288</id><title>Agentic Programming of Articulated Motion for Video Authoring and Editing</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.25288"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video model"/>
+<category term="video editing"/>
+<category term="render"/>
+<category term="rendering"/>
+<summary>arXiv:2612.25288v1 Announce Type: new Abstract: Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the rela</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, video model, video editing, render, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.25288v1 Announce Type: new Abstract: Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the relative motion of articulated parts, while direct video editing can alter motion and scene content that should remain unchanged or simply fail to perform the edit. We present a method that represents the scene and motion as an executable 3D program and retains it across edits. Given a scene photograph, an actor image, and a motion description, a vision tool-aided LLM agent constructs the scene and au&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25288"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.25958</id><title>Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.25958"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="text-to-video"/>
+<category term="video model"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="cinematic"/>
+<summary>arXiv:2612.25958v1 Announce Type: new Abstract: We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task-</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · video generation, text-to-video, video model, rendering, consistency, cinematic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.25958v1 Announce Type: new Abstract: We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25958"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.26152</id><title>PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.26152"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.26152v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) supports high-quality reconstruction and real-time rendering, but its appearance is stored in unstructured per-primitive attributes rather than a coherent texture map, making object-level texture editing difficult. We prese</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.26152v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) supports high-quality reconstruction and real-time rendering, but its appearance is stored in unstructured per-primitive attributes rather than a coherent texture map, making object-level texture editing difficult. We present PuzzleGS, an editable representation that organizes surface-aligned Gaussians as adaptive puzzle pieces in a shared canonical texture atlas. Starting from a pretrained 3DGS, we learn a distortion-aware bidirectional mapping between its frozen reconstructed geometry and the atlas domain. A customized rasterizer performs per-pixel atlas queries within each surfel footprint using a Jacobian-based &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26152"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.26194</id><title>InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.26194"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="3d reconstruction"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.26194v1 Announce Type: new Abstract: Reconstructing roadside infrastructure from street-view imagery supports urban mapping and infrastructure inventory, but sparse viewpoints and occlusion limit the geometric completeness of conventional multi-view reconstruction. Single-view 3D generati</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 3d reconstruction, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.26194v1 Announce Type: new Abstract: Reconstructing roadside infrastructure from street-view imagery supports urban mapping and infrastructure inventory, but sparse viewpoints and occlusion limit the geometric completeness of conventional multi-view reconstruction. Single-view 3D generative models can infer complete shapes from partial observations, yet their outputs remain unscaled and morphologically inconsistent across repeated instances. We propose InfraGen, a test-time optimization framework that combines generative shape completion with geometric constraints to recover metric-anchored and morphology-consistent roadside infrastructure without retraining the generative model o&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26194"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.26485</id><title>RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.26485"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="depth estimation"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<summary>arXiv:2612.26485v1 Announce Type: new Abstract: Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths dire</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · novel view synthesis, gaussian splatting, depth estimation, rendering, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.26485v1 Announce Type: new Abstract: Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian centers, implicitly assuming reliable geometry. However, depth estimation is inherently uncertain, especially in ambiguous regions such as human boundaries and occlusions, causing unreliable geometry to propagate into Gaussian representations and produce floaters, surface misalignment, and duplicated structures. To address this issue, we propose \textbf{RASplat}, a reliability-a&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26485"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.26540</id><title>EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.26540"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="motion capture"/>
+<category term="mocap"/>
+<category term="pose estimation"/>
+<category term="multiview"/>
+<category term="stereo"/>
+<summary>arXiv:2612.26540v1 Announce Type: new Abstract: Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios. Short stereo baselines and severe occlusion make 2D observations incomplete and unstable. We present EgoReal, comb</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · motion capture, mocap, pose estimation, multiview, stereo&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.26540v1 Announce Type: new Abstract: Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios. Short stereo baselines and severe occlusion make 2D observations incomplete and unstable. We present EgoReal, combining a supervision pipeline, a dataset and a model for 3D human pose recovery from one fisheye stereo pair. The pipeline starts with approximately 30k manually annotated images to initialise a 2D extractor. Joint multiview SMPL fitting and human review of continuous clips produce accepted coordinates and 3D pseudo-labels, which iteratively improve the extractor and expand the labelled pool. The r&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26540"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.26568</id><title>Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.26568"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video diffusion"/>
+<category term="text-to-video"/>
+<category term="image-to-video"/>
+<category term="camera control"/>
+<category term="diffusion transformer"/>
+<summary>arXiv:2612.26568v1 Announce Type: new Abstract: Camera control is commonly added to a pretrained video diffusion transformer by fine-tuning it to follow a prescribed camera trajectory. Existing fine-tuning methods add relative camera encodings through a separate attention branch, which must learn it</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video diffusion, text-to-video, image-to-video, camera control, diffusion transformer&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.26568v1 Announce Type: new Abstract: Camera control is commonly added to a pretrained video diffusion transformer by fine-tuning it to follow a prescribed camera trajectory. Existing fine-tuning methods add relative camera encodings through a separate attention branch, which must learn its own attention from scratch, or absolute rays to the pretrained queries and keys, which ties attention to an arbitrary world frame. Pretrained heads, however, already attend along cross-frame correspondences, so we let them carry the camera. InHeRE (In-Head Ray Encoding) gives a few of these heads extra value channels expressed in per-token ray cameras, so that their attention delivers the relati&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26568"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.26631</id><title>Panova 1.0: A Foundation Model for Panoramic Image Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.26631"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="inpainting"/>
+<category term="outpainting"/>
+<category term="flux"/>
+<category term="lora"/>
+<category term="consistency"/>
+<summary>arXiv:2612.26631v1 Announce Type: new Abstract: A full-sphere panorama captures the complete 360{\deg} horizontal and 180{\deg} vertical field of view from a single viewpoint and is typically stored as an equirectangular projection (ERP). ERP images must keep the left and right boundaries periodic, </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · inpainting, outpainting, flux, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.26631v1 Announce Type: new Abstract: A full-sphere panorama captures the complete 360{\deg} horizontal and 180{\deg} vertical field of view from a single viewpoint and is typically stored as an equirectangular projection (ERP). ERP images must keep the left and right boundaries periodic, absorb latitude-dependent scale distortion, and stay coherent across viewing directions. We present Panova 1.0, a foundation model for panoramic image generation, together with a framework for scalable data curation, ERP-aware post-training, and multidimensional evaluation. From 12,201,444 multi-source candidates, an ERP-aware pipeline selects approximately one million captioned training panoramas&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26631"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.26984</id><title>{\Omega}-GS: Learned Directional Culling for 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.26984"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.26984v1 Announce Type: new Abstract: Global pruning speeds up 3D Gaussian Splatting (3DGS) by reducing the set of primitives shared across all views. Yet a primitive that preserves detail in one view may contribute little in another. To save more work through per-view culling, we need to </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.26984v1 Announce Type: new Abstract: Global pruning speeds up 3D Gaussian Splatting (3DGS) by reducing the set of primitives shared across all views. Yet a primitive that preserves detail in one view may contribute little in another. To save more work through per-view culling, we need to skip primitives that still contribute while limiting quality loss. We present Omega-GS, which gives each primitive a first-order spherical harmonic gate. The gate defines a cone of viewing directions and skips the primitive before projection when the direction falls outside the cone. Starting from a pruned model, we train soft gates and Gaussian attributes together. A tile-weighted penalty pushes &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.26984"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.27215</id><title>Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.27215"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="text-to-video"/>
+<category term="image-to-video"/>
+<category term="video-to-video"/>
+<category term="consistency"/>
+<summary>arXiv:2612.27215v1 Announce Type: new Abstract: Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · video generation, video diffusion, text-to-video, image-to-video, video-to-video, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.27215v1 Announce Type: new Abstract: Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior qualit&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.27215"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2605.27075</id><title>BeCARE: Budgeted Cache Refresh for Diffusion Transformer Acceleration</title>
+<link rel="alternate" href="https://arxiv.org/abs/2605.27075"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="denoising"/>
+<category term="flux"/>
+<category term="diffusion transformer"/>
+<category term="dit"/>
+<summary>arXiv:2605.27075v3 Announce Type: replace Abstract: Training-free feature caching accelerates diffusion transformer (DiT) inference by reusing or forecasting intermediate features. However, fixed schedules make compute predictable but ignore prompt- and timestep-dependent risk, whereas hand-tuned er</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · denoising, flux, diffusion transformer, dit&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2605.27075v3 Announce Type: replace Abstract: Training-free feature caching accelerates diffusion transformer (DiT) inference by reusing or forecasting intermediate features. However, fixed schedules make compute predictable but ignore prompt- and timestep-dependent risk, whereas hand-tuned error thresholds adapt locally but leave realized compute difficult to control. To address these limitations, we present Budgeted Cache Refresh (BeCARE), a training-free framework that, given a user-specified cap on the number of full computations, adaptively determines when to refresh the cache during accelerated inference. Specifically, we derive a heuristic weighting profile from the sampler's no&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.27075"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.25265</id><title>View-Consistent 3D Material Editing with Physically Based Inverse Rendering</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.25265"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="relighting"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.25265v1 Announce Type: new Abstract: We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-si</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · relighting, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.25265v1 Announce Type: new Abstract: We present a framework for view-consistent 3D material selection and editing from calibrated multi-view images. We reconstruct a UV-parameterised mesh from a signed distance field. We then use differentiable inverse rendering with a learned material-similarity prior to recover spatially varying base colour, metallicity, and roughness, along with the environment illumination. The recovered reflectance parameters serve as both editable surface attributes and physically motivated descriptors for material grouping. Using per-attribute similarity tolerances, we partition the shared UV atlas into reusable material groups that can span spatially disco&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25265"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.25493</id><title>Panoramic 3D Gaussian Splatting Compression via Spherical RD-Guided SH Reallocation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.25493"/>
+<published>2026-12-17T05:00:00+00:00</published><updated>2026-12-17T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.25493v1 Announce Type: new Abstract: Panoramic 3D Gaussian Splatting (3DGS) enables efficient 360{\deg} novel view synthesis but brings substantial storage and transmission challenges. Existing Spherical Harmonic (SH) capacity allocation schemes that solely rely on coefficient energy fail</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 6 · novel view synthesis, gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.25493v1 Announce Type: new Abstract: Panoramic 3D Gaussian Splatting (3DGS) enables efficient 360{\deg} novel view synthesis but brings substantial storage and transmission challenges. Existing Spherical Harmonic (SH) capacity allocation schemes that solely rely on coefficient energy fail to capture panoramic rendering contributions. Furthermore, the non-uniform sampling of EquiRectangular Projection (ERP) leads to distortion mismatch between the pixel and spherical domains. To address these issues, we propose the first dedicated compression framework for panoramic 3DGS with native ERP rendering, where panoramic rendering characteristics are explicitly considered in compression. W&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.25493"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://arxiv.org/abs/2612.23313</id><title>Rate-Constrained Edge Metadata for Sender-Receiver Generative Video Super-Resolution</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.23313"/>
