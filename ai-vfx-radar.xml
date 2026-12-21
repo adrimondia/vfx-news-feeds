@@ -2,8 +2,202 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-21T05:30:43+00:00</updated>
+<updated>2026-12-21T07:30:26+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.29510</id><title>InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.29510"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="4d"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.29510v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, 4d, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.29510v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution. We introduce evidence-guided density control, which selectively creates and prunes Gaussians using statistics accumulated during training, reducing the number of Gaussians rendered and updated without additional rendering. Complementary systems optimizations reduce synchronization, memory traffic, and redundant computation thr&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29510"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.29812</id><title>C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.29812"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="3d reconstruction"/>
+<category term="tracking"/>
+<category term="scene reconstruction"/>
+<summary>arXiv:2612.29812v1 Announce Type: new Abstract: Recovering complete, pixel-aligned geometry and motion from images and videos is challenging. Existing methods address only part of this task: depth estimators and point trackers recover only the visible surface, while 3D and 4D generators are not pixe</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · 4d, 3d reconstruction, tracking, scene reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.29812v1 Announce Type: new Abstract: Recovering complete, pixel-aligned geometry and motion from images and videos is challenging. Existing methods address only part of this task: depth estimators and point trackers recover only the visible surface, while 3D and 4D generators are not pixel-aligned. We present C4RT, whose Generative encoder samples a camera-space 3D latent set per frame, encoding one plausible complete geometry that stays consistent across frames. Two lightweight query decoders read this shared representation. The Ray decoder predicts as many surface crossings as each pixel's ray has, from the visible surface to those hidden behind it. The Motion decoder tracks any&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29812"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.30011</id><title>Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.30011"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="4d"/>
+<category term="rendering"/>
+<summary>arXiv:2612.30011v1 Announce Type: new Abstract: Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal varia</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 4d, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.30011v1 Announce Type: new Abstract: Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30011"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.30142</id><title>DancingThings: Procedural Data Generation for Optical Flow with Spline-Based Deformation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.30142"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="optical flow"/>
+<category term="human motion"/>
+<category term="cloth simulation"/>
+<category term="render"/>
+<summary>arXiv:2612.30142v1 Announce Type: new Abstract: Existing optical flow methods do not perform well on non-rigid movement. We remedy this problem by introducing a procedural data generator focusing on non-rigid motion that can generate unlimited data for optical flow. Our generator takes a scene mesh </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · 4d, optical flow, human motion, cloth simulation, render&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.30142v1 Announce Type: new Abstract: Existing optical flow methods do not perform well on non-rigid movement. We remedy this problem by introducing a procedural data generator focusing on non-rigid motion that can generate unlimited data for optical flow. Our generator takes a scene mesh as input and outputs an animated version of the scene where objects are deformed with a novel spline-based deformation method called SPD. SPD works by creating free-form deformation fields around the assets and animating them with 4D NURBS, where there is an extra time curve that controls how the control points move. We prove two theoretical results showing that our deformation method is expressiv&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30142"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.30187</id><title>VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.30187"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.30187v1 Announce Type: new Abstract: While 3D Gaussian Splatting (3DGS) enables high-quality real-time novel view synthesis, its reliance on millions of Gaussian primitives leads to substantial storage and computational overhead. Existing post-pruning methods typically estimate primitive </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · novel view synthesis, gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.30187v1 Announce Type: new Abstract: While 3D Gaussian Splatting (3DGS) enables high-quality real-time novel view synthesis, its reliance on millions of Gaussian primitives leads to substantial storage and computational overhead. Existing post-pruning methods typically estimate primitive importance from rendering contribution, heuristic attributes, or generic parameter sensitivity, which do not directly measure the rendering distortion caused by removing a Gaussian, potentially leading to inaccurate importance estimation. In this paper, we propose VanishGS, a post-pruning framework that estimates Gaussian importance by the rendering distortion induced by its disappearance. To capt&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30187"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.30342</id><title>Higher Order Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.30342"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="super-resolution"/>
+<category term="rendering"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.30342v1 Announce Type: new Abstract: Gaussian splatting is a technique initially developed to reconstruct 3D scenes from 2D views and to allow real-time rendering of these scenes. Since its introduction in 2023, many extensions have been proposed. Recently, splatting has been used to gene</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, super-resolution, rendering, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.30342v1 Announce Type: new Abstract: Gaussian splatting is a technique initially developed to reconstruct 3D scenes from 2D views and to allow real-time rendering of these scenes. Since its introduction in 2023, many extensions have been proposed. Recently, splatting has been used to generate sparse representations of dense data by directly fitting on that data, removing the multi-view reconstruction aspect. These representations can be used in manifold ways, including for compression and real-time rendering. Another interesting application of splatting is as representations that are more geometrically interpretable than a dense grid. The transformer architecture is a natural choi&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30342"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.30578</id><title>UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.30578"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.30578v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) is typically trained on images of about one megapixel. Aerial images can have hundreds of times as many pixels. Recent methods save GPU memory by rendering images in blocks or limiting the number of Gaussians. At ultra-high</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.30578v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) is typically trained on images of about one megapixel. Aerial images can have hundreds of times as many pixels. Recent methods save GPU memory by rendering images in blocks or limiting the number of Gaussians. At ultra-high resolution, scene details can outnumber the Gaussians that fit in memory. To our knowledge, this is the first analysis of 3DGS on images exceeding 300 megapixels. We find that scoring positions independently during densification can concentrate new Gaussians on a few details while leaving others blurred. UHR-GS ranks candidates by their marginal gain, the additional error reduction each provides &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30578"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.30852</id><title>ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.30852"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="camera control"/>
+<category term="visual effects"/>
+<category term="diffusion transformer"/>
+<summary>arXiv:2612.30852v1 Announce Type: new Abstract: Camera encodings and scene geometry have enabled substantial progress in camera-controlled video generation. We view camera control as a representation problem of relating geometric motion to visual dynamics, and propose ViSPaC, a Visual Spatial Pose C</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, video diffusion, camera control, visual effects, diffusion transformer&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.30852v1 Announce Type: new Abstract: Camera encodings and scene geometry have enabled substantial progress in camera-controlled video generation. We view camera control as a representation problem of relating geometric motion to visual dynamics, and propose ViSPaC, a Visual Spatial Pose Codec for joint modeling of camera motion and video. ViSPaC represents camera trajectories as evolving projections of colored landmarks in a synthetic 3D reference structure. These projections expose the visual effects of camera motion, while landmark identities and image positions establish correspondences for geometric recovery, without requiring reconstruction of the underlying scene. We identif&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.30852"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2606.01493</id><title>Splatshot: 3D Face Avatar Generation from a Single Unconstrained Photo</title>
+<link rel="alternate" href="https://arxiv.org/abs/2606.01493"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="avatar"/>
+<category term="denoising"/>
+<category term="consistency"/>
+<summary>arXiv:2606.01493v2 Announce Type: replace Abstract: Editing a person in a captured 3D scene from a single reference image must transfer the reference person's appearance while preserving the original pose, the surrounding scene, and cross-view consistency. Text-guided 3D Gaussian Splatting (3DGS) ed</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, avatar, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2606.01493v2 Announce Type: replace Abstract: Editing a person in a captured 3D scene from a single reference image must transfer the reference person's appearance while preserving the original pose, the surrounding scene, and cross-view consistency. Text-guided 3D Gaussian Splatting (3DGS) editors struggle to reproduce a specific identity, and image-guided 2D editors produce inconsistent results across views. We present SplatShot, a training-free framework that couples 2D editing and 3D fitting throughout diffusion denoising. At each denoising step, we fit the person's Gaussians to predicted clean views, then use photometric feedback from their re-renderings to guide subsequent denois&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.01493"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2609.03563</id><title>FlashRender: Few-Step Generative Rendering via Camera-Controlled Video MeanFlow</title>
+<link rel="alternate" href="https://arxiv.org/abs/2609.03563"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="camera control"/>
+<category term="denoising"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<summary>arXiv:2609.03563v2 Announce Type: replace Abstract: We present FlashRender, a few-step generative rendering framework that retakes a source video along a target camera trajectory in seconds. We identify sampling-step-dependent camera control as a prominent manifestation of discretization error in ex</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · camera control, denoising, rendering, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2609.03563v2 Announce Type: replace Abstract: We present FlashRender, a few-step generative rendering framework that retakes a source video along a target camera trajectory in seconds. We identify sampling-step-dependent camera control as a prominent manifestation of discretization error in existing multi-step generative rendering models and show that resolving this inconsistency substantially lowers denoising trajectory curvature, facilitating subsequent step distillation. To this end, we introduce Representation Transformation and Alignment (RETA), which aligns hidden source-video representations with target-video features from a frozen visual geometry model. This directly encodes th&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.03563"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2609.39132</id><title>Uncertainty-Aware Consistency Distillation for Few-Step Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2609.39132"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="wan"/>
+<category term="lora"/>
+<category term="consistency"/>
+<summary>arXiv:2609.39132v2 Announce Type: replace Abstract: We study few-step video generation, i.e., distilling a multi-step video generator, which typically requires tens of sampling steps, incurring substantial latency and compute, into a few-step student. Consistency distillation is a common recipe, in </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video generation, wan, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2609.39132v2 Announce Type: replace Abstract: We study few-step video generation, i.e., distilling a multi-step video generator, which typically requires tens of sampling steps, incurring substantial latency and compute, into a few-step student. Consistency distillation is a common recipe, in which a multi-step teacher provides the consistency targets for a few-step student. However, the consistency constraint exhibits varying degrees of local instability across spatiotemporal regions, particularly in regions with substantial temporal variation, e.g., moving foliage shadows or flowing water. We observe that local consistency instability is associated with temporal variation in video co&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.39132"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2610.04351</id><title>LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning</title>
+<link rel="alternate" href="https://arxiv.org/abs/2610.04351"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="multi-view"/>
+<category term="point cloud"/>
+<summary>arXiv:2610.04351v2 Announce Type: replace Abstract: Feed-forward 3D Gaussian Splatting (3DGS) increasingly aggregates multi-view evidence with heavy learned 3D networks. We propose LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is p</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, multi-view, point cloud&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2610.04351v2 Announce Type: replace Abstract: Feed-forward 3D Gaussian Splatting (3DGS) increasingly aggregates multi-view evidence with heavy learned 3D networks. We propose LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is predicted, what the 3D stage must add (scale, rotation, opacity) depends on the point cloud around each anchor, and a fixed local average of that neighbourhood is enough to supply it, no heavy network required. LoCoSplat realises exactly this average: it splats a 16-d linear projection of the point features into a fine and a coarse grid and reads both back at each anchor with a 0.14M-parameter poin&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2610.04351"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2610.21129</id><title>Sparse Attention for Video Generation Acceleration via Growing Sparsity and Reduced Search</title>
+<link rel="alternate" href="https://arxiv.org/abs/2610.21129"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="denoising"/>
+<category term="wan"/>
+<category term="hunyuanvideo"/>
+<summary>arXiv:2610.21129v2 Announce Type: replace Abstract: Diffusion Transformers (DiTs) dominate video generation but suffer from high inference cost due to the quadratic complexity of self-attention. Sparse attention mitigates this by skipping unnecessary computation in the attention matrix, but existing</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, denoising, wan, hunyuanvideo&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2610.21129v2 Announce Type: replace Abstract: Diffusion Transformers (DiTs) dominate video generation but suffer from high inference cost due to the quadratic complexity of self-attention. Sparse attention mitigates this by skipping unnecessary computation in the attention matrix, but existing methods apply a fixed sparsity ratio throughout denoising and struggle to accurately determine which computations to skip. To address these limitations, we analyze attention dynamics through attention entropy and mean attention distance, and find that attention becomes increasingly concentrated across denoising steps. We further observe that blocks selected early continue to capture a large fract&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2610.21129"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.03163</id><title>CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.03163"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.03163v2 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) relies on sparse structurefrom-motion initialization and often fails in textureless or sparsely observed regions. While densification can reduce rendering residuals, blindly propagating new Gaussians in regions with ins</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · gaussian splatting, 3d gaussian, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.03163v2 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) relies on sparse structurefrom-motion initialization and often fails in textureless or sparsely observed regions. While densification can reduce rendering residuals, blindly propagating new Gaussians in regions with insufficient multi-view evidence frequently creates floaters, thick surfaces, and inconsistent geometry. We introduce CalibGS, a calibrated selective geometric completion framework that reformulates densification as a three-action decision. Starting from a standard 3DGS warm-up, CalibGS evaluates high-residual candidates using multi-view geometric evidence, including track support, triangulation geom&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.03163"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.29737</id><title>Generative World Chronology</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.29737"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="video generation"/>
+<category term="world model"/>
+<category term="4d"/>
+<category term="consistency"/>
+<summary>arXiv:2612.29737v1 Announce Type: cross Abstract: Modeling an evolving scene from sparse views is inherently under-constrained: differences across views may arise from changes in viewpoint, geometry, or appearance, while unobserved regions and temporal gaps admit many plausible worlds. The core diff</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · video generation, world model, 4d, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.29737v1 Announce Type: cross Abstract: Modeling an evolving scene from sparse views is inherently under-constrained: differences across views may arise from changes in viewpoint, geometry, or appearance, while unobserved regions and temporal gaps admit many plausible worlds. The core difficulty is disentangling what changed over time from what changed because of viewpoint. We propose World Chronology, a world model that resolves this ambiguity through decomposition. We first build a world time-lapse by combining video generation priors with geometric reasoning, anchoring it at every input view so that each frame serves as a referenceable world state whose aggregated geometry revea&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.29737"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.31255</id><title>WebSfM: photogrammetry in a browser tab</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.31255"/>
+<published>2026-12-21T05:00:00+00:00</published><updated>2026-12-21T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="multi-view"/>
+<category term="stereo"/>
+<category term="photogrammetry"/>
+<summary>arXiv:2612.31255v1 Announce Type: cross Abstract: Structure-from-Motion and multi-view stereo software asks its users to install a desktop application or to upload their images to a server. We present WebSfM, an open-source photogrammetric pipeline that runs entirely in a web browser, from photograp</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · multi-view, stereo, photogrammetry&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.31255v1 Announce Type: cross Abstract: Structure-from-Motion and multi-view stereo software asks its users to install a desktop application or to upload their images to a server. We present WebSfM, an open-source photogrammetric pipeline that runs entirely in a web browser, from photographs to georeferenced dense point clouds, digital elevation models, orthophotos and textured meshes, with nothing installed and nothing uploaded. Its kernels are written in Rust, compiled to WebAssembly and run in parallel web workers, using the graphics card through WebGPU. We compare it with COLMAP, Agisoft Metashape and OpenDroneMap on the same machine and images, against laser-scanned ground tru&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.31255"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://github.com/google/GNM</id><title>google/GNM</title>
 <link rel="alternate" href="https://github.com/google/GNM"/>
