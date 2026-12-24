@@ -2,8 +2,197 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-24T05:30:26+00:00</updated>
+<updated>2026-12-24T07:30:26+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.37777</id><title>Painter's GS: Progressive Residual Learning for Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.37777"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.37777v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) has become a widely adopted framework for novel view synthesis, offering real-time rendering with high reconstruction quality. However, a single set of Gaussians often leaves residual errors in view-dependent appearance, fi</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · novel view synthesis, gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.37777v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) has become a widely adopted framework for novel view synthesis, offering real-time rendering with high reconstruction quality. However, a single set of Gaussians often leaves residual errors in view-dependent appearance, fine details, and the global brightness and color of the image. We present Painter's GS, a multi-layer framework that builds on any Gaussian splatting method and progressively reconstructs scenes from coarse structure to fine details. Inspired by the Painter's Algorithm, our method keeps each layer as a separate set of Gaussians. Each layer is rendered in its own pass and composited in image space, &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.37777"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.37847</id><title>PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.37847"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="video model"/>
+<category term="world model"/>
+<category term="tracking"/>
+<category term="camera control"/>
+<category term="inpainting"/>
+<category term="rendering"/>
+<summary>arXiv:2612.37847v1 Announce Type: new Abstract: Generating explorable photorealistic worlds that faithfully follow text instructions while remaining consistent over long camera trajectories is essential for interactive world generation. Explicit 3D methods coupled with inpainting offer strong geomet</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 10 · video generation, video diffusion, video model, world model, tracking, camera control, inpainting, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.37847v1 Announce Type: new Abstract: Generating explorable photorealistic worlds that faithfully follow text instructions while remaining consistent over long camera trajectories is essential for interactive world generation. Explicit 3D methods coupled with inpainting offer strong geometric grounding, camera control, and control over newly synthesized content, but often accumulate rendering artifacts and appearance inconsistencies as the world expands. Video diffusion models produce realistic and temporally coherent transitions, yet provide limited control over the content and spatial layout of newly revealed regions. We formulate multi-segment text-guided world generation and pr&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.37847"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.38456</id><title>VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.38456"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.38456v1 Announce Type: new Abstract: Feed-forward 3D Gaussian Splatting (FF-3DGS) reconstructs 3D scenes from sparse images in a single forward pass. Despite recent advances, pose-free FF-3DGS methods exhibit a counterintuitive behavior in which reconstructed scenes often reproduce their </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.38456v1 Announce Type: new Abstract: Feed-forward 3D Gaussian Splatting (FF-3DGS) reconstructs 3D scenes from sparse images in a single forward pass. Despite recent advances, pose-free FF-3DGS methods exhibit a counterintuitive behavior in which reconstructed scenes often reproduce their input context views no better than unseen target views. We propose VCSplat, an FF-3DGS framework that predicts cameras and geometry while recovering colors through a parameter-free differentiable solver layer. Exploiting the linearity of Gaussian rendering with respect to color, this layer jointly solves for Gaussian colors from multiple context views through regularized least squares. Moreover, d&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.38456"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.38532</id><title>PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.38532"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="text-to-video"/>
+<category term="wan"/>
+<category term="wan2"/>
+<category term="diffusion transformer"/>
+<summary>arXiv:2612.38532v1 Announce Type: new Abstract: Text-to-video diffusion models can produce visually convincing scenes in which objects move or interact implausibly. A prompt may specify that two objects collide without describing how they move after impact. We introduce PhyMem, a plug-in interface t</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · video generation, video diffusion, text-to-video, wan, wan2, diffusion transformer&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.38532v1 Announce Type: new Abstract: Text-to-video diffusion models can produce visually convincing scenes in which objects move or interact implausibly. A prompt may specify that two objects collide without describing how they move after impact. We introduce PhyMem, a plug-in interface that guides a frozen video diffusion Transformer with predictive representations of retrieved real videos. PhyMem matches prompts to video captions and compresses features from a frozen V-JEPA2 encoder into memory tokens. The interface refines each clip's tokens separately and supplies them as additional keys and values in self-attention. On Wan2.1, we train only the 33.9M parameters of the interfa&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.38532"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.38684</id><title>4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.38684"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="motion capture"/>
+<category term="human motion"/>
+<category term="point cloud"/>
+<summary>arXiv:2612.38684v1 Announce Type: new Abstract: Dynamic scene understanding and human motion capture relies on 4D non-rigid point cloud registration, which must satisfy four central requirements: high accuracy under large motion, robustness to sensor noise and occlusions, real-time computational eff</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · 4d, motion capture, human motion, point cloud&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.38684v1 Announce Type: new Abstract: Dynamic scene understanding and human motion capture relies on 4D non-rigid point cloud registration, which must satisfy four central requirements: high accuracy under large motion, robustness to sensor noise and occlusions, real-time computational efficiency, and SE(3)-equivariance under arbitrary sensor viewpoints. Existing methods struggle to simultaneously meet these demands, either relying on slow test-time optimization or failing to reliably propagate sparse, noisy correspondences across dynamic surfaces. We introduce 4D-FAR, a feed-forward framework that satisfies all four criteria by reconstructing dense, temporally coherent deformation&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.38684"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.39090</id><title>StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.39090"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video diffusion"/>
+<category term="denoising"/>
+<category term="render"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<summary>arXiv:2612.39090v1 Announce Type: new Abstract: Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · video diffusion, denoising, render, rendering, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.39090v1 Announce Type: new Abstract: Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics, and persistent map consistency over long play sessions. Conventional game engines enforce executable rules and reliable state, though visual fidelity still relies on bespoke 3D assets and shaders. We present StreamRender-H3, a real-time interactive rendering framework that decouples world simulation from visual synthesis across a flat semantic map interface. A code game engine maintains maps, ph&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.39090"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.39117</id><title>CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.39117"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="world model"/>
+<category term="tracking"/>
+<category term="optical flow"/>
+<summary>arXiv:2612.39117v1 Announce Type: new Abstract: Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal O</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · world model, tracking, optical flow&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.39117v1 Announce Type: new Abstract: Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal Outage-Aware Spatiotemporal World Model pairing a frozen dual-modality observer with a learnable dynamics module. From a short observation history, CoastWM sequentially predicts optical flow, warps observer features via forward splatting to estimate relative 3D point maps, and generates future latent features. Differential template readout decodes these latent features into multi-step motion priors&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.39117"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.39190</id><title>CineRef: Cinematic Reference-Guided Video Generation</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.39190"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="identity preservation"/>
+<category term="cinematic"/>
+<summary>arXiv:2612.39190v1 Announce Type: new Abstract: Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content,</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, identity preservation, cinematic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.39190v1 Announce Type: new Abstract: Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large camera motions and frequent shot transitions. However, existing open-source methods primarily treat references as passive conditioning signals, making reference following unreliable. Explicitly supervising reference-to-generation correspondence for arbitrary objects remains difficult due to the lack of reliable and standardized identity measures. Our key insight is that h&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.39190"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.39578</id><title>WorldVerse: Any Views To Compose, One World To Traverse</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.39578"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="world model"/>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="camera control"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<summary>arXiv:2612.39578v1 Announce Type: new Abstract: Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness,</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · world model, novel view synthesis, gaussian splatting, 3d gaussian, camera control, rendering, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.39578v1 Announce Type: new Abstract: Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from se&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.39578"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.39604</id><title>Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.39604"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video editing"/>
+<category term="physics simulation"/>
+<category term="consistency"/>
+<summary>arXiv:2612.39604v1 Announce Type: new Abstract: Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning imp</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, video editing, physics simulation, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.39604v1 Announce Type: new Abstract: Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of modern LLM coding agents, this interface unlocks long-hori&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.39604"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2310.08585</id><title>Im4D: High-Fidelity and Real-Time Novel View Synthesis for Dynamic Scenes</title>
+<link rel="alternate" href="https://arxiv.org/abs/2310.08585"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="4d"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2310.08585v2 Announce Type: replace Abstract: This paper aims to tackle the challenge of dynamic view synthesis from multi-view videos. The key observation is that while previous grid-based methods offer consistent rendering, they fall short in capturing appearance details of a complex dynamic</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · novel view synthesis, 4d, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2310.08585v2 Announce Type: replace Abstract: This paper aims to tackle the challenge of dynamic view synthesis from multi-view videos. The key observation is that while previous grid-based methods offer consistent rendering, they fall short in capturing appearance details of a complex dynamic scene, a domain where multi-view image-based rendering methods demonstrate the opposite properties. To combine the best of two worlds, we introduce Im4D, a hybrid scene representation that consists of a grid-based geometry representation and a multi-view image-based appearance representation. Specifically, the dynamic geometry is encoded as a 4D density function composed of spatiotemporal feature&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2310.08585"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2412.03517</id><title>NVComposer: Boosting Generative Novel View Synthesis with Multiple Sparse and Unposed Images</title>
+<link rel="alternate" href="https://arxiv.org/abs/2412.03517"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="pose estimation"/>
+<category term="multi-view"/>
+<category term="stereo"/>
+<summary>arXiv:2412.03517v3 Announce Type: replace Abstract: Recent advancements in generative models have significantly improved novel view synthesis (NVS) from multi-view data. However, existing methods depend on external multi-view alignment processes, such as explicit pose estimation or pre-reconstructio</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · novel view synthesis, pose estimation, multi-view, stereo&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2412.03517v3 Announce Type: replace Abstract: Recent advancements in generative models have significantly improved novel view synthesis (NVS) from multi-view data. However, existing methods depend on external multi-view alignment processes, such as explicit pose estimation or pre-reconstruction, which limits their flexibility and accessibility, especially when alignment is unstable due to insufficient overlap or occlusions between views. In this paper, we propose NVComposer, a novel approach that eliminates the need for explicit external alignment. NVComposer enables the generative model to implicitly infer spatial and geometric relationships between multiple conditional views by intro&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2412.03517"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2601.00051</id><title>TeleWorld: Towards Dynamic Multimodal Synthesis with a 4D World Model</title>
+<link rel="alternate" href="https://arxiv.org/abs/2601.00051"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video model"/>
+<category term="world model"/>
+<category term="4d"/>
+<category term="consistency"/>
+<category term="scene reconstruction"/>
+<summary>arXiv:2601.00051v2 Announce Type: replace Abstract: World models aim to endow AI systems with the ability to represent, generate, and interact with dynamic environments in a coherent and temporally consistent manner. While recent video generation models have demonstrated impressive visual quality, t</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 8 · video generation, video model, world model, 4d, consistency, scene reconstruction&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2601.00051v2 Announce Type: replace Abstract: World models aim to endow AI systems with the ability to represent, generate, and interact with dynamic environments in a coherent and temporally consistent manner. While recent video generation models have demonstrated impressive visual quality, they remain limited in real-time interaction, long-horizon consistency, and persistent memory of dynamic scenes, hindering their evolution into practical world models. In this report, we present TeleWorld, a real-time multimodal 4D world modeling framework that unifies video generation, dynamic scene reconstruction, and long-term world memory within a closed-loop system. TeleWorld introduces a nove&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2601.00051"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2608.23984</id><title>Source-Face Authenticity Detection for 3D Gaussian Heads Reconstructed from a Single Portrait: A Benchmark and Dedicated Detector</title>
+<link rel="alternate" href="https://arxiv.org/abs/2608.23984"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2608.23984v2 Announce Type: replace Abstract: Recent advances in single-image 3D Gaussian head reconstruction have enabled highly realistic and freely renderable digital heads from a single portrait. However, reconstruction and rendering can weaken the forgery traces in the source portrait, ma</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 3d gaussian, rendering, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2608.23984v2 Announce Type: replace Abstract: Recent advances in single-image 3D Gaussian head reconstruction have enabled highly realistic and freely renderable digital heads from a single portrait. However, reconstruction and rendering can weaken the forgery traces in the source portrait, making the resulting 3D face difficult to classify whether its underlying face is real or fake, and thereby posing risks to identity authentication and face privacy. To study this problem, we introduce the first large-scale benchmark for this task by collecting real portraits and fake portraits from multiple sources and evaluate representative existing detectors on this benchmark, revealing their la&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2608.23984"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.38326</id><title>4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.38326"/>
+<published>2026-12-24T05:00:00+00:00</published><updated>2026-12-24T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="4d"/>
+<category term="rendering"/>
+<category term="cinematic"/>
+<summary>arXiv:2612.38326v1 Announce Type: new Abstract: Four-dimensional (4D) computed tomography (CT) records a breathing cycle or heartbeat as a sequence of volumes. Cinematic rendering path-traces every frame on a workstation, so only images or videos with a fixed viewpoint, cut plane, and time point can</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · 4d, rendering, cinematic&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.38326v1 Announce Type: new Abstract: Four-dimensional (4D) computed tomography (CT) records a breathing cycle or heartbeat as a sequence of volumes. Cinematic rendering path-traces every frame on a workstation, so only images or videos with a fixed viewpoint, cut plane, and time point can be exported. Gaussian splats bring such renderings of static CT to web browsers, but no method converts 4D CT without training or registration. We present 4D-CTBakeGS, which converts 4D CT into one set of splats with fixed positions shared by all phases; only their attributes are re-baked per phase, and intermediate times are interpolated. Two additions keep the fixed splats accurate: each splat &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.38326"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://arxiv.org/abs/2612.35623</id><title>RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.35623"/>
