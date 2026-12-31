@@ -2,8 +2,127 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2026-12-31T05:30:26+00:00</updated>
+<updated>2026-12-31T07:30:25+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.47329</id><title>WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.47329"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="relighting"/>
+<category term="rendering"/>
+<summary>arXiv:2612.47329v1 Announce Type: new Abstract: Physically based inverse rendering with Gaussian splatting estimates geometry, materials, and illumination to enable relighting. However, conductors and dielectrics can exhibit similar appearances under limited illumination, leading to ambiguous materi</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, relighting, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.47329v1 Announce Type: new Abstract: Physically based inverse rendering with Gaussian splatting estimates geometry, materials, and illumination to enable relighting. However, conductors and dielectrics can exhibit similar appearances under limited illumination, leading to ambiguous material estimates and inaccurate relighting. We present WiGS, a joint optical--RF inverse rendering framework that leverages Wi-Fi observations to reduce this ambiguity. RF responses depend on electromagnetic material properties, including permittivity and conductivity, independently of visible illumination. WiGS couples a conductor-aware Gaussian surfel renderer with a differentiable Wi-Fi forward mod&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.47329"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.47361</id><title>Photorealism Is Overrated: Cheap 2.5D Synthesis Matches Path-Traced Rendering for SKU Recognition from Thumbnails</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.47361"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="compositing"/>
+<category term="render"/>
+<category term="rendering"/>
+<category term="blender"/>
+<summary>arXiv:2612.47361v1 Announce Type: new Abstract: A new product reaches the shelf with a pack-shot thumbnail and no labelled shelf images. We study how to train a stock-keeping-unit (SKU) classifier from that thumbnail alone, and how much rendering realism the task needs. The answer is very little. Ou</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · compositing, render, rendering, blender&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.47361v1 Announce Type: new Abstract: A new product reaches the shelf with a pack-shot thumbnail and no labelled shelf images. We study how to train a stock-keeping-unit (SKU) classifier from that thumbnail alone, and how much rendering realism the task needs. The answer is very little. Our synthesis is deliberately cheap: the thumbnail's silhouette becomes a thin mesh, simplex noise crumples it, and Blender's real-time rasteriser renders it under a few lights and rotations, in about 0.1 seconds per image and with no product-specific 3D model. On a benchmark of 190 salty-snack SKUs photographed on real retail shelves, a small DINOv3 classifier trained only on this synthetic data, w&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.47361"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.47492</id><title>Horizon4D: Scaling Text-Driven 4D Mesh Generation with Compact Trajectory Voxel Latents</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.47492"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="4d"/>
+<category term="mesh generation"/>
+<category term="animation"/>
+<summary>arXiv:2612.47492v1 Announce Type: new Abstract: Generating realistic 4D mesh animations from text is a significant challenge in 3D content creation. While recent methods achieve promising results, they struggle to generate spatially and temporally complex motions over long sequences. In this paper, </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 4d, mesh generation, animation&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.47492v1 Announce Type: new Abstract: Generating realistic 4D mesh animations from text is a significant challenge in 3D content creation. While recent methods achieve promising results, they struggle to generate spatially and temporally complex motions over long sequences. In this paper, we propose Horizon4D, a text-driven framework that achieves highly naturalistic and coherent 4D mesh animation. We also curate Horizon-1600h, a new 4D mesh dataset created by designers and artists, offering greater duration and diversity than existing datasets. First, we introduce Trajectory Voxels (T-Voxels), a 4D mesh representation that binds motion to both position and mesh connectivity, which&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.47492"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.47753</id><title>Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.47753"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="segmentation"/>
+<category term="sam 2"/>
+<category term="tracking"/>
+<category term="camera pose"/>
+<category term="consistency"/>
+<summary>arXiv:2612.47753v1 Announce Type: new Abstract: Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms fac</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · segmentation, sam 2, tracking, camera pose, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.47753v1 Announce Type: new Abstract: Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation avera&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.47753"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.47900</id><title>HighVisc-GS: Physics-Aware Simulation of Highly Viscous Materials with 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.47900"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2612.47900v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident for high-viscosity materials such as honey and dough, </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.47900v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) is moving from static reconstruction toward interactive physical simulation, yet visually realistic results are not physically correct. This gap is particularly evident for high-viscosity materials such as honey and dough, which are common in daily life and industry. Their flow and large deformation under external actions, together with state-dependent material properties, make accurate dynamic prediction challenging for existing methods. To this end, we present HighVisc-GS, a physics-aware 3DGS framework for high-viscosity materials. At its core, a shared reference configuration unifies physical simulation and Gaus&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.47900"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.48688</id><title>Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.48688"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="render"/>
+<category term="rendering"/>
+<summary>arXiv:2612.48688v1 Announce Type: new Abstract: Feed-forward 3D Gaussian Splatting (3DGS) enables rapid novel view synthesis from sparse context views, making the models practical for deployment. This accessibility also creates a security risk: unauthorized content manipulations. Existing 3DGS water</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · novel view synthesis, gaussian splatting, 3d gaussian, render, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.48688v1 Announce Type: new Abstract: Feed-forward 3D Gaussian Splatting (3DGS) enables rapid novel view synthesis from sparse context views, making the models practical for deployment. This accessibility also creates a security risk: unauthorized content manipulations. Existing 3DGS watermark methods primarily address owner-side protection by embedding ownership watermarks during training or fine-tuning, yet leave the offensive attacker-side misuse largely unexplored, where an attacker may inject unauthorized watermark without modifying a publicly deployed feed-forward model. In this paper, we present TWGS-Attack, the first test-time invisible watermark against feed-forward 3DGS, &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.48688"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2506.15591</id><title>One-Step Diffusion for Detail-Rich and Temporally Consistent Video Super-Resolution</title>
+<link rel="alternate" href="https://arxiv.org/abs/2506.15591"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="super-resolution"/>
+<category term="stable diffusion"/>
+<category term="lora"/>
+<category term="consistency"/>
+<summary>arXiv:2506.15591v4 Announce Type: replace Abstract: It is a challenging problem to reproduce rich spatial details while maintaining temporal consistency in real-world video super-resolution (Real-VSR), especially when we leverage pre-trained generative models such as stable diffusion (SD) for realis</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · super-resolution, stable diffusion, lora, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2506.15591v4 Announce Type: replace Abstract: It is a challenging problem to reproduce rich spatial details while maintaining temporal consistency in real-world video super-resolution (Real-VSR), especially when we leverage pre-trained generative models such as stable diffusion (SD) for realistic details synthesis. Existing SD-based Real-VSR methods often compromise spatial details for temporal coherence, resulting in suboptimal visual quality. We argue that the key lies in how to effectively extract the degradation-robust temporal consistency priors from the low-quality (LQ) input video and enhance the video details while maintaining the extracted consistency priors. To achieve this, &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2506.15591"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2506.23042</id><title>From Coarse to Fine: Learnable Discrete Wavelet Transforms for Efficient 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2506.23042"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="novel view synthesis"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="rendering"/>
+<summary>arXiv:2506.23042v2 Announce Type: replace Abstract: 3D Gaussian Splatting has emerged as a powerful approach in novel view synthesis, delivering rapid training and rendering but at the cost of an ever-growing set of Gaussian primitives that strains memory and bandwidth. We introduce AutoOpti3DGS, a </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · novel view synthesis, gaussian splatting, 3d gaussian, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2506.23042v2 Announce Type: replace Abstract: 3D Gaussian Splatting has emerged as a powerful approach in novel view synthesis, delivering rapid training and rendering but at the cost of an ever-growing set of Gaussian primitives that strains memory and bandwidth. We introduce AutoOpti3DGS, a training-time framework that automatically restrains Gaussian proliferation while maintaining competitive rendering quality. The key idea is to feed the input images to a sequence of learnable Forward and Inverse Discrete Wavelet Transforms, where low-pass filters are kept fixed, high-pass filters are learnable and initialized to zero, and an auxiliary orthogonality loss gradually activates fine f&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2506.23042"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.06748</id><title>EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.06748"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="render"/>
+<category term="rendering"/>
+<category term="consistency"/>
+<category term="generative video"/>
+<summary>arXiv:2611.06748v3 Announce Type: replace Abstract: Generative video models are increasingly used as visual world simulators, yet their primary strength lies in rendering plausible pixels rather than reasoning about how a world should evolve. Coherent world evolution requires more than visual fideli</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · render, rendering, consistency, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.06748v3 Announce Type: replace Abstract: Generative video models are increasingly used as visual world simulators, yet their primary strength lies in rendering plausible pixels rather than reasoning about how a world should evolve. Coherent world evolution requires more than visual fidelity: when an event occurs, a model must infer its consequences for the entities in the world and then render the resulting state. For example, after a wild beast appears, the model should not only depict the wild beast, but also infer whether a nearby person should flee, take cover, or fight back based on the realized scene. Existing diffusion-based video models lack an explicit mechanism for maint&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.06748"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2611.32628</id><title>Completion-Aware Compression for Progressive 3D Gaussian Splatting</title>
+<link rel="alternate" href="https://arxiv.org/abs/2611.32628"/>
+<published>2026-12-31T05:00:00+00:00</published><updated>2026-12-31T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="3d reconstruction"/>
+<category term="rendering"/>
+<summary>arXiv:2611.32628v2 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) enables high-quality novel-view rendering, but its large scene representations are costly to transmit. Pruning and compression reduce file sizes, yet progressive delivery also requires usable reconstructions before the </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 6 · gaussian splatting, 3d gaussian, 3d reconstruction, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2611.32628v2 Announce Type: replace Abstract: 3D Gaussian Splatting (3DGS) enables high-quality novel-view rendering, but its large scene representations are costly to transmit. Pruning and compression reduce file sizes, yet progressive delivery also requires usable reconstructions before the full scene arrives. Existing progressive representations provide partial scenes, but level-based updates are limited by predefined coding boundaries. This paper presents a progressive 3DGS codec that balances attribute fidelity with the image benefit of making Gaussians available earlier. Its single compact stream supports partial 3D reconstruction and adds newly decoded Gaussians as more bytes ar&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2611.32628"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://arxiv.org/abs/2612.45409</id><title>YiMu: Direct Your Avatar in Real Time with Versatile Control</title>
 <link rel="alternate" href="https://arxiv.org/abs/2612.45409"/>
