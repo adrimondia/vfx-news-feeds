@@ -2,8 +2,106 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AI × VFX radar (auto-filtered)</title>
 <id>urn:vfx-news-digest:radar:ai-vfx-radar</id>
-<updated>2027-01-01T05:30:25+00:00</updated>
+<updated>2027-01-01T07:30:25+00:00</updated>
 <author><name>VFX News Digest radar</name></author>
+<entry>
+<id>https://arxiv.org/abs/2612.49401</id><title>Monotone Camera Response Calibration for HDR 3D Reconstruction</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.49401"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="3d reconstruction"/>
+<category term="compositing"/>
+<category term="hdr"/>
+<summary>arXiv:2612.49401v1 Announce Type: new Abstract: In high dynamic range (HDR) 3D reconstruction, the camera response function (CRF) plays a central role in mapping exposure-scaled scene radiance to low dynamic range (LDR) pixel intensities. However, an inaccurate CRF can compensate for errors in the e</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · 3d reconstruction, compositing, hdr&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.49401v1 Announce Type: new Abstract: In high dynamic range (HDR) 3D reconstruction, the camera response function (CRF) plays a central role in mapping exposure-scaled scene radiance to low dynamic range (LDR) pixel intensities. However, an inaccurate CRF can compensate for errors in the estimated HDR radiance, yielding high-quality LDR novel views despite physically inaccurate radiance recovery. Despite this ambiguity, little attention has been paid to how CRF modeling affects HDR radiance recovery. Existing methods typically parameterize CRFs using neural networks (\textit{e.g.}, MLPs) without explicitly enforcing monotonicity. Some even apply the CRF before radiance compositing,&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.49401"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.50274</id><title>TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.50274"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="3d reconstruction"/>
+<category term="camera pose"/>
+<category term="denoising"/>
+<category term="diffusion transformer"/>
+<category term="dit"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2612.50274v1 Announce Type: new Abstract: Reconstructing 3D objects from sparse, unposed multi-view images requires accurate camera pose recovery grounded in visible pixels and global generative priors to complete unobserved regions. Recent hybrid pipelines condition 3D diffusion models on fea</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · 3d reconstruction, camera pose, denoising, diffusion transformer, dit, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.50274v1 Announce Type: new Abstract: Reconstructing 3D objects from sparse, unposed multi-view images requires accurate camera pose recovery grounded in visible pixels and global generative priors to complete unobserved regions. Recent hybrid pipelines condition 3D diffusion models on features extracted from unposed, feed-forward reconstructors. However, treating dense 2D-3D correspondences as decoupled, static conditions leads to inherent coordinate inconsistencies. This separation necessitates brittle, multi-stage alignment processes and precludes deep spatial synchronization between the estimated poses and the generated geometry. We introduce TwinRecon, a generative framework t&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.50274"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2503.07027</id><title>EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer</title>
+<link rel="alternate" href="https://arxiv.org/abs/2503.07027"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="controlnet"/>
+<category term="lora"/>
+<category term="diffusion transformer"/>
+<category term="dit"/>
+<summary>arXiv:2503.07027v2 Announce Type: replace Abstract: Recent advancements in Unet-based diffusion models, such as ControlNet and IP-Adapter, have introduced effective spatial and subject control mechanisms. However, the DiT (Diffusion Transformer) architecture still struggles with efficient and flexib</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · controlnet, lora, diffusion transformer, dit&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2503.07027v2 Announce Type: replace Abstract: Recent advancements in Unet-based diffusion models, such as ControlNet and IP-Adapter, have introduced effective spatial and subject control mechanisms. However, the DiT (Diffusion Transformer) architecture still struggles with efficient and flexible control. To tackle this issue, we propose EasyControl, a novel framework designed to unify condition-guided diffusion transformers with high efficiency and flexibility. Our framework is built on three key innovations. First, we introduce a lightweight Condition Injection LoRA Module. This module processes conditional signals in isolation, acting as a plug-and-play solution. It avoids modifying &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2503.07027"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2604.01207</id><title>TRACE: High-Fidelity 3D Scene Editing via Tangible Reconstruction and Geometry-Aligned Contextual Video Masking</title>
+<link rel="alternate" href="https://arxiv.org/abs/2604.01207"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video diffusion"/>
+<category term="gaussian splatting"/>
+<category term="3d gaussian"/>
+<category term="consistency"/>
+<category term="multi-view"/>
+<summary>arXiv:2604.01207v3 Announce Type: replace Abstract: Existing 3D Gaussian Splatting (3DGS) editing methods primarily focus on appearance modification and often struggle to support flexible geometry editing while preserving structural integrity and scene-consistent appearance. To address this limitati</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video diffusion, gaussian splatting, 3d gaussian, consistency, multi-view&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2604.01207v3 Announce Type: replace Abstract: Existing 3D Gaussian Splatting (3DGS) editing methods primarily focus on appearance modification and often struggle to support flexible geometry editing while preserving structural integrity and scene-consistent appearance. To address this limitation, we present TRACE, a mesh-guided 3DGS editing framework that automatically aligns explicit 3D geometry with Gaussian scenes and decouples Geometric Anchoring from Appearance Harmonization. First, Multi-view 3D-Anchor Synthesis, trained on our MV-TRACE dataset for scene-coherent object addition and modification, generates geometrically aligned editing anchors, while Tangible Geometry Alignment (&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.01207"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2607.15278</id><title>Hierarchical Denoising For Multi-Step Visual Reasoning</title>
+<link rel="alternate" href="https://arxiv.org/abs/2607.15278"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="hdr"/>
+<category term="denoising"/>
+<category term="consistency"/>
+<summary>arXiv:2607.15278v2 Announce Type: replace Abstract: Video models are evolving into vision foundation models, yet they still lack human-like multi-step reasoning. Streaming autoregressive diffusion models are efficient but limited in reasoning, while bidirectional diffusion enables global revision wi</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 5 · video generation, hdr, denoising, consistency&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2607.15278v2 Announce Type: replace Abstract: Video models are evolving into vision foundation models, yet they still lack human-like multi-step reasoning. Streaming autoregressive diffusion models are efficient but limited in reasoning, while bidirectional diffusion enables global revision with high inference costs due to dense frame-level denoising. Both paradigms struggle to achieve logical consistency and low-latency streaming for complex reasoning tasks. We propose HDR (Hierarchical Denoising for Visual Reasoning), a unified framework that integrates hierarchical latents into causal video generation for multi-step reasoning. HDR organizes video latents into a tree-structured hiera&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2607.15278"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2608.25479</id><title>4DStreamCtrl: Interactive Video Generation with Online 4D Control</title>
+<link rel="alternate" href="https://arxiv.org/abs/2608.25479"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.CV</name></author>
+<category term="video generation"/>
+<category term="video diffusion"/>
+<category term="4d"/>
+<category term="denoising"/>
+<category term="generative video"/>
+<summary>arXiv:2608.25479v4 Announce Type: replace Abstract: Generative video models now synthesize footage nearly indistinguishable from reality. Their promise as interactive tools hinges on fine-grained control of how objects and the camera move over time, yet each existing approach captures only part of t</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.CV · score 7 · video generation, video diffusion, 4d, denoising, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2608.25479v4 Announce Type: replace Abstract: Generative video models now synthesize footage nearly indistinguishable from reality. Their promise as interactive tools hinges on fine-grained control of how objects and the camera move over time, yet each existing approach captures only part of this: camera-parameter methods steer the viewpoint but cannot move objects, 2D-trajectory methods act in the image plane and ignore depth and occlusion, and recent 3D methods add geometry but run only offline at a fixed length. In particular, none combines 3D-consistent control of both camera and objects with real-time, streaming generation. Here we show that camera motion, object trajectories, and&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2608.25479"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.49288</id><title>MatDuet: Agentic Procedural Material Extraction from Generative Video Models</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.49288"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="rendering"/>
+<category term="blender"/>
+<category term="generative video"/>
+<summary>arXiv:2612.49288v1 Announce Type: cross Abstract: Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design </summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · rendering, blender, generative video&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.49288v1 Announce Type: cross Abstract: Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a "virtual gonioreflectometer", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and viewpoints. From this sequence, we select six frontal&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.49288"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://arxiv.org/abs/2612.44289</id><title>OTSR: Efficient Gaussian Image Initialization and Upscaling with Optimal Transport and Signed Distance Field</title>
+<link rel="alternate" href="https://arxiv.org/abs/2612.44289"/>
+<published>2027-01-01T05:00:00+00:00</published><updated>2027-01-01T05:00:00+00:00</updated>
+<author><name>arXiv cs.GR</name></author>
+<category term="upscaling"/>
+<category term="post-production"/>
+<category term="rendering"/>
+<summary>arXiv:2612.44289v2 Announce Type: replace-cross Abstract: Anime post-production demands faithful preservation of fine line art and clean color boundaries. Gaussian image representations offer a continuous model of such content, yet efficient Gaussian image fitting requires allocating a limited primi</summary>
+<content type="html">&lt;p&gt;&lt;small&gt;arXiv cs.GR · score 4 · upscaling, post-production, rendering&lt;/small&gt;&lt;/p&gt;&lt;p&gt;arXiv:2612.44289v2 Announce Type: replace-cross Abstract: Anime post-production demands faithful preservation of fine line art and clean color boundaries. Gaussian image representations offer a continuous model of such content, yet efficient Gaussian image fitting requires allocating a limited primitive budget across smooth regions and fine contours. Importance sampling adapts this allocation to image content, but leaves the local arrangement of primitives unconstrained, allowing clusters and gaps to persist. We present an optimal transport (OT)-based initialization that jointly determines Gaussian positions and shapes through a single geometric map. A regular grid is transported towards an &lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2612.44289"&gt;Open&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://github.com/unslothai/unsloth</id><title>unslothai/unsloth</title>
 <link rel="alternate" href="https://github.com/unslothai/unsloth"/>
